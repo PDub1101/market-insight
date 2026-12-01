@@ -2,14 +2,14 @@
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-01 04:05 PM ET",
+  "last_updated": "2026-12-01 05:06 PM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3634.3,
-      "change": -31.5,
-      "pct": -0.86,
+      "price": 3631.4,
+      "change": -34.4,
+      "pct": -0.94,
       "up": false,
       "spark": [
         4000.5,
@@ -25,7 +25,7 @@
         3535.8,
         3639.6,
         3665.8,
-        3634.3
+        3631.4
       ]
     },
     {
@@ -103,9 +103,9 @@
     {
       "label": "RUSSELL 2K",
       "symbol": "^RUT",
-      "price": 2771.3,
-      "change": 20.04,
-      "pct": 0.73,
+      "price": 2766.06,
+      "change": 14.8,
+      "pct": 0.54,
       "up": true,
       "spark": [
         2846.26,
@@ -121,15 +121,15 @@
         2704.06,
         2750.3,
         2751.26,
-        2771.3
+        2766.06
       ]
     },
     {
       "label": "VIX VOL",
       "symbol": "^VIX",
-      "price": 19.34,
-      "change": -2.62,
-      "pct": -11.93,
+      "price": 19.26,
+      "change": -2.7,
+      "pct": -12.3,
       "up": false,
       "spark": [
         18.7,
@@ -145,7 +145,7 @@
         26.8,
         23.81,
         21.96,
-        19.34
+        19.26
       ]
     }
   ],
@@ -2343,7 +2343,7 @@
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -5832,7 +5832,7 @@
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -9355,7 +9355,7 @@
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13080,7 +13080,7 @@
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -16894,7 +16894,7 @@
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -20707,7 +20707,7 @@
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -24548,7 +24548,7 @@
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -28416,7 +28416,7 @@
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -32486,7 +32486,7 @@
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -36696,7 +36696,7 @@
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41048,7 +41048,7 @@
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -45457,7 +45457,7 @@
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -49839,7 +49839,7 @@
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54246,7 +54246,7 @@
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -58855,7 +58855,7 @@
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63101,7 +63101,7 @@
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67110,7 +67110,7 @@
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71076,7 +71076,7 @@
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75056,7 +75056,7 @@
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79049,7 +79049,7 @@
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83057,7 +83057,7 @@
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87138,7 +87138,7 @@
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91261,7 +91261,7 @@
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -95369,7 +95369,7 @@
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -99518,7 +99518,7 @@
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -103737,7 +103737,7 @@
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -107970,7 +107970,7 @@
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112188,7 +112188,7 @@
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -116504,7 +116504,7 @@
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -120791,7 +120791,7 @@
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125092,45 +125092,45 @@
       "date": "2026-12-01",
       "tab_label": "Today \u2022 Dec 01 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-01 04:05 PM ET",
+      "updated_at": "2026-12-01 05:06 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
-        "total_value": 6766.22,
-        "invested_value": 6719.32,
+        "total_value": 6765.08,
+        "invested_value": 6718.18,
         "cash_reserve": 46.9,
-        "day_open": 6721.89,
+        "day_open": 6721.96,
         "day_high": 6808.46,
-        "day_low": 6680.97,
-        "day_change_dollars": 48.22,
-        "day_change_pct": 0.72,
-        "total_gain_dollars": -233.78,
-        "total_gain_pct": -3.34,
+        "day_low": 6680.78,
+        "day_change_dollars": 47.08,
+        "day_change_pct": 0.7,
+        "total_gain_dollars": -234.92,
+        "total_gain_pct": -3.36,
         "uninvested_cash_value": 7000.0,
-        "spy_benchmark_value": 6748.58,
-        "spy_gain_dollars": -251.42,
-        "spy_gain_pct": -3.59,
-        "balanced_60_40_value": 6853.27,
+        "spy_benchmark_value": 6749.49,
+        "spy_gain_dollars": -250.51,
+        "spy_gain_pct": -3.58,
+        "balanced_60_40_value": 6853.23,
         "hysa_value": 7037.21,
-        "alpha_dollars": 17.64,
-        "alpha_pct": 0.25,
+        "alpha_dollars": 15.59,
+        "alpha_pct": 0.22,
         "win_rate": 62.7
       },
       "portfolio_v2": {
         "starting_capital": 7000.0,
-        "total_value": 6645.23,
-        "invested_value": 2268.65,
+        "total_value": 6644.61,
+        "invested_value": 2268.03,
         "cash_reserve": 4376.58,
-        "day_change_dollars": -11.21,
-        "day_change_pct": -0.17,
-        "total_gain_dollars": -354.77,
-        "total_gain_pct": -5.07,
-        "spy_benchmark_value": 6748.58,
-        "spy_gain_dollars": -251.42,
-        "spy_gain_pct": -3.59,
-        "balanced_60_40_value": 6853.27,
+        "day_change_dollars": -11.83,
+        "day_change_pct": -0.18,
+        "total_gain_dollars": -355.39,
+        "total_gain_pct": -5.08,
+        "spy_benchmark_value": 6749.49,
+        "spy_gain_dollars": -250.51,
+        "spy_gain_pct": -3.58,
+        "balanced_60_40_value": 6853.23,
         "hysa_value": 7037.21,
-        "alpha_dollars": -103.35,
-        "alpha_pct": -1.48,
+        "alpha_dollars": -104.88,
+        "alpha_pct": -1.5,
         "win_rate": 70.6
       },
       "alternative_options": [
@@ -125144,8 +125144,8 @@
           "rank": 1,
           "gain_dollars": 222.84,
           "gain_pct": 3.18,
-          "model_edge_dollars": -577.61,
-          "model_edge_pct": -8.25
+          "model_edge_dollars": -578.23,
+          "model_edge_pct": -8.26
         },
         {
           "id": "hysa_cash",
@@ -125157,8 +125157,8 @@
           "rank": 2,
           "gain_dollars": 37.21,
           "gain_pct": 0.53,
-          "model_edge_dollars": -391.98,
-          "model_edge_pct": -5.6
+          "model_edge_dollars": -392.6,
+          "model_edge_pct": -5.61
         },
         {
           "id": "uninvested_cash",
@@ -125170,60 +125170,60 @@
           "rank": 3,
           "gain_dollars": 0.0,
           "gain_pct": 0.0,
-          "model_edge_dollars": -354.77,
-          "model_edge_pct": -5.07
+          "model_edge_dollars": -355.39,
+          "model_edge_pct": -5.08
         },
         {
           "id": "balanced_60_40",
           "name": "60/40 Balanced Mutual Fund",
           "subtitle": "VBIAX Style (60% Stocks / 40% US Bonds)",
           "category": "Retirement Mutual Fund",
-          "value": 6853.27,
+          "value": 6853.23,
           "is_model": false,
           "rank": 4,
-          "gain_dollars": -146.73,
+          "gain_dollars": -146.77,
           "gain_pct": -2.1,
-          "model_edge_dollars": -208.04,
-          "model_edge_pct": -2.97
+          "model_edge_dollars": -208.62,
+          "model_edge_pct": -2.98
         },
         {
           "id": "model",
           "name": "Market Insight Model v1.0 (Baseline)",
           "subtitle": "19 Static Equities \u2022 Partial Trims \u2022 97% Invested",
           "category": "Legacy AI Baseline",
-          "value": 6766.22,
+          "value": 6765.08,
           "is_model": true,
           "is_model_v1": true,
           "rank": 5,
-          "gain_dollars": -233.78,
-          "gain_pct": -3.34,
-          "model_edge_dollars": -120.99,
-          "model_edge_pct": -1.73
+          "gain_dollars": -234.92,
+          "gain_pct": -3.36,
+          "model_edge_dollars": -120.47,
+          "model_edge_pct": -1.72
         },
         {
           "id": "spy_mutual",
           "name": "S&P 500 Index Mutual Fund",
           "subtitle": "VFIAX / SPY (500 Largest US Companies)",
           "category": "Stock Mutual Fund",
-          "value": 6748.58,
+          "value": 6749.49,
           "is_model": false,
           "rank": 6,
-          "gain_dollars": -251.42,
-          "gain_pct": -3.59,
-          "model_edge_dollars": -103.35,
-          "model_edge_pct": -1.48
+          "gain_dollars": -250.51,
+          "gain_pct": -3.58,
+          "model_edge_dollars": -104.88,
+          "model_edge_pct": -1.5
         },
         {
           "id": "model_v2",
           "name": "Market Insight Model v2.0 (Enhanced)",
           "subtitle": "Stop-Losses (-7%) \u2022 Cash Shield \u2022 Gemini AI Veto",
           "category": "Active AI Model v2.0",
-          "value": 6645.23,
+          "value": 6644.61,
           "is_model": false,
           "is_model_v2": true,
           "rank": 7,
-          "gain_dollars": -354.77,
-          "gain_pct": -5.07,
+          "gain_dollars": -355.39,
+          "gain_pct": -5.08,
           "model_edge_dollars": 0.0,
           "model_edge_pct": 0.0
         },
@@ -125232,12 +125232,12 @@
           "name": "Tech Growth Mutual Fund / ETF",
           "subtitle": "QQQ / VITAX (100 Largest Nasdaq Leaders)",
           "category": "Aggressive Growth Fund",
-          "value": 6529.93,
+          "value": 6528.86,
           "is_model": false,
           "rank": 8,
-          "gain_dollars": -470.07,
-          "gain_pct": -6.72,
-          "model_edge_dollars": 115.3,
+          "gain_dollars": -471.14,
+          "gain_pct": -6.73,
+          "model_edge_dollars": 115.75,
           "model_edge_pct": 1.65
         },
         {
@@ -125245,13 +125245,13 @@
           "name": "Gold Bullion Fund (GLD)",
           "subtitle": "Physical Gold Inflation Hedge",
           "category": "Precious Metals",
-          "value": 6096.08,
+          "value": 6095.34,
           "is_model": false,
           "rank": 9,
-          "gain_dollars": -903.92,
-          "gain_pct": -12.91,
-          "model_edge_dollars": 549.15,
-          "model_edge_pct": 7.84
+          "gain_dollars": -904.66,
+          "gain_pct": -12.92,
+          "model_edge_dollars": 549.27,
+          "model_edge_pct": 7.85
         }
       ],
       "adaptive_learning": {
@@ -125267,7 +125267,7 @@
           "AMD"
         ],
         "learning_note": "Self-Learning Update (Historical Win Rate 48% across 23 calls): trimmed Dip weight to 0.78x; boosted Trend weight to 1.09x; raised Relative Strength weight to 1.12x to favor S&P 500 outperformers; applied cooldown penalty (-7 pts) to lagging pick(s): MSFT, PLTR, META, AMD. Active BUY threshold set to 72.5/100.",
-        "spy_sma50": 755.9368
+        "spy_sma50": 755.9388
       },
       "strength_meter": {
         "bullish_count": 7,
@@ -125278,22 +125278,22 @@
       },
       "gemini_insight": {
         "engine": "Gemini Hybrid Catalyst & Quant Engine",
-        "catalyst_headline": "Latest AVGO catalyst: \"Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off\" (TipRanks).",
+        "catalyst_headline": "Latest AVGO catalyst: \"It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008\" (24/7 Wall St.).",
         "veto_note": "Vetoed dip-adds on MSFT, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
         "veto_trade": false,
         "vetoed_ticker": "NONE",
         "lesson_learned": "On 2026-12-01, Dividend Value Mutual Fund led the leaderboard (+3.18%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 70.6%.",
         "headlines_scanned": [
-          "[AVGO] Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off (TipRanks)",
-          "[AVGO] Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings \u2013 Here\u2019s Why (TipRanks)",
-          "[AMZN] Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason (TipRanks)",
-          "[AMZN] Stock Market Today: Dow Up As Amazon Unveils Open AI model; This Leisure Play Clears Entry (Live Coverage) (Investor's Business Daily)",
-          "[AAPL] Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years (Yahoo Finance)",
-          "[AAPL] Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum (Investor's Business Daily)"
+          "[AVGO] It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008 (24/7 Wall St.)",
+          "[AVGO] Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company (International Business Times)",
+          "[AMZN] Amazon AWS CEO on AI chips: 'We can't keep them on the shelf' (Yahoo Finance)",
+          "[AMZN] Amazon and Walmart's theft problem is actually yours (TheStreet)",
+          "[AAPL] Newsmax Partners With Apple to Bring News Reporting to Siri AI (MT Newswires)",
+          "[AAPL] Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster? (Motley Fool)"
         ],
-        "ai_briefing": "On 2026-12-01, the $7,000 AI Model closed at $6,645.23 (-354.77 / -5.07%), with Trade Win Rate at 70.6%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,748.58, 60/40 Balanced Fund is at $6,853.27, and 4.5% High-Yield Savings is at $7,037.21. Catalyst Check: Latest AVGO catalyst: \"Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off\" (TipRanks). Vetoed dip-adds on MSFT, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk."
+        "ai_briefing": "On 2026-12-01, the $7,000 AI Model closed at $6,644.61 (-355.39 / -5.08%), with Trade Win Rate at 70.6%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,749.49, 60/40 Balanced Fund is at $6,853.23, and 4.5% High-Yield Savings is at $7,037.21. Catalyst Check: Latest AVGO catalyst: \"It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008\" (24/7 Wall St.). Vetoed dip-adds on MSFT, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk."
       },
-      "ai_briefing": "On 2026-12-01, the $7,000 AI Model closed at $6,645.23 (-354.77 / -5.07%), with Trade Win Rate at 70.6%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,748.58, 60/40 Balanced Fund is at $6,853.27, and 4.5% High-Yield Savings is at $7,037.21. Catalyst Check: Latest AVGO catalyst: \"Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off\" (TipRanks). Vetoed dip-adds on MSFT, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
+      "ai_briefing": "On 2026-12-01, the $7,000 AI Model closed at $6,644.61 (-355.39 / -5.08%), with Trade Win Rate at 70.6%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,749.49, 60/40 Balanced Fund is at $6,853.23, and 4.5% High-Yield Savings is at $7,037.21. Catalyst Check: Latest AVGO catalyst: \"It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008\" (24/7 Wall St.). Vetoed dip-adds on MSFT, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
       "todays_actions": [
         {
           "id": "2026-12-01-HOLD-AMZN",
@@ -125334,12 +125334,12 @@
           "bucket": "Core",
           "shares": 1.8265,
           "avg_entry": 766.48,
-          "current_price": 738.95,
-          "day_pct": 0.82,
+          "current_price": 739.05,
+          "day_pct": 0.84,
           "cost_basis": 1400.0,
-          "market_value": 1349.72,
-          "pnl_dollars": -50.28,
-          "pnl_pct": -3.59,
+          "market_value": 1349.9,
+          "pnl_dollars": -50.1,
+          "pnl_pct": -3.58,
           "score": 55.5,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
@@ -125401,9 +125401,9 @@
               "close": 732.92
             },
             {
-              "h": 24,
+              "h": 27,
               "up": true,
-              "close": 738.95
+              "close": 739.05
             }
           ]
         },
@@ -125481,7 +125481,7 @@
               "close": 354.0
             },
             {
-              "h": 40,
+              "h": 46,
               "up": false,
               "close": 351.19
             }
@@ -125494,12 +125494,12 @@
           "bucket": "Core",
           "shares": 1.3642,
           "avg_entry": 718.36,
-          "current_price": 670.12,
-          "day_pct": 1.82,
+          "current_price": 670.01,
+          "day_pct": 1.8,
           "cost_basis": 980.0,
-          "market_value": 914.19,
-          "pnl_dollars": -65.81,
-          "pnl_pct": -6.72,
+          "market_value": 914.04,
+          "pnl_dollars": -65.96,
+          "pnl_pct": -6.73,
           "score": 53.9,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -125561,9 +125561,9 @@
               "close": 658.15
             },
             {
-              "h": 34,
+              "h": 36,
               "up": true,
-              "close": 670.12
+              "close": 670.01
             }
           ]
         },
@@ -125641,7 +125641,7 @@
               "close": 35.44
             },
             {
-              "h": 85,
+              "h": 87,
               "up": false,
               "close": 35.33
             }
@@ -125654,16 +125654,16 @@
           "bucket": "Defensive",
           "shares": 1.1959,
           "avg_entry": 573.65,
-          "current_price": 574.23,
-          "day_pct": 0.02,
+          "current_price": 573.72,
+          "day_pct": -0.07,
           "cost_basis": 686.02,
-          "market_value": 686.71,
-          "pnl_dollars": 0.69,
-          "pnl_pct": 0.1,
-          "score": 88.4,
+          "market_value": 686.1,
+          "pnl_dollars": 0.08,
+          "pnl_pct": 0.01,
+          "score": 88.2,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Constructive dip toward 50d support ($544.58) \u2022 Attractive swing entry on cooldown (RSI 40.9)",
+          "reason": "Constructive dip toward 50d support ($544.56) \u2022 Attractive swing entry on cooldown (RSI 40.5)",
           "sparkline": [
             {
               "h": 65,
@@ -125721,9 +125721,9 @@
               "close": 574.12
             },
             {
-              "h": 29,
-              "up": true,
-              "close": 574.23
+              "h": 45,
+              "up": false,
+              "close": 573.72
             }
           ]
         },
@@ -125734,16 +125734,16 @@
           "bucket": "Defensive",
           "shares": 0.3412,
           "avg_entry": 1317.63,
-          "current_price": 1378.58,
-          "day_pct": -1.13,
+          "current_price": 1376.94,
+          "day_pct": -1.25,
           "cost_basis": 449.52,
-          "market_value": 470.31,
-          "pnl_dollars": 20.79,
-          "pnl_pct": 4.62,
+          "market_value": 469.75,
+          "pnl_dollars": 20.23,
+          "pnl_pct": 4.5,
           "score": 78.3,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Constructive dip toward 50d support ($1295.86) \u2022 Attractive swing entry on cooldown (RSI 37.9)",
+          "reason": "Constructive dip toward 50d support ($1295.83) \u2022 Attractive swing entry on cooldown (RSI 37.6)",
           "sparkline": [
             {
               "h": 42,
@@ -125801,9 +125801,9 @@
               "close": 1394.32
             },
             {
-              "h": 60,
+              "h": 80,
               "up": false,
-              "close": 1378.58
+              "close": 1376.94
             }
           ]
         },
@@ -125881,7 +125881,7 @@
               "close": 258.74
             },
             {
-              "h": 75,
+              "h": 76,
               "up": true,
               "close": 262.48
             }
@@ -125961,7 +125961,7 @@
               "close": 168.39
             },
             {
-              "h": 70,
+              "h": 74,
               "up": true,
               "close": 180.55
             }
@@ -126041,7 +126041,7 @@
               "close": 633.47
             },
             {
-              "h": 54,
+              "h": 58,
               "up": true,
               "close": 647.97
             }
@@ -126121,7 +126121,7 @@
               "close": 1079.73
             },
             {
-              "h": 50,
+              "h": 63,
               "up": false,
               "close": 1077.06
             }
@@ -126140,7 +126140,7 @@
           "market_value": 203.85,
           "pnl_dollars": -22.08,
           "pnl_pct": -9.77,
-          "score": 36.9,
+          "score": 36.8,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
           "reason": "Trading below 50d moving average ($518.80) \u2022 Deeply oversold (RSI 20.1)",
@@ -126201,7 +126201,7 @@
               "close": 487.2
             },
             {
-              "h": 66,
+              "h": 72,
               "up": false,
               "close": 475.46
             }
@@ -126281,7 +126281,7 @@
               "close": 427.78
             },
             {
-              "h": 40,
+              "h": 41,
               "up": true,
               "close": 463.7
             }
@@ -126363,7 +126363,7 @@
               "close": 354.0
             },
             {
-              "h": 40,
+              "h": 46,
               "up": false,
               "close": 351.19
             }
@@ -126376,16 +126376,16 @@
           "bucket": "Defensive",
           "shares": 0.5263,
           "avg_entry": 570.0,
-          "current_price": 574.23,
-          "day_pct": 0.02,
+          "current_price": 573.72,
+          "day_pct": -0.07,
           "cost_basis": 300.0,
-          "market_value": 302.23,
-          "pnl_dollars": 2.23,
-          "pnl_pct": 0.74,
-          "score": 88.4,
+          "market_value": 301.96,
+          "pnl_dollars": 1.96,
+          "pnl_pct": 0.65,
+          "score": 88.2,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Constructive dip toward 50d support ($544.58) \u2022 Attractive swing entry on cooldown (RSI 40.9)",
+          "reason": "Constructive dip toward 50d support ($544.56) \u2022 Attractive swing entry on cooldown (RSI 40.5)",
           "sparkline": [
             {
               "h": 65,
@@ -126443,9 +126443,9 @@
               "close": 574.12
             },
             {
-              "h": 29,
-              "up": true,
-              "close": 574.23
+              "h": 45,
+              "up": false,
+              "close": 573.72
             }
           ]
         },
@@ -126523,7 +126523,7 @@
               "close": 324.3
             },
             {
-              "h": 39,
+              "h": 42,
               "up": true,
               "close": 341.86
             }
@@ -126536,16 +126536,16 @@
           "bucket": "Defensive",
           "shares": 0.2155,
           "avg_entry": 1392.22,
-          "current_price": 1378.58,
-          "day_pct": -1.13,
+          "current_price": 1376.94,
+          "day_pct": -1.25,
           "cost_basis": 300.0,
-          "market_value": 297.06,
-          "pnl_dollars": -2.94,
-          "pnl_pct": -0.98,
+          "market_value": 296.71,
+          "pnl_dollars": -3.29,
+          "pnl_pct": -1.1,
           "score": 78.3,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Constructive dip toward 50d support ($1295.86) \u2022 Attractive swing entry on cooldown (RSI 37.9)",
+          "reason": "Constructive dip toward 50d support ($1295.83) \u2022 Attractive swing entry on cooldown (RSI 37.6)",
           "sparkline": [
             {
               "h": 42,
@@ -126603,9 +126603,9 @@
               "close": 1394.32
             },
             {
-              "h": 60,
+              "h": 80,
               "up": false,
-              "close": 1378.58
+              "close": 1376.94
             }
           ]
         },
@@ -126683,7 +126683,7 @@
               "close": 35.44
             },
             {
-              "h": 85,
+              "h": 87,
               "up": false,
               "close": 35.33
             }
@@ -126763,7 +126763,7 @@
               "close": 1079.73
             },
             {
-              "h": 50,
+              "h": 63,
               "up": false,
               "close": 1077.06
             }
@@ -126778,8 +126778,8 @@
           "ticker": "SPY",
           "name": "SPDR S&P 500 ETF",
           "rec_price": 766.48,
-          "current_price": 738.95,
-          "change_pct": -3.59,
+          "current_price": 739.05,
+          "change_pct": -3.58,
           "is_win": false,
           "rec_dollars": 1400.0,
           "setup_tag": "Below 50d Trend",
@@ -126792,8 +126792,8 @@
           "ticker": "QQQ",
           "name": "Invesco QQQ Trust",
           "rec_price": 718.36,
-          "current_price": 670.12,
-          "change_pct": -6.72,
+          "current_price": 670.01,
+          "change_pct": -6.73,
           "is_win": false,
           "rec_dollars": 980.0,
           "setup_tag": "Tactical Dip Buy",
@@ -126862,8 +126862,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1240.34,
-          "current_price": 1378.58,
-          "change_pct": 11.15,
+          "current_price": 1376.94,
+          "change_pct": 11.01,
           "is_win": true,
           "rec_dollars": 560.0,
           "setup_tag": "Steady Momentum",
@@ -126918,8 +126918,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1306.69,
-          "current_price": 1378.58,
-          "change_pct": 5.5,
+          "current_price": 1376.94,
+          "change_pct": 5.38,
           "is_win": true,
           "rec_dollars": 235.98,
           "setup_tag": "Breakout Accumulation",
@@ -126960,8 +126960,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1281.91,
-          "current_price": 1378.58,
-          "change_pct": 7.54,
+          "current_price": 1376.94,
+          "change_pct": 7.41,
           "is_win": true,
           "rec_dollars": 423.77,
           "setup_tag": "Trend Hold",
@@ -127002,8 +127002,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1373.7,
-          "current_price": 1378.58,
-          "change_pct": 0.36,
+          "current_price": 1376.94,
+          "change_pct": 0.24,
           "is_win": true,
           "rec_dollars": 330.5,
           "setup_tag": "Breakout Accumulation",
@@ -127058,8 +127058,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1417.54,
-          "current_price": 1378.58,
-          "change_pct": -2.75,
+          "current_price": 1376.94,
+          "change_pct": -2.86,
           "is_win": true,
           "rec_dollars": 204.63,
           "setup_tag": "Breakout Accumulation",
@@ -127114,8 +127114,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1410.99,
-          "current_price": 1378.58,
-          "change_pct": -2.3,
+          "current_price": 1376.94,
+          "change_pct": -2.41,
           "is_win": true,
           "rec_dollars": 122.21,
           "setup_tag": "Breakout Accumulation",
@@ -127338,8 +127338,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1351.12,
-          "current_price": 1378.58,
-          "change_pct": 2.03,
+          "current_price": 1376.94,
+          "change_pct": 1.91,
           "is_win": true,
           "rec_dollars": 285.41,
           "setup_tag": "Tactical Dip Buy",
@@ -127366,8 +127366,8 @@
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 570.0,
-          "current_price": 574.23,
-          "change_pct": 0.74,
+          "current_price": 573.72,
+          "change_pct": 0.65,
           "is_win": true,
           "rec_dollars": 260.84,
           "setup_tag": "Steady Momentum",
@@ -127394,8 +127394,8 @@
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 572.36,
-          "current_price": 574.23,
-          "change_pct": 0.33,
+          "current_price": 573.72,
+          "change_pct": 0.24,
           "is_win": true,
           "rec_dollars": 206.81,
           "setup_tag": "Steady Momentum",
@@ -127436,8 +127436,8 @@
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 579.32,
-          "current_price": 574.23,
-          "change_pct": -0.88,
+          "current_price": 573.72,
+          "change_pct": -0.97,
           "is_win": false,
           "rec_dollars": 218.37,
           "setup_tag": "Steady Momentum",
@@ -127508,8 +127508,8 @@
           "ticker": "QQQ",
           "name": "Invesco QQQ Trust",
           "rec_price": 679.35,
-          "current_price": 670.12,
-          "change_pct": -1.36,
+          "current_price": 670.01,
+          "change_pct": -1.37,
           "is_win": false,
           "rec_dollars": 926.78,
           "setup_tag": "Below 50d Trend",
@@ -127606,8 +127606,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1351.12,
-          "current_price": 1378.58,
-          "change_pct": 2.03,
+          "current_price": 1376.94,
+          "change_pct": 1.91,
           "is_win": true,
           "rec_dollars": 175.53,
           "setup_tag": "Tactical Dip Buy",
@@ -127634,8 +127634,8 @@
           "ticker": "SPY",
           "name": "SPDR S&P 500 ETF",
           "rec_price": 689.81,
-          "current_price": 738.95,
-          "change_pct": 7.12,
+          "current_price": 739.05,
+          "change_pct": 7.14,
           "is_win": true,
           "rec_dollars": 1259.96,
           "setup_tag": "Oversold Bounce Watch",
@@ -127662,8 +127662,8 @@
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 570.0,
-          "current_price": 574.23,
-          "change_pct": 0.74,
+          "current_price": 573.72,
+          "change_pct": 0.65,
           "is_win": true,
           "rec_dollars": 300.0,
           "setup_tag": "Steady Momentum",
@@ -127704,8 +127704,8 @@
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1392.22,
-          "current_price": 1378.58,
-          "change_pct": -0.98,
+          "current_price": 1376.94,
+          "change_pct": -1.1,
           "is_win": false,
           "rec_dollars": 300.0,
           "setup_tag": "Pullback to Support",
@@ -127733,24 +127733,24 @@
           "sector": "Index Anchor",
           "bucket": "Core",
           "max_weight": 0.22,
-          "price": 738.95,
+          "price": 739.05,
           "day_open": 735.52,
           "day_high": 740.24,
           "day_low": 733.44,
-          "day_pct": 0.82,
-          "ret_5d": 2.31,
-          "ret_20d": -1.75,
+          "day_pct": 0.84,
+          "ret_5d": 2.32,
+          "ret_20d": -1.74,
           "rel_strength_20d": 0.0,
           "rsi14": 46.1,
           "sma20": 736.48,
           "sma50": 755.94,
-          "vol_ratio": 0.57,
+          "vol_ratio": 0.63,
           "score": 55.5,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Trading below 50d moving average ($755.94) \u2022 Attractive swing entry on cooldown (RSI 46.1)",
-          "target_price": 798.07,
-          "stop_price": 694.61,
+          "target_price": 798.17,
+          "stop_price": 694.71,
           "sparkline": [
             {
               "h": 26,
@@ -127808,9 +127808,9 @@
               "close": 732.92
             },
             {
-              "h": 24,
+              "h": 27,
               "up": true,
-              "close": 738.95
+              "close": 739.05
             }
           ]
         },
@@ -127820,24 +127820,24 @@
           "sector": "Tech Index",
           "bucket": "Core",
           "max_weight": 0.18,
-          "price": 670.12,
-          "day_open": 661.37,
+          "price": 670.01,
+          "day_open": 661.38,
           "day_high": 671.0,
           "day_low": 659.5,
-          "day_pct": 1.82,
-          "ret_5d": 2.93,
-          "ret_20d": -1.61,
-          "rel_strength_20d": 0.14,
+          "day_pct": 1.8,
+          "ret_5d": 2.92,
+          "ret_20d": -1.63,
+          "rel_strength_20d": 0.11,
           "rsi14": 48.8,
-          "sma20": 661.35,
+          "sma20": 661.34,
           "sma50": 703.04,
-          "vol_ratio": 0.75,
+          "vol_ratio": 0.78,
           "score": 53.9,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
           "reason": "Trading below 50d moving average ($703.04) \u2022 Healthy momentum zone (RSI 48.8)",
-          "target_price": 723.73,
-          "stop_price": 629.91,
+          "target_price": 723.61,
+          "stop_price": 629.81,
           "sparkline": [
             {
               "h": 31,
@@ -127895,9 +127895,9 @@
               "close": 658.15
             },
             {
-              "h": 34,
+              "h": 36,
               "up": true,
-              "close": 670.12
+              "close": 670.01
             }
           ]
         },
@@ -127908,18 +127908,18 @@
           "bucket": "Core",
           "max_weight": 0.14,
           "price": 475.46,
-          "day_open": 484.42,
+          "day_open": 484.3,
           "day_high": 484.8,
           "day_low": 471.96,
           "day_pct": -2.41,
           "ret_5d": -3.46,
           "ret_20d": -6.24,
-          "rel_strength_20d": -4.49,
+          "rel_strength_20d": -4.51,
           "rsi14": 20.1,
           "sma20": 511.95,
           "sma50": 518.8,
-          "vol_ratio": 1.05,
-          "score": 36.9,
+          "vol_ratio": 1.15,
+          "score": 36.8,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
           "reason": "Trading below 50d moving average ($518.80) \u2022 Deeply oversold (RSI 20.1)",
@@ -127982,7 +127982,7 @@
               "close": 487.2
             },
             {
-              "h": 66,
+              "h": 72,
               "up": false,
               "close": 475.46
             }
@@ -127995,17 +127995,17 @@
           "bucket": "Core",
           "max_weight": 0.12,
           "price": 351.19,
-          "day_open": 350.93,
+          "day_open": 350.98,
           "day_high": 351.72,
           "day_low": 348.45,
           "day_pct": -0.79,
           "ret_5d": 0.6,
           "ret_20d": 3.8,
-          "rel_strength_20d": 5.55,
+          "rel_strength_20d": 5.54,
           "rsi14": 52.8,
           "sma20": 350.26,
           "sma50": 344.08,
-          "vol_ratio": 0.64,
+          "vol_ratio": 0.74,
           "score": 94.5,
           "signal": "BUY",
           "setup_tag": "Steady Momentum",
@@ -128069,7 +128069,7 @@
               "close": 354.0
             },
             {
-              "h": 40,
+              "h": 46,
               "up": false,
               "close": 351.19
             }
@@ -128088,11 +128088,11 @@
           "day_pct": 1.63,
           "ret_5d": 6.34,
           "ret_20d": 7.52,
-          "rel_strength_20d": 9.27,
+          "rel_strength_20d": 9.26,
           "rsi14": 56.2,
           "sma20": 284.42,
           "sma50": 314.61,
-          "vol_ratio": 0.87,
+          "vol_ratio": 1.02,
           "score": 69.6,
           "signal": "HOLD",
           "setup_tag": "Below 50d Trend",
@@ -128156,7 +128156,7 @@
               "close": 295.16
             },
             {
-              "h": 49,
+              "h": 58,
               "up": true,
               "close": 299.98
             }
@@ -128175,11 +128175,11 @@
           "day_pct": 1.45,
           "ret_5d": 2.78,
           "ret_20d": 6.86,
-          "rel_strength_20d": 8.61,
+          "rel_strength_20d": 8.6,
           "rsi14": 45.0,
           "sma20": 259.47,
           "sma50": 255.36,
-          "vol_ratio": 1.12,
+          "vol_ratio": 1.14,
           "score": 96.0,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
@@ -128243,7 +128243,7 @@
               "close": 258.74
             },
             {
-              "h": 75,
+              "h": 76,
               "up": true,
               "close": 262.48
             }
@@ -128256,17 +128256,17 @@
           "bucket": "Swing",
           "max_weight": 0.14,
           "price": 156.67,
-          "day_open": 157.1,
+          "day_open": 157.04,
           "day_high": 159.98,
           "day_low": 155.57,
           "day_pct": 2.7,
           "ret_5d": -5.08,
           "ret_20d": -22.46,
-          "rel_strength_20d": -20.72,
+          "rel_strength_20d": -20.73,
           "rsi14": 44.7,
           "sma20": 164.44,
           "sma50": 199.47,
-          "vol_ratio": 0.61,
+          "vol_ratio": 0.63,
           "score": 28.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -128330,7 +128330,7 @@
               "close": 152.55
             },
             {
-              "h": 28,
+              "h": 29,
               "up": true,
               "close": 156.67
             }
@@ -128349,11 +128349,11 @@
           "day_pct": 2.29,
           "ret_5d": 8.43,
           "ret_20d": 6.8,
-          "rel_strength_20d": 8.55,
+          "rel_strength_20d": 8.53,
           "rsi14": 51.5,
           "sma20": 618.48,
           "sma50": 668.84,
-          "vol_ratio": 0.81,
+          "vol_ratio": 0.87,
           "score": 57.6,
           "signal": "HOLD",
           "setup_tag": "Below 50d Trend",
@@ -128417,7 +128417,7 @@
               "close": 633.47
             },
             {
-              "h": 54,
+              "h": 58,
               "up": true,
               "close": 647.97
             }
@@ -128436,11 +128436,11 @@
           "day_pct": 5.41,
           "ret_5d": 9.03,
           "ret_20d": 6.09,
-          "rel_strength_20d": 7.84,
+          "rel_strength_20d": 7.83,
           "rsi14": 52.5,
           "sma20": 326.25,
           "sma50": 338.77,
-          "vol_ratio": 0.73,
+          "vol_ratio": 0.78,
           "score": 76.6,
           "signal": "BUY",
           "setup_tag": "Steady Momentum",
@@ -128504,7 +128504,7 @@
               "close": 324.3
             },
             {
-              "h": 39,
+              "h": 42,
               "up": true,
               "close": 341.86
             }
@@ -128516,24 +128516,24 @@
           "sector": "Foundry",
           "bucket": "Swing",
           "max_weight": 0.1,
-          "price": 378.04,
+          "price": 378.32,
           "day_open": 371.36,
           "day_high": 379.24,
           "day_low": 367.98,
-          "day_pct": 3.47,
-          "ret_5d": 3.97,
-          "ret_20d": -5.17,
-          "rel_strength_20d": -3.42,
-          "rsi14": 45.8,
-          "sma20": 372.51,
+          "day_pct": 3.54,
+          "ret_5d": 4.05,
+          "ret_20d": -5.09,
+          "rel_strength_20d": -3.36,
+          "rsi14": 45.9,
+          "sma20": 372.52,
           "sma50": 414.0,
-          "vol_ratio": 0.64,
-          "score": 33.9,
+          "vol_ratio": 0.72,
+          "score": 34.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
           "reason": "Trading below 50d moving average ($414.00) \u2022 Lagging S&P 500 (-3.4% over 20d)",
-          "target_price": 408.28,
-          "stop_price": 355.36,
+          "target_price": 408.59,
+          "stop_price": 355.62,
           "sparkline": [
             {
               "h": 29,
@@ -128591,9 +128591,9 @@
               "close": 365.37
             },
             {
-              "h": 33,
+              "h": 37,
               "up": true,
-              "close": 378.04
+              "close": 378.32
             }
           ]
         },
@@ -128610,11 +128610,11 @@
           "day_pct": 8.4,
           "ret_5d": 2.26,
           "ret_20d": -0.67,
-          "rel_strength_20d": 1.08,
+          "rel_strength_20d": 1.06,
           "rsi14": 43.8,
           "sma20": 478.12,
           "sma50": 540.26,
-          "vol_ratio": 0.6,
+          "vol_ratio": 0.63,
           "score": 31.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -128678,7 +128678,7 @@
               "close": 427.78
             },
             {
-              "h": 40,
+              "h": 41,
               "up": true,
               "close": 463.7
             }
@@ -128691,17 +128691,17 @@
           "bucket": "Swing",
           "max_weight": 0.09,
           "price": 61.02,
-          "day_open": 61.01,
+          "day_open": 61.04,
           "day_high": 61.9,
           "day_low": 60.79,
           "day_pct": -0.91,
           "ret_5d": 5.03,
           "ret_20d": -2.12,
-          "rel_strength_20d": -0.37,
+          "rel_strength_20d": -0.38,
           "rsi14": 42.4,
           "sma20": 61.54,
           "sma50": 65.5,
-          "vol_ratio": 0.75,
+          "vol_ratio": 0.83,
           "score": 38.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -128765,7 +128765,7 @@
               "close": 61.58
             },
             {
-              "h": 43,
+              "h": 47,
               "up": false,
               "close": 61.02
             }
@@ -128778,17 +128778,17 @@
           "bucket": "Swing",
           "max_weight": 0.08,
           "price": 180.55,
-          "day_open": 170.76,
+          "day_open": 170.74,
           "day_high": 182.37,
           "day_low": 170.76,
           "day_pct": 7.22,
           "ret_5d": 13.3,
           "ret_20d": 1.24,
-          "rel_strength_20d": 2.99,
+          "rel_strength_20d": 2.97,
           "rsi14": 57.6,
           "sma20": 164.42,
           "sma50": 182.22,
-          "vol_ratio": 0.99,
+          "vol_ratio": 1.05,
           "score": 47.9,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -128852,7 +128852,7 @@
               "close": 168.39
             },
             {
-              "h": 70,
+              "h": 74,
               "up": true,
               "close": 180.55
             }
@@ -128871,11 +128871,11 @@
           "day_pct": -0.31,
           "ret_5d": 2.73,
           "ret_20d": -1.59,
-          "rel_strength_20d": 0.16,
+          "rel_strength_20d": 0.15,
           "rsi14": 44.7,
           "sma20": 35.35,
           "sma50": 34.49,
-          "vol_ratio": 1.07,
+          "vol_ratio": 1.09,
           "score": 78.3,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
@@ -128939,7 +128939,7 @@
               "close": 35.44
             },
             {
-              "h": 85,
+              "h": 87,
               "up": false,
               "close": 35.33
             }
@@ -128951,24 +128951,24 @@
           "sector": "Financials",
           "bucket": "Defensive",
           "max_weight": 0.12,
-          "price": 574.23,
+          "price": 573.72,
           "day_open": 574.09,
           "day_high": 577.73,
-          "day_low": 573.88,
-          "day_pct": 0.02,
-          "ret_5d": 0.33,
-          "ret_20d": 3.26,
-          "rel_strength_20d": 5.01,
-          "rsi14": 40.9,
-          "sma20": 578.16,
-          "sma50": 544.58,
-          "vol_ratio": 0.39,
-          "score": 88.4,
+          "day_low": 573.72,
+          "day_pct": -0.07,
+          "ret_5d": 0.24,
+          "ret_20d": 3.17,
+          "rel_strength_20d": 4.9,
+          "rsi14": 40.5,
+          "sma20": 578.14,
+          "sma50": 544.56,
+          "vol_ratio": 0.61,
+          "score": 88.2,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Constructive dip toward 50d support ($544.58) \u2022 Attractive swing entry on cooldown (RSI 40.9)",
-          "target_price": 620.17,
-          "stop_price": 539.78,
+          "reason": "Constructive dip toward 50d support ($544.56) \u2022 Attractive swing entry on cooldown (RSI 40.5)",
+          "target_price": 619.62,
+          "stop_price": 539.3,
           "sparkline": [
             {
               "h": 65,
@@ -129026,9 +129026,9 @@
               "close": 574.12
             },
             {
-              "h": 29,
-              "up": true,
-              "close": 574.23
+              "h": 45,
+              "up": false,
+              "close": 573.72
             }
           ]
         },
@@ -129038,24 +129038,24 @@
           "sector": "Banking",
           "bucket": "Defensive",
           "max_weight": 0.1,
-          "price": 324.29,
+          "price": 324.11,
           "day_open": 324.94,
           "day_high": 326.1,
           "day_low": 322.95,
-          "day_pct": 0.61,
-          "ret_5d": 2.41,
-          "ret_20d": -4.78,
-          "rel_strength_20d": -3.03,
-          "rsi14": 34.3,
-          "sma20": 331.08,
+          "day_pct": 0.56,
+          "ret_5d": 2.35,
+          "ret_20d": -4.84,
+          "rel_strength_20d": -3.1,
+          "rsi14": 34.1,
+          "sma20": 331.07,
           "sma50": 333.7,
-          "vol_ratio": 0.5,
+          "vol_ratio": 0.77,
           "score": 53.3,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Trading below 50d moving average ($333.70) \u2022 Attractive swing entry on cooldown (RSI 34.3)",
-          "target_price": 350.23,
-          "stop_price": 304.83,
+          "reason": "Trading below 50d moving average ($333.70) \u2022 Attractive swing entry on cooldown (RSI 34.1)",
+          "target_price": 350.04,
+          "stop_price": 304.66,
           "sparkline": [
             {
               "h": 34,
@@ -129113,9 +129113,9 @@
               "close": 322.31
             },
             {
-              "h": 29,
+              "h": 45,
               "up": true,
-              "close": 324.29
+              "close": 324.11
             }
           ]
         },
@@ -129132,11 +129132,11 @@
           "day_pct": -0.25,
           "ret_5d": -1.9,
           "ret_20d": 3.51,
-          "rel_strength_20d": 5.26,
+          "rel_strength_20d": 5.24,
           "rsi14": 54.4,
           "sma20": 1082.53,
           "sma50": 1009.32,
-          "vol_ratio": 0.81,
+          "vol_ratio": 1.02,
           "score": 92.0,
           "signal": "BUY",
           "setup_tag": "Pullback to Support",
@@ -129200,7 +129200,7 @@
               "close": 1079.73
             },
             {
-              "h": 50,
+              "h": 63,
               "up": false,
               "close": 1077.06
             }
@@ -129212,24 +129212,24 @@
           "sector": "Healthcare",
           "bucket": "Defensive",
           "max_weight": 0.09,
-          "price": 1378.58,
+          "price": 1376.94,
           "day_open": 1401.93,
           "day_high": 1420.17,
           "day_low": 1372.74,
-          "day_pct": -1.13,
-          "ret_5d": 1.02,
-          "ret_20d": -2.3,
-          "rel_strength_20d": -0.55,
-          "rsi14": 37.9,
-          "sma20": 1397.82,
-          "sma50": 1295.86,
-          "vol_ratio": 0.93,
+          "day_pct": -1.25,
+          "ret_5d": 0.9,
+          "ret_20d": -2.41,
+          "rel_strength_20d": -0.68,
+          "rsi14": 37.6,
+          "sma20": 1397.73,
+          "sma50": 1295.83,
+          "vol_ratio": 1.24,
           "score": 78.3,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Constructive dip toward 50d support ($1295.86) \u2022 Attractive swing entry on cooldown (RSI 37.9)",
-          "target_price": 1488.87,
-          "stop_price": 1295.87,
+          "reason": "Constructive dip toward 50d support ($1295.83) \u2022 Attractive swing entry on cooldown (RSI 37.6)",
+          "target_price": 1487.1,
+          "stop_price": 1294.32,
           "sparkline": [
             {
               "h": 42,
@@ -129287,9 +129287,9 @@
               "close": 1394.32
             },
             {
-              "h": 60,
+              "h": 80,
               "up": false,
-              "close": 1378.58
+              "close": 1376.94
             }
           ]
         },
@@ -129299,24 +129299,24 @@
           "sector": "Precious Metals",
           "bucket": "Defensive",
           "max_weight": 0.08,
-          "price": 330.66,
+          "price": 330.62,
           "day_open": 333.17,
           "day_high": 334.71,
           "day_low": 329.4,
-          "day_pct": -0.45,
-          "ret_5d": -0.71,
-          "ret_20d": -8.57,
-          "rel_strength_20d": -6.82,
+          "day_pct": -0.46,
+          "ret_5d": -0.72,
+          "ret_20d": -8.58,
+          "rel_strength_20d": -6.84,
           "rsi14": 25.2,
-          "sma20": 349.6,
+          "sma20": 349.59,
           "sma50": 367.03,
-          "vol_ratio": 0.82,
-          "score": 42.6,
+          "vol_ratio": 0.87,
+          "score": 42.5,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
           "reason": "Trading below 50d moving average ($367.03) \u2022 Deeply oversold (RSI 25.2)",
-          "target_price": 357.11,
-          "stop_price": 310.82,
+          "target_price": 357.07,
+          "stop_price": 310.78,
           "sparkline": [
             {
               "h": 50,
@@ -129374,9 +129374,9 @@
               "close": 332.15
             },
             {
-              "h": 37,
+              "h": 40,
               "up": false,
-              "close": 330.66
+              "close": 330.62
             }
           ]
         }
@@ -129385,23 +129385,23 @@
         {
           "label": "SPY \u2014 SPDR S&P 500 ETF",
           "ticker": "SPY",
-          "value": 1349.72,
+          "value": 1349.9,
           "pct": 19.95,
-          "pnl_pct": -3.59
+          "pnl_pct": -3.58
         },
         {
           "label": "AAPL \u2014 Apple Inc.",
           "ticker": "AAPL",
           "value": 937.36,
-          "pct": 13.85,
+          "pct": 13.86,
           "pnl_pct": 2.54
         },
         {
           "label": "QQQ \u2014 Invesco QQQ Trust",
           "ticker": "QQQ",
-          "value": 914.19,
+          "value": 914.04,
           "pct": 13.51,
-          "pnl_pct": -6.72
+          "pnl_pct": -6.73
         },
         {
           "label": "SCHD \u2014 Schwab US Dividend Equity",
@@ -129413,22 +129413,22 @@
         {
           "label": "BRK-B \u2014 Berkshire Hathaway",
           "ticker": "BRK-B",
-          "value": 686.71,
-          "pct": 10.15,
-          "pnl_pct": 0.1
+          "value": 686.1,
+          "pct": 10.14,
+          "pnl_pct": 0.01
         },
         {
           "label": "LLY \u2014 Eli Lilly & Co.",
           "ticker": "LLY",
-          "value": 470.31,
-          "pct": 6.95,
-          "pnl_pct": 4.62
+          "value": 469.75,
+          "pct": 6.94,
+          "pnl_pct": 4.5
         },
         {
           "label": "AMZN \u2014 Amazon.com Inc.",
           "ticker": "AMZN",
           "value": 374.5,
-          "pct": 5.53,
+          "pct": 5.54,
           "pnl_pct": -0.69
         },
         {
@@ -129485,9 +129485,9 @@
         {
           "label": "BRK-B \u2014 Berkshire Hathaway",
           "ticker": "BRK-B",
-          "value": 302.23,
-          "pct": 4.55,
-          "pnl_pct": 0.74
+          "value": 301.96,
+          "pct": 4.54,
+          "pnl_pct": 0.65
         },
         {
           "label": "AVGO \u2014 Broadcom Inc.",
@@ -129499,9 +129499,9 @@
         {
           "label": "LLY \u2014 Eli Lilly & Co.",
           "ticker": "LLY",
-          "value": 297.06,
+          "value": 296.71,
           "pct": 4.47,
-          "pnl_pct": -0.98
+          "pnl_pct": -1.1
         },
         {
           "label": "SCHD \u2014 Schwab US Dividend Equity",
@@ -129521,7 +129521,7 @@
           "label": "CASH \u2014 Tactical Defense Shield",
           "ticker": "CASH",
           "value": 4376.58,
-          "pct": 65.86,
+          "pct": 65.87,
           "pnl_pct": 0.0
         }
       ]
