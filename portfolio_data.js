@@ -2,14 +2,14 @@ window.MARKET_INSIGHT_DATA = {
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-05 04:13 AM ET",
+  "last_updated": "2026-12-05 09:46 PM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3820.1,
-      "change": 49.2,
-      "pct": 1.3,
+      "price": 3783.3,
+      "change": 12.4,
+      "pct": 0.33,
       "up": true,
       "spark": [
         3853.0,
@@ -25,14 +25,14 @@ window.MARKET_INSIGHT_DATA = {
         3627.7,
         3679.5,
         3770.9,
-        3820.1
+        3783.3
       ]
     },
     {
       "label": "DOW 30",
       "symbol": "^DJI",
-      "price": 50760.8,
-      "change": -396.07,
+      "price": 50760.79,
+      "change": -396.08,
       "pct": -0.77,
       "up": false,
       "spark": [
@@ -49,7 +49,7 @@ window.MARKET_INSIGHT_DATA = {
         50935.33,
         51257.32,
         51156.87,
-        50760.8
+        50760.79
       ]
     },
     {
@@ -266,7 +266,7 @@ window.MARKET_INSIGHT_DATA = {
       },
       {
         "date": "2026-12-04",
-        "lesson": "Adhering strictly to rule-based stop losses during momentum deterioration prevents capital erosion and preserves liquidity for higher-ranked defensive quality setups like LLY and COST."
+        "lesson": "On 2026-12-04, Dividend Value Mutual Fund led the leaderboard (+4.29%); combining relative strength (1.05x weight) with risk discipline keeps portfolio win rate at 63.2%."
       }
     ],
     "veto_history": []
@@ -2467,7 +2467,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -5956,7 +5956,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -9479,7 +9479,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13204,7 +13204,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -17018,7 +17018,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -20831,7 +20831,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -24672,7 +24672,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -28540,7 +28540,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -32610,7 +32610,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -36820,7 +36820,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41172,7 +41172,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -45581,7 +45581,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -49963,7 +49963,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54370,7 +54370,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -58979,7 +58979,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63225,7 +63225,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67234,7 +67234,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71200,7 +71200,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75180,7 +75180,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79173,7 +79173,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83181,7 +83181,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87262,7 +87262,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91385,7 +91385,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -95493,7 +95493,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -99642,7 +99642,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -103861,7 +103861,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -108094,7 +108094,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112312,7 +112312,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -116628,7 +116628,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -120915,7 +120915,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125216,7 +125216,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-01",
       "tab_label": "Day 31 \u2022 Dec 01",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6765.08,
@@ -129646,7 +129646,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-02",
       "tab_label": "Day 32 \u2022 Dec 02",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6784.93,
@@ -134191,7 +134191,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-03",
       "tab_label": "Day 33 \u2022 Dec 03",
       "is_backtest": true,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6767.72,
@@ -138736,7 +138736,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-04",
       "tab_label": "Today \u2022 Dec 04 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-05 04:13 AM ET",
+      "updated_at": "2026-12-05 09:46 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6711.66,
@@ -138922,23 +138922,23 @@ window.MARKET_INSIGHT_DATA = {
         "market_regime": "DEFENSIVE (Cash Shield Active)"
       },
       "gemini_insight": {
-        "catalyst_headline": "Semiconductor Weakness Triggers Disciplined Stop-Loss Exit on Broadcom Amid AI Monetization Caution",
-        "veto_note": "The stop-loss on AVGO is fully approved with zero veto. Semiconductor weakness and breaks below key 50-day moving averages justify immediate risk mitigation to protect dry powder for top-ranked alternatives.",
+        "engine": "Gemini Hybrid Catalyst & Quant Engine",
+        "catalyst_headline": "Latest AVGO catalyst: \"Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?\" (TIKR).",
+        "veto_note": "Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
         "veto_trade": false,
         "vetoed_ticker": "NONE",
-        "lesson_learned": "Honoring stop-loss triggers immediately upon technical breakdown prevents tail-risk compounding and releases liquidity to allocate toward high-relative-strength defensive leaders.",
-        "ai_briefing": "Portfolio equity sits at $6,624.27 as markets exert pressure on tech and semiconductor names following negative spillover from hardware earnings reports and OpenAI projections. The algorithmic model executed a complete stop-loss liquidation on AVGO at $317.18 (-7.2% PnL), which is validated without managerial intervention. Capital preservation remains prioritized over dip-buying high-beta tech. Liquidity will be preserved to pivot toward high-conviction, top-ranked defensive compounders including Eli Lilly (LLY) and Costco (COST), which show favorable fundamentals and price stability.",
-        "engine": "Gemini 3.8 Flash Live API",
+        "lesson_learned": "On 2026-12-04, Dividend Value Mutual Fund led the leaderboard (+4.29%); combining relative strength (1.05x weight) with risk discipline keeps portfolio win rate at 63.2%.",
         "headlines_scanned": [
-          "[AVGO] Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target? (Motley Fool)",
-          "[AVGO] Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs (TipRanks)",
-          "[LLY] Eli Lilly (LLY) Could Be 6% Below Fair Value On New Cancer Data (Simply Wall St.)",
-          "[LLY] Should I Buy Biogen Stock At Its Past-Year High? (Trefis)",
-          "[COST] Costco's holiday momentum just left analysts impressed (TheStreet)",
-          "[COST] 5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027 (Insider Monkey)"
-        ]
+          "[AVGO] Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends? (TIKR)",
+          "[AVGO] Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years? (Motley Fool)",
+          "[LLY] Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next? (Motley Fool)",
+          "[LLY] AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors? (24/7 Wall St.)",
+          "[COST] Costco Has Beaten the Market for Years. Can It Keep Going in 2027? (Motley Fool)",
+          "[COST] Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to Prove the Cash Keeps Coming (TIKR)"
+        ],
+        "ai_briefing": "On 2026-12-04, the $7,000 AI Model closed at $6,624.27 (-375.73 / -5.37%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,649.31, 60/40 Balanced Fund is at $6,803.42, and 4.5% High-Yield Savings is at $7,039.81. Catalyst Check: Latest AVGO catalyst: \"Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?\" (TIKR). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk."
       },
-      "ai_briefing": "Portfolio equity sits at $6,624.27 as markets exert pressure on tech and semiconductor names following negative spillover from hardware earnings reports and OpenAI projections. The algorithmic model executed a complete stop-loss liquidation on AVGO at $317.18 (-7.2% PnL), which is validated without managerial intervention. Capital preservation remains prioritized over dip-buying high-beta tech. Liquidity will be preserved to pivot toward high-conviction, top-ranked defensive compounders including Eli Lilly (LLY) and Costco (COST), which show favorable fundamentals and price stability.",
+      "ai_briefing": "On 2026-12-04, the $7,000 AI Model closed at $6,624.27 (-375.73 / -5.37%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,649.31, 60/40 Balanced Fund is at $6,803.42, and 4.5% High-Yield Savings is at $7,039.81. Catalyst Check: Latest AVGO catalyst: \"Oracle, Broadcom and Microsoft Fell After OpenAI\u2019s Reported Revenue Miss. How Safe Are Their Dividends?\" (TIKR). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
       "todays_actions": [
         {
           "id": "2026-12-04-HOLD-LLY",
