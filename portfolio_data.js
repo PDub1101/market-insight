@@ -2,14 +2,14 @@ window.MARKET_INSIGHT_DATA = {
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-08 08:07 AM ET",
+  "last_updated": "2026-12-08 08:30 AM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3800.4,
-      "change": 15.6,
-      "pct": 0.41,
+      "price": 3791.5,
+      "change": 6.7,
+      "pct": 0.18,
       "up": true,
       "spark": [
         3741.9,
@@ -25,7 +25,7 @@ window.MARKET_INSIGHT_DATA = {
         3770.9,
         3783.3,
         3784.8,
-        3800.4
+        3791.5
       ]
     },
     {
@@ -127,12 +127,11 @@ window.MARKET_INSIGHT_DATA = {
     {
       "label": "VIX VOL",
       "symbol": "^VIX",
-      "price": 23.26,
-      "change": 1.59,
-      "pct": 7.34,
-      "up": true,
+      "price": 22.23,
+      "change": -1.03,
+      "pct": -4.43,
+      "up": false,
       "spark": [
-        24.56,
         28.44,
         35.89,
         26.62,
@@ -145,7 +144,8 @@ window.MARKET_INSIGHT_DATA = {
         18.38,
         18.46,
         21.67,
-        23.26
+        23.26,
+        22.23
       ]
     }
   ],
@@ -2499,7 +2499,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -5988,7 +5988,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -9511,7 +9511,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13236,7 +13236,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -17050,7 +17050,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -20863,7 +20863,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -24704,7 +24704,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -28572,7 +28572,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -32642,7 +32642,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -36852,7 +36852,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41204,7 +41204,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -45613,7 +45613,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -49995,7 +49995,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54402,7 +54402,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -59011,7 +59011,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63257,7 +63257,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67266,7 +67266,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71232,7 +71232,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75212,7 +75212,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79205,7 +79205,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83213,7 +83213,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87294,7 +87294,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91417,7 +91417,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -95525,7 +95525,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -99674,7 +99674,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -103893,7 +103893,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -108126,7 +108126,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112344,7 +112344,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -116660,7 +116660,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -120947,7 +120947,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125248,7 +125248,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-01",
       "tab_label": "Day 31 \u2022 Dec 01",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6765.08,
@@ -129678,7 +129678,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-02",
       "tab_label": "Day 32 \u2022 Dec 02",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6784.93,
@@ -134223,7 +134223,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-03",
       "tab_label": "Day 33 \u2022 Dec 03",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6767.72,
@@ -138768,7 +138768,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-04",
       "tab_label": "Day 34 \u2022 Dec 04",
       "is_backtest": true,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6711.66,
@@ -143269,7 +143269,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-07",
       "tab_label": "Today \u2022 Dec 07 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-08 08:07 AM ET",
+      "updated_at": "2026-12-08 08:30 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6687.18,
@@ -143456,22 +143456,22 @@ window.MARKET_INSIGHT_DATA = {
       },
       "gemini_insight": {
         "engine": "Gemini Hybrid Catalyst & Quant Engine",
-        "catalyst_headline": "Latest COST catalyst: \"Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One\" (24/7 Wall St.).",
+        "catalyst_headline": "Latest COST catalyst: \"Singing Machine Unveils the New System 1 Series: The Ultimate All-In-One Home Entertainment Centerpiece\" (GlobeNewswire).",
         "veto_note": "Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
         "veto_trade": false,
         "vetoed_ticker": "NONE",
         "lesson_learned": "On 2026-12-07, Dividend Value Mutual Fund led the leaderboard (+3.59%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 63.2%.",
         "headlines_scanned": [
-          "[COST] Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One (24/7 Wall St.)",
-          "[COST] Money expert warns Costco shoppers about a big-ticket purchase (TheStreet)",
-          "[LLY] Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally (BeInCrypto)",
-          "[LLY] Harbour BioMed Appoints Dr. Philip Just Larsen as Scientific Advisor for Obesity and Metabolic Diseases (PR Newswire)",
+          "[COST] Singing Machine Unveils the New System 1 Series: The Ultimate All-In-One Home Entertainment Centerpiece (GlobeNewswire)",
+          "[COST] If Costco Stock Looks Expensive, You Need To Read This (Trefis)",
+          "[LLY] Goldman Sachs Adjusts Price Target on Eli Lilly to $1,665 From $1,573 (MT Newswires)",
+          "[LLY] TD Cowen Adjusts Eli Lilly Price Target to $1,700 From $1,250 (MT Newswires)",
           "[SCHD] The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats\u2019 45.1% (24/7 Wall St.)",
           "[SCHD] SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year (Motley Fool)"
         ],
-        "ai_briefing": "On 2026-12-07, the $7,000 AI Model closed at $6,630.34 (-369.66 / -5.28%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,585.92, 60/40 Balanced Fund is at $6,766.57, and 4.5% High-Yield Savings is at $7,042.41. Catalyst Check: Latest COST catalyst: \"Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One\" (24/7 Wall St.). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk."
+        "ai_briefing": "On 2026-12-07, the $7,000 AI Model closed at $6,630.34 (-369.66 / -5.28%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,585.92, 60/40 Balanced Fund is at $6,766.57, and 4.5% High-Yield Savings is at $7,042.41. Catalyst Check: Latest COST catalyst: \"Singing Machine Unveils the New System 1 Series: The Ultimate All-In-One Home Entertainment Centerpiece\" (GlobeNewswire). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk."
       },
-      "ai_briefing": "On 2026-12-07, the $7,000 AI Model closed at $6,630.34 (-369.66 / -5.28%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,585.92, 60/40 Balanced Fund is at $6,766.57, and 4.5% High-Yield Savings is at $7,042.41. Catalyst Check: Latest COST catalyst: \"Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, \u2018I\u2019m Never Going to Sell a Share.\u2019 Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One\" (24/7 Wall St.). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
+      "ai_briefing": "On 2026-12-07, the $7,000 AI Model closed at $6,630.34 (-369.66 / -5.28%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,585.92, 60/40 Balanced Fund is at $6,766.57, and 4.5% High-Yield Savings is at $7,042.41. Catalyst Check: Latest COST catalyst: \"Singing Machine Unveils the New System 1 Series: The Ultimate All-In-One Home Entertainment Centerpiece\" (GlobeNewswire). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD due to negative 5-day momentum and below-50d MA trend risk.",
       "todays_actions": [
         {
           "id": "2026-12-07-HOLD-COST",
