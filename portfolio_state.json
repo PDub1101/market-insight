@@ -2,14 +2,14 @@
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-09 05:57 AM ET",
+  "last_updated": "2026-12-09 07:38 AM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3786.7,
-      "change": -10.4,
-      "pct": -0.27,
+      "price": 3782.0,
+      "change": -15.1,
+      "pct": -0.4,
       "up": false,
       "spark": [
         3685.5,
@@ -25,7 +25,7 @@
         3783.3,
         3784.8,
         3797.1,
-        3786.7
+        3782.0
       ]
     },
     {
@@ -2531,7 +2531,7 @@
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -6020,7 +6020,7 @@
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -9543,7 +9543,7 @@
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13268,7 +13268,7 @@
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -17082,7 +17082,7 @@
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -20895,7 +20895,7 @@
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -24736,7 +24736,7 @@
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -28604,7 +28604,7 @@
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -32674,7 +32674,7 @@
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -36884,7 +36884,7 @@
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41236,7 +41236,7 @@
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -45645,7 +45645,7 @@
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -50027,7 +50027,7 @@
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54434,7 +54434,7 @@
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -59043,7 +59043,7 @@
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63289,7 +63289,7 @@
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67298,7 +67298,7 @@
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71264,7 +71264,7 @@
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75244,7 +75244,7 @@
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79237,7 +79237,7 @@
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83245,7 +83245,7 @@
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87326,7 +87326,7 @@
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91449,7 +91449,7 @@
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -95557,7 +95557,7 @@
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -99706,7 +99706,7 @@
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -103925,7 +103925,7 @@
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -108158,7 +108158,7 @@
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112376,7 +112376,7 @@
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -116692,7 +116692,7 @@
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -120979,7 +120979,7 @@
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125280,7 +125280,7 @@
       "date": "2026-12-01",
       "tab_label": "Day 31 \u2022 Dec 01",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6765.08,
@@ -129710,7 +129710,7 @@
       "date": "2026-12-02",
       "tab_label": "Day 32 \u2022 Dec 02",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6784.93,
@@ -134255,7 +134255,7 @@
       "date": "2026-12-03",
       "tab_label": "Day 33 \u2022 Dec 03",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6767.72,
@@ -138800,7 +138800,7 @@
       "date": "2026-12-04",
       "tab_label": "Day 34 \u2022 Dec 04",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6711.66,
@@ -143301,7 +143301,7 @@
       "date": "2026-12-07",
       "tab_label": "Day 35 \u2022 Dec 07",
       "is_backtest": true,
-      "updated_at": "2026-12-09 05:56 AM ET",
+      "updated_at": "2026-12-09 07:37 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6687.18,
@@ -147801,7 +147801,7 @@
       "date": "2026-12-08",
       "tab_label": "Today \u2022 Dec 08 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-09 05:57 AM ET",
+      "updated_at": "2026-12-09 07:38 AM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6736.4,
@@ -147987,23 +147987,23 @@
         "market_regime": "DEFENSIVE (Cash Shield Active)"
       },
       "gemini_insight": {
-        "catalyst_headline": "Healthcare innovation headlines spotlight Eli Lilly while dividend and value strategies sustain steady market interest",
-        "veto_note": "No trade actions recommended by the model today; capital preserved with active risk management in place.",
+        "engine": "Gemini Hybrid Catalyst & Quant Engine",
+        "catalyst_headline": "Latest LLY catalyst: \"Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.\" (Motley Fool).",
+        "veto_note": "Vetoed dip-adds on MSFT, PLTR, META, AMD, AMZN due to negative 5-day momentum and below-50d MA trend risk.",
         "veto_trade": false,
         "vetoed_ticker": "NONE",
-        "lesson_learned": "On 2026-12-08, maintaining portfolio patience with zero forced trades while outperforming the S&P 500 mutual fund ($6,646.22 vs $6,615.33) preserves liquidity and reinforces the steady 63.2% win rate.",
-        "ai_briefing": "Portfolio value stands at $6,646.22, outpacing the broad S&P 500 mutual fund benchmark ($6,615.33) while trailing the conservative 60/40 balanced allocation ($6,782.45). With no new buy or sell executions submitted for the session, top-ranked watchlist names LLY, AAPL, SCHD, and COST remain under quantitative surveillance as defensive and dividend-bearing allocations continue displaying relative resilience.",
-        "engine": "Gemini 3.8 Flash Live API",
+        "lesson_learned": "On 2026-12-08, Dividend Value Mutual Fund led the leaderboard (+3.88%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 63.2%.",
         "headlines_scanned": [
+          "[LLY] Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. (Motley Fool)",
           "[LLY] Eli Lilly's 77-pound breakthrough raises big question (TheStreet)",
-          "[LLY] Sector Update: Healthcare Stocks Lower Late Afternoon (MT Newswires)",
+          "[AAPL] Zacks Value Investor Highlights: Berkshire Hathaway, and Apple (Zacks)",
           "[AAPL] President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion (Yahoo Finance)",
-          "[AAPL] Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027 (Motley Fool)",
           "[SCHD] He\u2019ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here\u2019s the Monthly Dividend Paycheck That Money Can Add (24/7 Wall St.)",
           "[SCHD] How Much Do You Need in Dividend Stocks to Earn $3,000 a Month in Retirement in 2027? (Motley Fool)"
-        ]
+        ],
+        "ai_briefing": "On 2026-12-08, the $7,000 AI Model closed at $6,646.22 (-353.78 / -5.05%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,615.33, 60/40 Balanced Fund is at $6,782.45, and 4.5% High-Yield Savings is at $7,043.28. Catalyst Check: Latest LLY catalyst: \"Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.\" (Motley Fool). Vetoed dip-adds on MSFT, PLTR, META, AMD, AMZN due to negative 5-day momentum and below-50d MA trend risk."
       },
-      "ai_briefing": "Portfolio value stands at $6,646.22, outpacing the broad S&P 500 mutual fund benchmark ($6,615.33) while trailing the conservative 60/40 balanced allocation ($6,782.45). With no new buy or sell executions submitted for the session, top-ranked watchlist names LLY, AAPL, SCHD, and COST remain under quantitative surveillance as defensive and dividend-bearing allocations continue displaying relative resilience.",
+      "ai_briefing": "On 2026-12-08, the $7,000 AI Model closed at $6,646.22 (-353.78 / -5.05%), with Trade Win Rate at 63.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,615.33, 60/40 Balanced Fund is at $6,782.45, and 4.5% High-Yield Savings is at $7,043.28. Catalyst Check: Latest LLY catalyst: \"Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.\" (Motley Fool). Vetoed dip-adds on MSFT, PLTR, META, AMD, AMZN due to negative 5-day momentum and below-50d MA trend risk.",
       "todays_actions": [
         {
           "id": "2026-12-08-HOLD-LLY",
