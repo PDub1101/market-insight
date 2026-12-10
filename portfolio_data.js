@@ -2,14 +2,14 @@ window.MARKET_INSIGHT_DATA = {
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-10 04:06 PM ET",
+  "last_updated": "2026-12-10 04:31 PM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3717.8,
-      "change": -84.0,
-      "pct": -2.21,
+      "price": 3710.6,
+      "change": -91.2,
+      "pct": -2.4,
       "up": false,
       "spark": [
         3515.4,
@@ -25,7 +25,7 @@ window.MARKET_INSIGHT_DATA = {
         3784.8,
         3797.1,
         3801.8,
-        3717.8
+        3710.6
       ]
     },
     {
@@ -103,9 +103,9 @@ window.MARKET_INSIGHT_DATA = {
     {
       "label": "RUSSELL 2K",
       "symbol": "^RUT",
-      "price": 2657.6,
-      "change": -77.26,
-      "pct": -2.83,
+      "price": 2653.03,
+      "change": -81.83,
+      "pct": -2.99,
       "up": false,
       "spark": [
         2581.79,
@@ -121,15 +121,15 @@ window.MARKET_INSIGHT_DATA = {
         2725.26,
         2716.49,
         2734.86,
-        2657.6
+        2653.03
       ]
     },
     {
       "label": "VIX VOL",
       "symbol": "^VIX",
-      "price": 25.83,
-      "change": 5.1,
-      "pct": 24.6,
+      "price": 26.23,
+      "change": 5.5,
+      "pct": 26.53,
       "up": true,
       "spark": [
         26.62,
@@ -145,7 +145,7 @@ window.MARKET_INSIGHT_DATA = {
         23.26,
         21.83,
         20.73,
-        25.83
+        26.23
       ]
     }
   ],
@@ -282,7 +282,7 @@ window.MARKET_INSIGHT_DATA = {
       },
       {
         "date": "2026-12-10",
-        "lesson": "On 2026-12-10, staying on the sidelines during broad macro drawdowns protected portfolio alpha ($6,572.79 vs S&P 500 $6,426.83) and reinforced the discipline of avoiding forced entries into high volatility."
+        "lesson": "On 2026-12-10, High-Yield Savings (4.50% APY) led the leaderboard (+0.64%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 57.9%."
       }
     ],
     "veto_history": []
@@ -1255,8 +1255,8 @@ window.MARKET_INSIGHT_DATA = {
         "rec_price": 1066.32,
         "rec_dollars": 251.89,
         "shares": 0.236224,
-        "score": 93.9,
-        "reason": "Maintain disciplined allocation; #1 model score (93.9/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
+        "score": 94.0,
+        "reason": "Maintain disciplined allocation; #1 model score (94.0/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
       }
     ]
   },
@@ -2228,8 +2228,8 @@ window.MARKET_INSIGHT_DATA = {
         "rec_price": 1066.32,
         "rec_dollars": 251.89,
         "shares": 0.236224,
-        "score": 93.9,
-        "reason": "Maintain disciplined allocation; #1 model score (93.9/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
+        "score": 94.0,
+        "reason": "Maintain disciplined allocation; #1 model score (94.0/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
       }
     ]
   },
@@ -2595,7 +2595,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -6084,7 +6084,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -9607,7 +9607,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13332,7 +13332,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -17146,7 +17146,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -20959,7 +20959,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -24800,7 +24800,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -28668,7 +28668,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -32738,7 +32738,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -36948,7 +36948,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41300,7 +41300,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -45709,7 +45709,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -50091,7 +50091,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54498,7 +54498,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -59107,7 +59107,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63353,7 +63353,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67362,7 +67362,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71328,7 +71328,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75308,7 +75308,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79301,7 +79301,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83309,7 +83309,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87390,7 +87390,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91513,7 +91513,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -95621,7 +95621,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -99770,7 +99770,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -103989,7 +103989,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -108222,7 +108222,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112440,7 +112440,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -116756,7 +116756,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -121043,7 +121043,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125344,7 +125344,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-01",
       "tab_label": "Day 31 \u2022 Dec 01",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6765.08,
@@ -129774,7 +129774,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-02",
       "tab_label": "Day 32 \u2022 Dec 02",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6784.93,
@@ -134319,7 +134319,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-03",
       "tab_label": "Day 33 \u2022 Dec 03",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6767.72,
@@ -138864,7 +138864,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-04",
       "tab_label": "Day 34 \u2022 Dec 04",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6711.66,
@@ -143365,7 +143365,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-07",
       "tab_label": "Day 35 \u2022 Dec 07",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6687.18,
@@ -147865,7 +147865,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-08",
       "tab_label": "Day 36 \u2022 Dec 08",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6736.4,
@@ -152379,7 +152379,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-09",
       "tab_label": "Day 37 \u2022 Dec 09",
       "is_backtest": true,
-      "updated_at": "2026-12-10 04:05 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6713.01,
@@ -156907,45 +156907,45 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-10",
       "tab_label": "Today \u2022 Dec 10 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-10 04:06 PM ET",
+      "updated_at": "2026-12-10 04:31 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
-        "total_value": 6530.39,
-        "invested_value": 6483.49,
+        "total_value": 6530.01,
+        "invested_value": 6483.11,
         "cash_reserve": 46.9,
         "day_open": 6655.19,
         "day_high": 6737.98,
         "day_low": 6514.66,
-        "day_change_dollars": -182.62,
-        "day_change_pct": -2.72,
-        "total_gain_dollars": -469.61,
+        "day_change_dollars": -183.0,
+        "day_change_pct": -2.73,
+        "total_gain_dollars": -469.99,
         "total_gain_pct": -6.71,
         "uninvested_cash_value": 7000.0,
-        "spy_benchmark_value": 6426.83,
-        "spy_gain_dollars": -573.17,
-        "spy_gain_pct": -8.19,
-        "balanced_60_40_value": 6684.36,
+        "spy_benchmark_value": 6424.82,
+        "spy_gain_dollars": -575.18,
+        "spy_gain_pct": -8.22,
+        "balanced_60_40_value": 6683.75,
         "hysa_value": 7045.02,
-        "alpha_dollars": 103.56,
-        "alpha_pct": 1.48,
+        "alpha_dollars": 105.19,
+        "alpha_pct": 1.51,
         "win_rate": 41.4
       },
       "portfolio_v2": {
         "starting_capital": 7000.0,
-        "total_value": 6572.79,
-        "invested_value": 2212.51,
+        "total_value": 6572.82,
+        "invested_value": 2212.54,
         "cash_reserve": 4360.28,
-        "day_change_dollars": -57.34,
+        "day_change_dollars": -57.31,
         "day_change_pct": -0.86,
-        "total_gain_dollars": -427.21,
+        "total_gain_dollars": -427.18,
         "total_gain_pct": -6.1,
-        "spy_benchmark_value": 6426.83,
-        "spy_gain_dollars": -573.17,
-        "spy_gain_pct": -8.19,
-        "balanced_60_40_value": 6684.36,
+        "spy_benchmark_value": 6424.82,
+        "spy_gain_dollars": -575.18,
+        "spy_gain_pct": -8.22,
+        "balanced_60_40_value": 6683.75,
         "hysa_value": 7045.02,
-        "alpha_dollars": 145.96,
-        "alpha_pct": 2.09,
+        "alpha_dollars": 148.0,
+        "alpha_pct": 2.12,
         "win_rate": 57.9
       },
       "alternative_options": [
@@ -156959,7 +156959,7 @@ window.MARKET_INSIGHT_DATA = {
           "rank": 1,
           "gain_dollars": 45.02,
           "gain_pct": 0.64,
-          "model_edge_dollars": -472.23,
+          "model_edge_dollars": -472.2,
           "model_edge_pct": -6.75
         },
         {
@@ -156972,7 +156972,7 @@ window.MARKET_INSIGHT_DATA = {
           "rank": 2,
           "gain_dollars": 22.49,
           "gain_pct": 0.32,
-          "model_edge_dollars": -449.7,
+          "model_edge_dollars": -449.67,
           "model_edge_pct": -6.42
         },
         {
@@ -156985,7 +156985,7 @@ window.MARKET_INSIGHT_DATA = {
           "rank": 3,
           "gain_dollars": 0.0,
           "gain_pct": 0.0,
-          "model_edge_dollars": -427.21,
+          "model_edge_dollars": -427.18,
           "model_edge_pct": -6.1
         },
         {
@@ -156993,24 +156993,24 @@ window.MARKET_INSIGHT_DATA = {
           "name": "60/40 Balanced Mutual Fund",
           "subtitle": "VBIAX Style (60% Stocks / 40% US Bonds)",
           "category": "Retirement Mutual Fund",
-          "value": 6684.36,
+          "value": 6683.75,
           "is_model": false,
           "rank": 4,
-          "gain_dollars": -315.64,
-          "gain_pct": -4.51,
-          "model_edge_dollars": -111.57,
-          "model_edge_pct": -1.59
+          "gain_dollars": -316.25,
+          "gain_pct": -4.52,
+          "model_edge_dollars": -110.93,
+          "model_edge_pct": -1.58
         },
         {
           "id": "model_v2",
           "name": "Market Insight Model v2.0 (Enhanced)",
           "subtitle": "Stop-Losses (-7%) \u2022 Cash Shield \u2022 Gemini AI Veto",
           "category": "Active AI Model v2.0",
-          "value": 6572.79,
+          "value": 6572.82,
           "is_model": false,
           "is_model_v2": true,
           "rank": 5,
-          "gain_dollars": -427.21,
+          "gain_dollars": -427.18,
           "gain_pct": -6.1,
           "model_edge_dollars": 0.0,
           "model_edge_pct": 0.0
@@ -157020,13 +157020,13 @@ window.MARKET_INSIGHT_DATA = {
           "name": "Market Insight Model v1.0 (Baseline)",
           "subtitle": "19 Static Equities \u2022 Partial Trims \u2022 97% Invested",
           "category": "Legacy AI Baseline",
-          "value": 6530.39,
+          "value": 6530.01,
           "is_model": true,
           "is_model_v1": true,
           "rank": 6,
-          "gain_dollars": -469.61,
+          "gain_dollars": -469.99,
           "gain_pct": -6.71,
-          "model_edge_dollars": 42.4,
+          "model_edge_dollars": 42.81,
           "model_edge_pct": 0.61
         },
         {
@@ -157034,26 +157034,26 @@ window.MARKET_INSIGHT_DATA = {
           "name": "S&P 500 Index Mutual Fund",
           "subtitle": "VFIAX / SPY (500 Largest US Companies)",
           "category": "Stock Mutual Fund",
-          "value": 6426.83,
+          "value": 6424.82,
           "is_model": false,
           "rank": 7,
-          "gain_dollars": -573.17,
-          "gain_pct": -8.19,
-          "model_edge_dollars": 145.96,
-          "model_edge_pct": 2.09
+          "gain_dollars": -575.18,
+          "gain_pct": -8.22,
+          "model_edge_dollars": 148.0,
+          "model_edge_pct": 2.11
         },
         {
           "id": "gold_fund",
           "name": "Gold Bullion Fund (GLD)",
           "subtitle": "Physical Gold Inflation Hedge",
           "category": "Precious Metals",
-          "value": 6234.72,
+          "value": 6233.98,
           "is_model": false,
           "rank": 8,
-          "gain_dollars": -765.28,
-          "gain_pct": -10.93,
-          "model_edge_dollars": 338.07,
-          "model_edge_pct": 4.83
+          "gain_dollars": -766.02,
+          "gain_pct": -10.94,
+          "model_edge_dollars": 338.84,
+          "model_edge_pct": 4.84
         },
         {
           "id": "qqq_growth",
@@ -157065,7 +157065,7 @@ window.MARKET_INSIGHT_DATA = {
           "rank": 9,
           "gain_dollars": -835.68,
           "gain_pct": -11.94,
-          "model_edge_dollars": 408.47,
+          "model_edge_dollars": 408.5,
           "model_edge_pct": 5.84
         }
       ],
@@ -157085,7 +157085,7 @@ window.MARKET_INSIGHT_DATA = {
           "BRK-B"
         ],
         "learning_note": "Self-Learning Update (Historical Win Rate 26% across 23 calls): trimmed Dip weight to 0.78x; reduced Trend weight to 0.90x; raised Relative Strength weight to 1.12x to favor S&P 500 outperformers; applied cooldown penalty (-7 pts) to lagging pick(s): MSFT, AMZN, PLTR, META, AMD, SCHD, BRK-B. Active BUY threshold set to 72.5/100.",
-        "spy_sma50": 750.0974000000001
+        "spy_sma50": 750.0930000000001
       },
       "strength_meter": {
         "bullish_count": 3,
@@ -157095,23 +157095,23 @@ window.MARKET_INSIGHT_DATA = {
         "market_regime": "DEFENSIVE (Cash Shield Active)"
       },
       "gemini_insight": {
-        "catalyst_headline": "Market drops sharply as Dow plunges 1,500 points on hawkish Fed signals and resurging AI anxiety",
-        "veto_note": "No trades were generated or proposed today; algorithmic cash preservation is maintained amidst broad market turbulence.",
+        "engine": "Gemini Hybrid Catalyst & Quant Engine",
+        "catalyst_headline": "Latest COST catalyst: \"Costco: Fiscal Q1 Earnings Snapshot\" (Associated Press).",
+        "veto_note": "Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD, SCHD, BRK-B due to negative 5-day momentum and below-50d MA trend risk.",
         "veto_trade": false,
         "vetoed_ticker": "NONE",
-        "lesson_learned": "On 2026-12-10, staying on the sidelines during broad macro drawdowns protected portfolio alpha ($6,572.79 vs S&P 500 $6,426.83) and reinforced the discipline of avoiding forced entries into high volatility.",
-        "ai_briefing": "Broad markets suffered severe liquidations with the Dow dropping 1,500 points on resurgent rate concerns and AI sentiment contraction. With no active trade signals executed today, the portfolio avoided sharp downside exposure and preserved cash cushion.",
-        "engine": "Gemini 3.8 Flash Live API",
+        "lesson_learned": "On 2026-12-10, High-Yield Savings (4.50% APY) led the leaderboard (+0.64%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 57.9%.",
         "headlines_scanned": [
-          "[COST] Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns (Yahoo Finance)",
-          "[COST] Costco Earnings Due; Its Surging Sales Face A Rising-Rates Test (Investor's Business Daily)",
+          "[COST] Costco: Fiscal Q1 Earnings Snapshot (Associated Press)",
+          "[COST] Costco Wholesale Fiscal Q1 Earnings, Revenue Rise (MT Newswires)",
+          "[LLY] MBX Rattled Eli Lilly's Weight-Loss Kingdom \u2014 And Catapulted 64%. What's Next? (Investor's Business Daily)",
           "[LLY] FDA calls out Lilly trial clinical investigator\u2019s research conduct in warning letter (Clinical Trials Arena)",
-          "[LLY] Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027? (Motley Fool)",
           "[AAPL] The Walton Family\u2019s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter (24/7 Wall St.)",
           "[AAPL] How the Fed just crushed the stock market (Yahoo Finance)"
-        ]
+        ],
+        "ai_briefing": "On 2026-12-10, the $7,000 AI Model closed at $6,572.82 (-427.18 / -6.10%), with Trade Win Rate at 57.9%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,424.82, 60/40 Balanced Fund is at $6,683.75, and 4.5% High-Yield Savings is at $7,045.02. Catalyst Check: Latest COST catalyst: \"Costco: Fiscal Q1 Earnings Snapshot\" (Associated Press). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD, SCHD, BRK-B due to negative 5-day momentum and below-50d MA trend risk."
       },
-      "ai_briefing": "Broad markets suffered severe liquidations with the Dow dropping 1,500 points on resurgent rate concerns and AI sentiment contraction. With no active trade signals executed today, the portfolio avoided sharp downside exposure and preserved cash cushion.",
+      "ai_briefing": "On 2026-12-10, the $7,000 AI Model closed at $6,572.82 (-427.18 / -6.10%), with Trade Win Rate at 57.9%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,424.82, 60/40 Balanced Fund is at $6,683.75, and 4.5% High-Yield Savings is at $7,045.02. Catalyst Check: Latest COST catalyst: \"Costco: Fiscal Q1 Earnings Snapshot\" (Associated Press). Vetoed dip-adds on MSFT, AMZN, PLTR, META, AMD, SCHD, BRK-B due to negative 5-day momentum and below-50d MA trend risk.",
       "todays_actions": [
         {
           "id": "2026-12-10-HOLD-COST",
@@ -157124,8 +157124,8 @@ window.MARKET_INSIGHT_DATA = {
           "rec_price": 1066.32,
           "rec_dollars": 251.89,
           "shares": 0.236224,
-          "score": 93.9,
-          "reason": "Maintain disciplined allocation; #1 model score (93.9/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
+          "score": 94.0,
+          "reason": "Maintain disciplined allocation; #1 model score (94.0/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
         }
       ],
       "todays_actions_v2": [],
@@ -157137,16 +157137,16 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "shares": 1.8265,
           "avg_entry": 766.48,
-          "current_price": 703.72,
-          "day_pct": -2.9,
+          "current_price": 703.5,
+          "day_pct": -2.93,
           "cost_basis": 1400.0,
-          "market_value": 1285.37,
-          "pnl_dollars": -114.63,
-          "pnl_pct": -8.19,
+          "market_value": 1284.97,
+          "pnl_dollars": -115.03,
+          "pnl_pct": -8.22,
           "score": 43.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
-          "reason": "Trading below 50d moving average ($750.10)",
+          "reason": "Trading below 50d moving average ($750.09)",
           "sparkline": [
             {
               "h": 88,
@@ -157204,9 +157204,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 724.75
             },
             {
-              "h": 88,
+              "h": 90,
               "up": false,
-              "close": 703.72
+              "close": 703.5
             }
           ]
         },
@@ -157223,7 +157223,7 @@ window.MARKET_INSIGHT_DATA = {
           "market_value": 911.31,
           "pnl_dollars": -2.83,
           "pnl_pct": -0.31,
-          "score": 62.3,
+          "score": 62.4,
           "signal": "HOLD",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Trading below 50d moving average ($345.80) \u2022 Attractive swing entry on cooldown (RSI 43.1)",
@@ -157284,7 +157284,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 352.27
             },
             {
-              "h": 58,
+              "h": 62,
               "up": false,
               "close": 341.43
             }
@@ -157364,7 +157364,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 653.69
             },
             {
-              "h": 67,
+              "h": 68,
               "up": false,
               "close": 632.6
             }
@@ -157383,7 +157383,7 @@ window.MARKET_INSIGHT_DATA = {
           "market_value": 818.09,
           "pnl_dollars": -29.02,
           "pnl_pct": -3.43,
-          "score": 52.0,
+          "score": 52.1,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
           "reason": "Trading below 50d moving average ($34.80) \u2022 Healthy momentum zone (RSI 51.7)",
@@ -157457,12 +157457,12 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "shares": 1.1959,
           "avg_entry": 573.65,
-          "current_price": 563.59,
-          "day_pct": -1.38,
+          "current_price": 563.55,
+          "day_pct": -1.39,
           "cost_basis": 686.02,
-          "market_value": 673.99,
-          "pnl_dollars": -12.03,
-          "pnl_pct": -1.75,
+          "market_value": 673.94,
+          "pnl_dollars": -12.08,
+          "pnl_pct": -1.76,
           "score": 82.5,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
@@ -157524,9 +157524,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 571.49
             },
             {
-              "h": 46,
+              "h": 66,
               "up": false,
-              "close": 563.59
+              "close": 563.55
             }
           ]
         },
@@ -157537,16 +157537,16 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "shares": 0.3412,
           "avg_entry": 1317.63,
-          "current_price": 1369.78,
-          "day_pct": -2.69,
+          "current_price": 1369.98,
+          "day_pct": -2.68,
           "cost_basis": 449.52,
-          "market_value": 467.31,
-          "pnl_dollars": 17.79,
-          "pnl_pct": 3.96,
+          "market_value": 467.38,
+          "pnl_dollars": 17.86,
+          "pnl_pct": 3.97,
           "score": 85.0,
           "signal": "BUY",
           "setup_tag": "Pullback to Support",
-          "reason": "Constructive dip toward 50d support ($1328.68) \u2022 Healthy momentum zone (RSI 53.7)",
+          "reason": "Constructive dip toward 50d support ($1328.69) \u2022 Healthy momentum zone (RSI 53.8)",
           "sparkline": [
             {
               "h": 62,
@@ -157604,9 +157604,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1407.69
             },
             {
-              "h": 42,
+              "h": 58,
               "up": false,
-              "close": 1369.78
+              "close": 1369.98
             }
           ]
         },
@@ -157684,7 +157684,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 257.55
             },
             {
-              "h": 53,
+              "h": 54,
               "up": false,
               "close": 249.89
             }
@@ -157764,7 +157764,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 188.41
             },
             {
-              "h": 57,
+              "h": 58,
               "up": false,
               "close": 180.87
             }
@@ -157844,7 +157844,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 651.17
             },
             {
-              "h": 68,
+              "h": 70,
               "up": false,
               "close": 649.34
             }
@@ -157863,7 +157863,7 @@ window.MARKET_INSIGHT_DATA = {
           "market_value": 251.89,
           "pnl_dollars": 17.73,
           "pnl_pct": 7.57,
-          "score": 93.9,
+          "score": 94.0,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)",
@@ -157924,7 +157924,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1081.25
             },
             {
-              "h": 55,
+              "h": 59,
               "up": false,
               "close": 1066.32
             }
@@ -158004,7 +158004,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 457.89
             },
             {
-              "h": 57,
+              "h": 59,
               "up": false,
               "close": 441.6
             }
@@ -158084,7 +158084,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 437.85
             },
             {
-              "h": 47,
+              "h": 50,
               "up": false,
               "close": 407.45
             }
@@ -158105,7 +158105,7 @@ window.MARKET_INSIGHT_DATA = {
           "market_value": 911.31,
           "pnl_dollars": -2.83,
           "pnl_pct": -0.31,
-          "score": 62.3,
+          "score": 62.4,
           "signal": "HOLD",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Trading below 50d moving average ($345.80) \u2022 Attractive swing entry on cooldown (RSI 43.1)",
@@ -158166,7 +158166,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 352.27
             },
             {
-              "h": 58,
+              "h": 62,
               "up": false,
               "close": 341.43
             }
@@ -158179,12 +158179,12 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "shares": 0.5263,
           "avg_entry": 570.0,
-          "current_price": 563.59,
-          "day_pct": -1.38,
+          "current_price": 563.55,
+          "day_pct": -1.39,
           "cost_basis": 300.0,
-          "market_value": 296.63,
-          "pnl_dollars": -3.37,
-          "pnl_pct": -1.12,
+          "market_value": 296.61,
+          "pnl_dollars": -3.39,
+          "pnl_pct": -1.13,
           "score": 82.5,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
@@ -158246,9 +158246,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 571.49
             },
             {
-              "h": 46,
+              "h": 66,
               "up": false,
-              "close": 563.59
+              "close": 563.55
             }
           ]
         },
@@ -158259,16 +158259,16 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "shares": 0.2155,
           "avg_entry": 1392.22,
-          "current_price": 1369.78,
-          "day_pct": -2.69,
+          "current_price": 1369.98,
+          "day_pct": -2.68,
           "cost_basis": 300.0,
-          "market_value": 295.16,
-          "pnl_dollars": -4.84,
-          "pnl_pct": -1.61,
+          "market_value": 295.21,
+          "pnl_dollars": -4.79,
+          "pnl_pct": -1.6,
           "score": 85.0,
           "signal": "BUY",
           "setup_tag": "Pullback to Support",
-          "reason": "Constructive dip toward 50d support ($1328.68) \u2022 Healthy momentum zone (RSI 53.7)",
+          "reason": "Constructive dip toward 50d support ($1328.69) \u2022 Healthy momentum zone (RSI 53.8)",
           "sparkline": [
             {
               "h": 62,
@@ -158326,9 +158326,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1407.69
             },
             {
-              "h": 42,
+              "h": 58,
               "up": false,
-              "close": 1369.78
+              "close": 1369.98
             }
           ]
         },
@@ -158406,7 +158406,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 257.55
             },
             {
-              "h": 53,
+              "h": 54,
               "up": false,
               "close": 249.89
             }
@@ -158425,7 +158425,7 @@ window.MARKET_INSIGHT_DATA = {
           "market_value": 213.35,
           "pnl_dollars": -6.65,
           "pnl_pct": -3.02,
-          "score": 52.0,
+          "score": 52.1,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
           "reason": "Trading below 50d moving average ($34.80) \u2022 Healthy momentum zone (RSI 51.7)",
@@ -158505,7 +158505,7 @@ window.MARKET_INSIGHT_DATA = {
           "market_value": 210.44,
           "pnl_dollars": 14.81,
           "pnl_pct": 7.57,
-          "score": 93.9,
+          "score": 94.0,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)",
@@ -158566,7 +158566,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1081.25
             },
             {
-              "h": 55,
+              "h": 59,
               "up": false,
               "close": 1066.32
             }
@@ -158581,8 +158581,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "SPY",
           "name": "SPDR S&P 500 ETF",
           "rec_price": 766.48,
-          "current_price": 703.72,
-          "change_pct": -8.19,
+          "current_price": 703.5,
+          "change_pct": -8.22,
           "is_win": false,
           "rec_dollars": 1400.0,
           "setup_tag": "Below 50d Trend",
@@ -158665,8 +158665,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1240.34,
-          "current_price": 1369.78,
-          "change_pct": 10.44,
+          "current_price": 1369.98,
+          "change_pct": 10.45,
           "is_win": true,
           "rec_dollars": 560.0,
           "setup_tag": "Steady Momentum",
@@ -158721,8 +158721,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1306.69,
-          "current_price": 1369.78,
-          "change_pct": 4.83,
+          "current_price": 1369.98,
+          "change_pct": 4.84,
           "is_win": true,
           "rec_dollars": 235.98,
           "setup_tag": "Breakout Accumulation",
@@ -158763,8 +158763,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1281.91,
-          "current_price": 1369.78,
-          "change_pct": 6.85,
+          "current_price": 1369.98,
+          "change_pct": 6.87,
           "is_win": true,
           "rec_dollars": 423.77,
           "setup_tag": "Trend Hold",
@@ -158805,8 +158805,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1373.7,
-          "current_price": 1369.78,
-          "change_pct": -0.29,
+          "current_price": 1369.98,
+          "change_pct": -0.27,
           "is_win": true,
           "rec_dollars": 330.5,
           "setup_tag": "Breakout Accumulation",
@@ -158861,8 +158861,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1417.54,
-          "current_price": 1369.78,
-          "change_pct": -3.37,
+          "current_price": 1369.98,
+          "change_pct": -3.36,
           "is_win": true,
           "rec_dollars": 204.63,
           "setup_tag": "Breakout Accumulation",
@@ -158917,8 +158917,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1410.99,
-          "current_price": 1369.78,
-          "change_pct": -2.92,
+          "current_price": 1369.98,
+          "change_pct": -2.91,
           "is_win": true,
           "rec_dollars": 122.21,
           "setup_tag": "Breakout Accumulation",
@@ -159141,8 +159141,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1351.12,
-          "current_price": 1369.78,
-          "change_pct": 1.38,
+          "current_price": 1369.98,
+          "change_pct": 1.4,
           "is_win": true,
           "rec_dollars": 285.41,
           "setup_tag": "Tactical Dip Buy",
@@ -159169,8 +159169,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 570.0,
-          "current_price": 563.59,
-          "change_pct": -1.12,
+          "current_price": 563.55,
+          "change_pct": -1.13,
           "is_win": false,
           "rec_dollars": 260.84,
           "setup_tag": "Steady Momentum",
@@ -159197,8 +159197,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 572.36,
-          "current_price": 563.59,
-          "change_pct": -1.53,
+          "current_price": 563.55,
+          "change_pct": -1.54,
           "is_win": false,
           "rec_dollars": 206.81,
           "setup_tag": "Steady Momentum",
@@ -159239,7 +159239,7 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 579.32,
-          "current_price": 563.59,
+          "current_price": 563.55,
           "change_pct": -2.72,
           "is_win": false,
           "rec_dollars": 218.37,
@@ -159323,8 +159323,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1424.07,
-          "current_price": 1369.78,
-          "change_pct": -3.81,
+          "current_price": 1369.98,
+          "change_pct": -3.8,
           "is_win": false,
           "rec_dollars": 485.83,
           "setup_tag": "Tactical Dip Buy",
@@ -159351,8 +159351,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1424.1,
-          "current_price": 1369.78,
-          "change_pct": -3.81,
+          "current_price": 1369.98,
+          "change_pct": -3.8,
           "is_win": false,
           "rec_dollars": 485.84,
           "setup_tag": "Steady Momentum",
@@ -159384,7 +159384,7 @@ window.MARKET_INSIGHT_DATA = {
           "is_win": true,
           "rec_dollars": 251.89,
           "setup_tag": "Tactical Dip Buy",
-          "reason": "Maintain disciplined allocation; #1 model score (93.9/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
+          "reason": "Maintain disciplined allocation; #1 model score (94.0/100): Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)"
         }
       ],
       "audited_recommendations_v2": [
@@ -159507,8 +159507,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1351.12,
-          "current_price": 1369.78,
-          "change_pct": 1.38,
+          "current_price": 1369.98,
+          "change_pct": 1.4,
           "is_win": true,
           "rec_dollars": 175.53,
           "setup_tag": "Tactical Dip Buy",
@@ -159535,8 +159535,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "SPY",
           "name": "SPDR S&P 500 ETF",
           "rec_price": 689.81,
-          "current_price": 703.72,
-          "change_pct": 2.02,
+          "current_price": 703.5,
+          "change_pct": 1.98,
           "is_win": true,
           "rec_dollars": 1259.96,
           "setup_tag": "Oversold Bounce Watch",
@@ -159563,8 +159563,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway",
           "rec_price": 570.0,
-          "current_price": 563.59,
-          "change_pct": -1.12,
+          "current_price": 563.55,
+          "change_pct": -1.13,
           "is_win": false,
           "rec_dollars": 300.0,
           "setup_tag": "Steady Momentum",
@@ -159605,8 +159605,8 @@ window.MARKET_INSIGHT_DATA = {
           "ticker": "LLY",
           "name": "Eli Lilly & Co.",
           "rec_price": 1392.22,
-          "current_price": 1369.78,
-          "change_pct": -1.61,
+          "current_price": 1369.98,
+          "change_pct": -1.6,
           "is_win": false,
           "rec_dollars": 300.0,
           "setup_tag": "Pullback to Support",
@@ -159662,24 +159662,24 @@ window.MARKET_INSIGHT_DATA = {
           "sector": "Index Anchor",
           "bucket": "Core",
           "max_weight": 0.22,
-          "price": 703.72,
+          "price": 703.5,
           "day_open": 717.96,
           "day_high": 725.58,
           "day_low": 702.75,
-          "day_pct": -2.9,
-          "ret_5d": -4.8,
-          "ret_20d": -7.38,
+          "day_pct": -2.93,
+          "ret_5d": -4.83,
+          "ret_20d": -7.41,
           "rel_strength_20d": 0.0,
-          "rsi14": 45.3,
-          "sma20": 727.9,
-          "sma50": 750.1,
-          "vol_ratio": 1.12,
+          "rsi14": 45.2,
+          "sma20": 727.88,
+          "sma50": 750.09,
+          "vol_ratio": 1.15,
           "score": 43.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
-          "reason": "Trading below 50d moving average ($750.10)",
-          "target_price": 760.02,
-          "stop_price": 661.5,
+          "reason": "Trading below 50d moving average ($750.09)",
+          "target_price": 759.78,
+          "stop_price": 661.29,
           "sparkline": [
             {
               "h": 88,
@@ -159737,9 +159737,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 724.75
             },
             {
-              "h": 88,
+              "h": 90,
               "up": false,
-              "close": 703.72
+              "close": 703.5
             }
           ]
         },
@@ -159756,11 +159756,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -3.23,
           "ret_5d": -5.89,
           "ret_20d": -8.37,
-          "rel_strength_20d": -0.99,
+          "rel_strength_20d": -0.96,
           "rsi14": 46.9,
           "sma20": 653.75,
           "sma50": 690.73,
-          "vol_ratio": 1.01,
+          "vol_ratio": 1.03,
           "score": 43.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -159824,7 +159824,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 653.69
             },
             {
-              "h": 67,
+              "h": 68,
               "up": false,
               "close": 632.6
             }
@@ -159843,11 +159843,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -3.56,
           "ret_5d": -5.46,
           "ret_20d": -15.26,
-          "rel_strength_20d": -7.88,
+          "rel_strength_20d": -7.85,
           "rsi14": 30.0,
           "sma20": 486.24,
           "sma50": 512.5,
-          "vol_ratio": 0.84,
+          "vol_ratio": 0.88,
           "score": 32.8,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
@@ -159911,7 +159911,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 457.89
             },
             {
-              "h": 57,
+              "h": 59,
               "up": false,
               "close": 441.6
             }
@@ -159930,12 +159930,12 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -3.08,
           "ret_5d": -1.56,
           "ret_20d": -3.99,
-          "rel_strength_20d": 3.39,
+          "rel_strength_20d": 3.42,
           "rsi14": 43.1,
           "sma20": 351.17,
           "sma50": 345.8,
-          "vol_ratio": 0.88,
-          "score": 62.3,
+          "vol_ratio": 0.93,
+          "score": 62.4,
           "signal": "HOLD",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Trading below 50d moving average ($345.80) \u2022 Attractive swing entry on cooldown (RSI 43.1)",
@@ -159998,7 +159998,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 352.27
             },
             {
-              "h": 58,
+              "h": 62,
               "up": false,
               "close": 341.43
             }
@@ -160017,11 +160017,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -3.74,
           "ret_5d": -6.76,
           "ret_20d": -7.32,
-          "rel_strength_20d": 0.07,
+          "rel_strength_20d": 0.09,
           "rsi14": 49.6,
           "sma20": 283.93,
           "sma50": 306.46,
-          "vol_ratio": 0.83,
+          "vol_ratio": 0.89,
           "score": 52.0,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -160085,7 +160085,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 282.54
             },
             {
-              "h": 43,
+              "h": 46,
               "up": false,
               "close": 271.98
             }
@@ -160104,11 +160104,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -2.97,
           "ret_5d": -3.44,
           "ret_20d": -6.12,
-          "rel_strength_20d": 1.27,
+          "rel_strength_20d": 1.29,
           "rsi14": 44.7,
           "sma20": 257.35,
           "sma50": 256.41,
-          "vol_ratio": 0.77,
+          "vol_ratio": 0.78,
           "score": 48.5,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
@@ -160172,7 +160172,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 257.55
             },
             {
-              "h": 53,
+              "h": 54,
               "up": false,
               "close": 249.89
             }
@@ -160191,11 +160191,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -5.46,
           "ret_5d": -16.6,
           "ret_20d": -27.72,
-          "rel_strength_20d": -20.34,
+          "rel_strength_20d": -20.31,
           "rsi14": 41.5,
           "sma20": 147.64,
           "sma50": 186.9,
-          "vol_ratio": 0.68,
+          "vol_ratio": 0.69,
           "score": 28.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -160259,7 +160259,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 132.82
             },
             {
-              "h": 65,
+              "h": 66,
               "up": false,
               "close": 125.57
             }
@@ -160278,11 +160278,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -0.28,
           "ret_5d": 3.48,
           "ret_20d": 3.27,
-          "rel_strength_20d": 10.65,
+          "rel_strength_20d": 10.68,
           "rsi14": 62.9,
           "sma20": 625.15,
           "sma50": 655.27,
-          "vol_ratio": 0.9,
+          "vol_ratio": 0.92,
           "score": 55.7,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -160346,7 +160346,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 651.17
             },
             {
-              "h": 68,
+              "h": 70,
               "up": false,
               "close": 649.34
             }
@@ -160365,11 +160365,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": 1.99,
           "ret_5d": -6.23,
           "ret_20d": -6.53,
-          "rel_strength_20d": 0.85,
+          "rel_strength_20d": 0.88,
           "rsi14": 42.3,
           "sma20": 327.42,
           "sma50": 334.46,
-          "vol_ratio": 1.6,
+          "vol_ratio": 1.73,
           "score": 38.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -160378,57 +160378,57 @@ window.MARKET_INSIGHT_DATA = {
           "stop_price": 303.3,
           "sparkline": [
             {
-              "h": 64,
+              "h": 59,
               "up": false,
               "close": 301.08
             },
             {
-              "h": 71,
+              "h": 65,
               "up": false,
               "close": 300.86
             },
             {
-              "h": 35,
+              "h": 33,
               "up": true,
               "close": 312.34
             },
             {
-              "h": 73,
+              "h": 68,
               "up": true,
               "close": 324.3
             },
             {
-              "h": 54,
+              "h": 50,
               "up": true,
               "close": 341.86
             },
             {
-              "h": 36,
+              "h": 34,
               "up": false,
               "close": 340.36
             },
             {
-              "h": 34,
+              "h": 32,
               "up": true,
               "close": 344.08
             },
             {
-              "h": 58,
+              "h": 54,
               "up": false,
               "close": 317.18
             },
             {
-              "h": 46,
+              "h": 43,
               "up": false,
               "close": 310.22
             },
             {
-              "h": 50,
+              "h": 46,
               "up": true,
               "close": 312.04
             },
             {
-              "h": 77,
+              "h": 71,
               "up": true,
               "close": 316.37
             },
@@ -160445,24 +160445,24 @@ window.MARKET_INSIGHT_DATA = {
           "sector": "Foundry",
           "bucket": "Swing",
           "max_weight": 0.1,
-          "price": 324.27,
+          "price": 324.26,
           "day_open": 334.5,
           "day_high": 340.58,
           "day_low": 323.66,
           "day_pct": -5.03,
           "ret_5d": -13.77,
           "ret_20d": -21.55,
-          "rel_strength_20d": -14.17,
+          "rel_strength_20d": -14.14,
           "rsi14": 43.3,
           "sma20": 358.61,
           "sma50": 399.66,
-          "vol_ratio": 1.15,
+          "vol_ratio": 1.27,
           "score": 28.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
-          "reason": "Trading below 50d moving average ($399.66) \u2022 Lagging S&P 500 (-14.2% over 20d)",
-          "target_price": 350.21,
-          "stop_price": 304.81,
+          "reason": "Trading below 50d moving average ($399.66) \u2022 Lagging S&P 500 (-14.1% over 20d)",
+          "target_price": 350.2,
+          "stop_price": 304.8,
           "sparkline": [
             {
               "h": 75,
@@ -160520,9 +160520,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 341.43
             },
             {
-              "h": 86,
+              "h": 95,
               "up": false,
-              "close": 324.27
+              "close": 324.26
             }
           ]
         },
@@ -160539,11 +160539,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -6.94,
           "ret_5d": -16.92,
           "ret_20d": -26.31,
-          "rel_strength_20d": -18.92,
+          "rel_strength_20d": -18.9,
           "rsi14": 38.6,
           "sma20": 462.59,
           "sma50": 515.6,
-          "vol_ratio": 0.62,
+          "vol_ratio": 0.66,
           "score": 21.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -160607,7 +160607,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 437.85
             },
             {
-              "h": 47,
+              "h": 50,
               "up": false,
               "close": 407.45
             }
@@ -160626,11 +160626,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": 0.08,
           "ret_5d": 0.35,
           "ret_20d": -7.05,
-          "rel_strength_20d": 0.33,
+          "rel_strength_20d": 0.36,
           "rsi14": 56.3,
           "sma20": 59.83,
           "sma50": 63.92,
-          "vol_ratio": 0.9,
+          "vol_ratio": 0.95,
           "score": 47.0,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -160694,7 +160694,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 59.94
             },
             {
-              "h": 70,
+              "h": 74,
               "up": true,
               "close": 59.99
             }
@@ -160713,11 +160713,11 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -4.0,
           "ret_5d": -0.5,
           "ret_20d": 4.91,
-          "rel_strength_20d": 12.3,
+          "rel_strength_20d": 12.32,
           "rsi14": 66.4,
           "sma20": 169.52,
           "sma50": 181.31,
-          "vol_ratio": 0.86,
+          "vol_ratio": 0.88,
           "score": 46.7,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -160781,7 +160781,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 188.41
             },
             {
-              "h": 57,
+              "h": 58,
               "up": false,
               "close": 180.87
             }
@@ -160800,12 +160800,12 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -2.36,
           "ret_5d": -3.48,
           "ret_20d": -4.64,
-          "rel_strength_20d": 2.75,
+          "rel_strength_20d": 2.77,
           "rsi14": 51.7,
           "sma20": 35.23,
           "sma50": 34.8,
           "vol_ratio": 1.28,
-          "score": 52.0,
+          "score": 52.1,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
           "reason": "Trading below 50d moving average ($34.80) \u2022 Healthy momentum zone (RSI 51.7)",
@@ -160880,24 +160880,24 @@ window.MARKET_INSIGHT_DATA = {
           "sector": "Financials",
           "bucket": "Defensive",
           "max_weight": 0.12,
-          "price": 563.59,
+          "price": 563.55,
           "day_open": 568.62,
           "day_high": 572.55,
           "day_low": 561.76,
-          "day_pct": -1.38,
-          "ret_5d": -1.89,
-          "ret_20d": -4.19,
-          "rel_strength_20d": 3.19,
+          "day_pct": -1.39,
+          "ret_5d": -1.9,
+          "ret_20d": -4.2,
+          "rel_strength_20d": 3.21,
           "rsi14": 41.8,
           "sma20": 577.88,
           "sma50": 554.49,
-          "vol_ratio": 0.74,
+          "vol_ratio": 1.06,
           "score": 82.5,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Constructive dip toward 50d support ($554.49) \u2022 Attractive swing entry on cooldown (RSI 41.8)",
-          "target_price": 608.68,
-          "stop_price": 529.77,
+          "target_price": 608.63,
+          "stop_price": 529.74,
           "sparkline": [
             {
               "h": 55,
@@ -160955,9 +160955,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 571.49
             },
             {
-              "h": 46,
+              "h": 66,
               "up": false,
-              "close": 563.59
+              "close": 563.55
             }
           ]
         },
@@ -160967,24 +160967,24 @@ window.MARKET_INSIGHT_DATA = {
           "sector": "Banking",
           "bucket": "Defensive",
           "max_weight": 0.1,
-          "price": 303.16,
+          "price": 303.18,
           "day_open": 310.0,
           "day_high": 315.3,
           "day_low": 303.03,
-          "day_pct": -3.05,
-          "ret_5d": -5.53,
-          "ret_20d": -11.72,
-          "rel_strength_20d": -4.33,
+          "day_pct": -3.04,
+          "ret_5d": -5.52,
+          "ret_20d": -11.71,
+          "rel_strength_20d": -4.3,
           "rsi14": 33.1,
           "sma20": 321.9,
           "sma50": 330.59,
-          "vol_ratio": 0.92,
+          "vol_ratio": 1.28,
           "score": 39.3,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
           "reason": "Trading below 50d moving average ($330.59) \u2022 Lagging S&P 500 (-4.3% over 20d)",
-          "target_price": 327.41,
-          "stop_price": 284.97,
+          "target_price": 327.43,
+          "stop_price": 284.99,
           "sparkline": [
             {
               "h": 72,
@@ -161042,9 +161042,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 312.69
             },
             {
-              "h": 63,
+              "h": 88,
               "up": false,
-              "close": 303.16
+              "close": 303.18
             }
           ]
         },
@@ -161061,12 +161061,12 @@ window.MARKET_INSIGHT_DATA = {
           "day_pct": -1.38,
           "ret_5d": -2.64,
           "ret_20d": -1.96,
-          "rel_strength_20d": 5.42,
+          "rel_strength_20d": 5.45,
           "rsi14": 38.7,
           "sma20": 1093.33,
           "sma50": 1034.11,
-          "vol_ratio": 0.96,
-          "score": 93.9,
+          "vol_ratio": 1.04,
+          "score": 94.0,
           "signal": "BUY",
           "setup_tag": "Tactical Dip Buy",
           "reason": "Constructive dip toward 50d support ($1034.11) \u2022 Attractive swing entry on cooldown (RSI 38.7)",
@@ -161129,7 +161129,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1081.25
             },
             {
-              "h": 55,
+              "h": 59,
               "up": false,
               "close": 1066.32
             }
@@ -161141,24 +161141,24 @@ window.MARKET_INSIGHT_DATA = {
           "sector": "Healthcare",
           "bucket": "Defensive",
           "max_weight": 0.09,
-          "price": 1369.78,
+          "price": 1369.98,
           "day_open": 1396.5,
           "day_high": 1413.68,
           "day_low": 1363.96,
-          "day_pct": -2.69,
-          "ret_5d": -1.52,
-          "ret_20d": -4.7,
-          "rel_strength_20d": 2.69,
-          "rsi14": 53.7,
-          "sma20": 1399.14,
-          "sma50": 1328.68,
-          "vol_ratio": 0.71,
+          "day_pct": -2.68,
+          "ret_5d": -1.51,
+          "ret_20d": -4.68,
+          "rel_strength_20d": 2.73,
+          "rsi14": 53.8,
+          "sma20": 1399.15,
+          "sma50": 1328.69,
+          "vol_ratio": 0.99,
           "score": 85.0,
           "signal": "BUY",
           "setup_tag": "Pullback to Support",
-          "reason": "Constructive dip toward 50d support ($1328.68) \u2022 Healthy momentum zone (RSI 53.7)",
-          "target_price": 1479.36,
-          "stop_price": 1287.59,
+          "reason": "Constructive dip toward 50d support ($1328.69) \u2022 Healthy momentum zone (RSI 53.8)",
+          "target_price": 1479.58,
+          "stop_price": 1287.78,
           "sparkline": [
             {
               "h": 62,
@@ -161216,9 +161216,9 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1407.69
             },
             {
-              "h": 42,
+              "h": 58,
               "up": false,
-              "close": 1369.78
+              "close": 1369.98
             }
           ]
         },
@@ -161228,24 +161228,24 @@ window.MARKET_INSIGHT_DATA = {
           "sector": "Precious Metals",
           "bucket": "Defensive",
           "max_weight": 0.08,
-          "price": 338.18,
+          "price": 338.14,
           "day_open": 346.67,
           "day_high": 347.57,
           "day_low": 338.17,
-          "day_pct": -4.12,
-          "ret_5d": -1.35,
-          "ret_20d": -7.39,
-          "rel_strength_20d": -0.01,
+          "day_pct": -4.13,
+          "ret_5d": -1.37,
+          "ret_20d": -7.4,
+          "rel_strength_20d": 0.01,
           "rsi14": 51.8,
           "sma20": 340.25,
-          "sma50": 360.78,
-          "vol_ratio": 0.92,
+          "sma50": 360.77,
+          "vol_ratio": 0.93,
           "score": 53.5,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
-          "reason": "Trading below 50d moving average ($360.78) \u2022 Healthy momentum zone (RSI 51.8)",
-          "target_price": 365.23,
-          "stop_price": 317.89,
+          "reason": "Trading below 50d moving average ($360.77) \u2022 Healthy momentum zone (RSI 51.8)",
+          "target_price": 365.19,
+          "stop_price": 317.85,
           "sparkline": [
             {
               "h": 56,
@@ -161305,7 +161305,7 @@ window.MARKET_INSIGHT_DATA = {
             {
               "h": 61,
               "up": false,
-              "close": 338.18
+              "close": 338.14
             }
           ]
         }
@@ -161314,15 +161314,15 @@ window.MARKET_INSIGHT_DATA = {
         {
           "label": "SPY \u2014 SPDR S&P 500 ETF",
           "ticker": "SPY",
-          "value": 1285.37,
+          "value": 1284.97,
           "pct": 19.68,
-          "pnl_pct": -8.19
+          "pnl_pct": -8.22
         },
         {
           "label": "AAPL \u2014 Apple Inc.",
           "ticker": "AAPL",
           "value": 911.31,
-          "pct": 13.95,
+          "pct": 13.96,
           "pnl_pct": -0.31
         },
         {
@@ -161342,16 +161342,16 @@ window.MARKET_INSIGHT_DATA = {
         {
           "label": "BRK-B \u2014 Berkshire Hathaway",
           "ticker": "BRK-B",
-          "value": 673.99,
+          "value": 673.94,
           "pct": 10.32,
-          "pnl_pct": -1.75
+          "pnl_pct": -1.76
         },
         {
           "label": "LLY \u2014 Eli Lilly & Co.",
           "ticker": "LLY",
-          "value": 467.31,
+          "value": 467.38,
           "pct": 7.16,
-          "pnl_pct": 3.96
+          "pnl_pct": 3.97
         },
         {
           "label": "AMZN \u2014 Amazon.com Inc.",
@@ -161414,16 +161414,16 @@ window.MARKET_INSIGHT_DATA = {
         {
           "label": "BRK-B \u2014 Berkshire Hathaway",
           "ticker": "BRK-B",
-          "value": 296.63,
+          "value": 296.61,
           "pct": 4.51,
-          "pnl_pct": -1.12
+          "pnl_pct": -1.13
         },
         {
           "label": "LLY \u2014 Eli Lilly & Co.",
           "ticker": "LLY",
-          "value": 295.16,
+          "value": 295.21,
           "pct": 4.49,
-          "pnl_pct": -1.61
+          "pnl_pct": -1.6
         },
         {
           "label": "AMZN \u2014 Amazon.com Inc.",
