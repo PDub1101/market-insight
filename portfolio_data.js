@@ -2,14 +2,14 @@ window.MARKET_INSIGHT_DATA = {
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-18 02:07 AM ET",
+  "last_updated": "2026-12-17 09:54 PM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3722.5,
-      "change": -12.1,
-      "pct": -0.32,
+      "price": 3696.4,
+      "change": -38.2,
+      "pct": -1.02,
       "up": false,
       "spark": [
         3627.7,
@@ -25,7 +25,7 @@ window.MARKET_INSIGHT_DATA = {
         3738.1,
         3638.8,
         3734.6,
-        3722.5
+        3696.4
       ]
     },
     {
@@ -2950,7 +2950,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -6439,7 +6439,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -9962,7 +9962,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13687,7 +13687,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -17501,7 +17501,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -21314,7 +21314,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -25155,7 +25155,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -29023,7 +29023,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -33093,7 +33093,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -37303,7 +37303,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41655,7 +41655,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -46064,7 +46064,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -50446,7 +50446,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54853,7 +54853,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -59462,7 +59462,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63708,7 +63708,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67717,7 +67717,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71683,7 +71683,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75663,7 +75663,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79656,7 +79656,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83664,7 +83664,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87745,7 +87745,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91868,7 +91868,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -95976,7 +95976,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -100125,7 +100125,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -104344,7 +104344,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -108577,7 +108577,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112795,7 +112795,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -117111,7 +117111,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -121398,7 +121398,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125699,7 +125699,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-01",
       "tab_label": "Day 31 \u2022 Dec 01",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6765.08,
@@ -130129,7 +130129,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-02",
       "tab_label": "Day 32 \u2022 Dec 02",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6784.93,
@@ -134674,7 +134674,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-03",
       "tab_label": "Day 33 \u2022 Dec 03",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6767.72,
@@ -139219,7 +139219,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-04",
       "tab_label": "Day 34 \u2022 Dec 04",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6711.66,
@@ -143720,7 +143720,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-07",
       "tab_label": "Day 35 \u2022 Dec 07",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6687.18,
@@ -148220,7 +148220,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-08",
       "tab_label": "Day 36 \u2022 Dec 08",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6736.4,
@@ -152734,7 +152734,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-09",
       "tab_label": "Day 37 \u2022 Dec 09",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6713.01,
@@ -157262,7 +157262,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-10",
       "tab_label": "Day 38 \u2022 Dec 10",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6530.01,
@@ -161806,7 +161806,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-11",
       "tab_label": "Day 39 \u2022 Dec 11",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6544.13,
@@ -166306,7 +166306,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-14",
       "tab_label": "Day 40 \u2022 Dec 14",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6461.15,
@@ -170947,7 +170947,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-15",
       "tab_label": "Day 41 \u2022 Dec 15",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6404.13,
@@ -175587,7 +175587,7 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-16",
       "tab_label": "Day 42 \u2022 Dec 16",
       "is_backtest": true,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:53 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6473.75,
@@ -180241,15 +180241,15 @@ window.MARKET_INSIGHT_DATA = {
       "date": "2026-12-17",
       "tab_label": "Today \u2022 Dec 17 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-18 02:07 AM ET",
+      "updated_at": "2026-12-17 09:54 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6657.02,
         "invested_value": 5763.4,
         "cash_reserve": 893.62,
-        "day_open": 6657.02,
-        "day_high": 6670.07,
-        "day_low": 6516.54,
+        "day_open": 6543.52,
+        "day_high": 6670.08,
+        "day_low": 6516.38,
         "day_change_dollars": 183.27,
         "day_change_pct": 2.83,
         "total_gain_dollars": -342.98,
@@ -180434,8 +180434,8 @@ window.MARKET_INSIGHT_DATA = {
         "vetoed_ticker": "NONE",
         "lesson_learned": "On 2026-12-17, High-Yield Savings (4.50% APY) led the leaderboard (+0.73%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 60.9%.",
         "headlines_scanned": [
-          "[META] Opinion: Nvidia Has \u201cthe Best Chip in the World\u201d at 9.6x Forward Earnings, per David Katz. Time to Buy? (TIKR)",
-          "[META] Return on Invested Capital \u201cMoves to the Forefront\u201d in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It (TIKR)",
+          "[META] Hedge Fund Manager Mark Yusko Calls Bitcoin \u201cScreaming Buy Zone\u201d (BeInCrypto)",
+          "[META] \u2018The SaaS Apocalypse Was Real\u2019: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta (Benzinga)",
           "[PLTR] Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings (Investor's Business Daily)",
           "[PLTR] 63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First (24/7 Wall St.)",
           "[AMZN] NYC Council Approves Bill Tightening Rules for Amazon Deliveries (MT Newswires)",
@@ -180536,7 +180536,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 696.15
             },
             {
-              "h": 98,
+              "h": 100,
               "up": true,
               "close": 719.14
             }
@@ -180561,22 +180561,22 @@ window.MARKET_INSIGHT_DATA = {
           "reason": "Trading below 50d moving average ($679.53) \u2022 Healthy momentum zone (RSI 55.5)",
           "sparkline": [
             {
-              "h": 64,
+              "h": 63,
               "up": true,
               "close": 666.26
             },
             {
-              "h": 68,
+              "h": 67,
               "up": true,
               "close": 672.16
             },
             {
-              "h": 91,
+              "h": 90,
               "up": false,
               "close": 654.41
             },
             {
-              "h": 67,
+              "h": 66,
               "up": false,
               "close": 644.16
             },
@@ -180586,17 +180586,17 @@ window.MARKET_INSIGHT_DATA = {
               "close": 649.73
             },
             {
-              "h": 76,
+              "h": 75,
               "up": true,
               "close": 653.69
             },
             {
-              "h": 100,
+              "h": 99,
               "up": false,
               "close": 632.6
             },
             {
-              "h": 94,
+              "h": 92,
               "up": true,
               "close": 640.57
             },
@@ -180606,17 +180606,17 @@ window.MARKET_INSIGHT_DATA = {
               "close": 631.8
             },
             {
-              "h": 73,
+              "h": 72,
               "up": false,
               "close": 626.53
             },
             {
-              "h": 85,
+              "h": 84,
               "up": true,
               "close": 638.94
             },
             {
-              "h": 99,
+              "h": 100,
               "up": true,
               "close": 667.39
             }
@@ -180776,7 +180776,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1331.11
             },
             {
-              "h": 83,
+              "h": 87,
               "up": false,
               "close": 1325.0
             }
@@ -180856,7 +180856,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 360.68
             },
             {
-              "h": 69,
+              "h": 71,
               "up": true,
               "close": 389.05
             }
@@ -181176,7 +181176,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1013.51
             },
             {
-              "h": 67,
+              "h": 70,
               "up": true,
               "close": 1019.7
             }
@@ -181336,7 +181336,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 454.45
             },
             {
-              "h": 89,
+              "h": 90,
               "up": true,
               "close": 507.18
             }
@@ -181361,7 +181361,7 @@ window.MARKET_INSIGHT_DATA = {
           "reason": "Trading below 50d moving average ($345.55) \u2022 Deeply oversold (RSI 20.5)",
           "sparkline": [
             {
-              "h": 50,
+              "h": 49,
               "up": false,
               "close": 350.95
             },
@@ -181371,17 +181371,17 @@ window.MARKET_INSIGHT_DATA = {
               "close": 346.85
             },
             {
-              "h": 56,
+              "h": 55,
               "up": false,
               "close": 345.87
             },
             {
-              "h": 49,
+              "h": 48,
               "up": true,
               "close": 349.46
             },
             {
-              "h": 62,
+              "h": 61,
               "up": true,
               "close": 354.05
             },
@@ -181391,27 +181391,27 @@ window.MARKET_INSIGHT_DATA = {
               "close": 352.27
             },
             {
-              "h": 65,
+              "h": 64,
               "up": false,
               "close": 341.43
             },
             {
-              "h": 67,
+              "h": 66,
               "up": false,
               "close": 338.65
             },
             {
-              "h": 76,
+              "h": 75,
               "up": false,
               "close": 332.67
             },
             {
-              "h": 65,
+              "h": 64,
               "up": false,
               "close": 327.68
             },
             {
-              "h": 89,
+              "h": 88,
               "up": false,
               "close": 326.57
             },
@@ -181446,52 +181446,52 @@ window.MARKET_INSIGHT_DATA = {
               "close": 476.54
             },
             {
-              "h": 58,
+              "h": 57,
               "up": false,
               "close": 467.11
             },
             {
-              "h": 80,
+              "h": 79,
               "up": false,
               "close": 450.0
             },
             {
-              "h": 63,
+              "h": 62,
               "up": true,
               "close": 458.57
             },
             {
-              "h": 78,
+              "h": 77,
               "up": true,
               "close": 476.88
             },
             {
-              "h": 77,
+              "h": 76,
               "up": false,
               "close": 457.89
             },
             {
-              "h": 74,
+              "h": 73,
               "up": false,
               "close": 441.6
             },
             {
-              "h": 77,
+              "h": 76,
               "up": false,
               "close": 439.91
             },
             {
-              "h": 77,
+              "h": 76,
               "up": false,
               "close": 428.19
             },
             {
-              "h": 89,
+              "h": 88,
               "up": false,
               "close": 422.28
             },
             {
-              "h": 89,
+              "h": 88,
               "up": true,
               "close": 422.29
             },
@@ -181578,7 +181578,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 360.68
             },
             {
-              "h": 69,
+              "h": 71,
               "up": true,
               "close": 389.05
             }
@@ -181818,7 +181818,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1331.11
             },
             {
-              "h": 83,
+              "h": 87,
               "up": false,
               "close": 1325.0
             }
@@ -183111,9 +183111,9 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "max_weight": 0.22,
           "price": 719.14,
-          "day_open": 719.14,
+          "day_open": 704.91,
           "day_high": 719.24,
-          "day_low": 704.87,
+          "day_low": 704.86,
           "day_pct": 3.3,
           "ret_5d": 2.22,
           "ret_20d": -1.51,
@@ -183121,7 +183121,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 45.6,
           "sma20": 717.51,
           "sma50": 742.93,
-          "vol_ratio": 1.23,
+          "vol_ratio": 1.24,
           "score": 43.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -183185,7 +183185,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 696.15
             },
             {
-              "h": 98,
+              "h": 100,
               "up": true,
               "close": 719.14
             }
@@ -183198,7 +183198,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "max_weight": 0.18,
           "price": 667.39,
-          "day_open": 667.39,
+          "day_open": 650.66,
           "day_high": 667.68,
           "day_low": 650.19,
           "day_pct": 4.45,
@@ -183208,7 +183208,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 55.5,
           "sma20": 646.7,
           "sma50": 679.53,
-          "vol_ratio": 1.05,
+          "vol_ratio": 1.08,
           "score": 56.7,
           "signal": "HOLD",
           "setup_tag": "Below 50d Trend",
@@ -183217,22 +183217,22 @@ window.MARKET_INSIGHT_DATA = {
           "stop_price": 627.35,
           "sparkline": [
             {
-              "h": 64,
+              "h": 63,
               "up": true,
               "close": 666.26
             },
             {
-              "h": 68,
+              "h": 67,
               "up": true,
               "close": 672.16
             },
             {
-              "h": 91,
+              "h": 90,
               "up": false,
               "close": 654.41
             },
             {
-              "h": 67,
+              "h": 66,
               "up": false,
               "close": 644.16
             },
@@ -183242,17 +183242,17 @@ window.MARKET_INSIGHT_DATA = {
               "close": 649.73
             },
             {
-              "h": 76,
+              "h": 75,
               "up": true,
               "close": 653.69
             },
             {
-              "h": 100,
+              "h": 99,
               "up": false,
               "close": 632.6
             },
             {
-              "h": 94,
+              "h": 92,
               "up": true,
               "close": 640.57
             },
@@ -183262,17 +183262,17 @@ window.MARKET_INSIGHT_DATA = {
               "close": 631.8
             },
             {
-              "h": 73,
+              "h": 72,
               "up": false,
               "close": 626.53
             },
             {
-              "h": 85,
+              "h": 84,
               "up": true,
               "close": 638.94
             },
             {
-              "h": 99,
+              "h": 100,
               "up": true,
               "close": 667.39
             }
@@ -183285,9 +183285,9 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "max_weight": 0.14,
           "price": 439.2,
-          "day_open": 439.2,
+          "day_open": 431.29,
           "day_high": 441.96,
-          "day_low": 431.2,
+          "day_low": 430.91,
           "day_pct": 4.0,
           "ret_5d": -0.54,
           "ret_20d": -13.59,
@@ -183295,7 +183295,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 31.3,
           "sma20": 464.87,
           "sma50": 503.24,
-          "vol_ratio": 1.26,
+          "vol_ratio": 1.28,
           "score": 32.2,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
@@ -183309,52 +183309,52 @@ window.MARKET_INSIGHT_DATA = {
               "close": 476.54
             },
             {
-              "h": 58,
+              "h": 57,
               "up": false,
               "close": 467.11
             },
             {
-              "h": 80,
+              "h": 79,
               "up": false,
               "close": 450.0
             },
             {
-              "h": 63,
+              "h": 62,
               "up": true,
               "close": 458.57
             },
             {
-              "h": 78,
+              "h": 77,
               "up": true,
               "close": 476.88
             },
             {
-              "h": 77,
+              "h": 76,
               "up": false,
               "close": 457.89
             },
             {
-              "h": 74,
+              "h": 73,
               "up": false,
               "close": 441.6
             },
             {
-              "h": 77,
+              "h": 76,
               "up": false,
               "close": 439.91
             },
             {
-              "h": 77,
+              "h": 76,
               "up": false,
               "close": 428.19
             },
             {
-              "h": 89,
+              "h": 88,
               "up": false,
               "close": 422.28
             },
             {
-              "h": 89,
+              "h": 88,
               "up": true,
               "close": 422.29
             },
@@ -183372,7 +183372,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "max_weight": 0.12,
           "price": 328.73,
-          "day_open": 328.73,
+          "day_open": 326.05,
           "day_high": 329.9,
           "day_low": 324.96,
           "day_pct": 0.66,
@@ -183382,7 +183382,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 20.5,
           "sma20": 345.47,
           "sma50": 345.55,
-          "vol_ratio": 1.44,
+          "vol_ratio": 1.46,
           "score": 36.0,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
@@ -183391,7 +183391,7 @@ window.MARKET_INSIGHT_DATA = {
           "stop_price": 309.01,
           "sparkline": [
             {
-              "h": 50,
+              "h": 49,
               "up": false,
               "close": 350.95
             },
@@ -183401,17 +183401,17 @@ window.MARKET_INSIGHT_DATA = {
               "close": 346.85
             },
             {
-              "h": 56,
+              "h": 55,
               "up": false,
               "close": 345.87
             },
             {
-              "h": 49,
+              "h": 48,
               "up": true,
               "close": 349.46
             },
             {
-              "h": 62,
+              "h": 61,
               "up": true,
               "close": 354.05
             },
@@ -183421,27 +183421,27 @@ window.MARKET_INSIGHT_DATA = {
               "close": 352.27
             },
             {
-              "h": 65,
+              "h": 64,
               "up": false,
               "close": 341.43
             },
             {
-              "h": 67,
+              "h": 66,
               "up": false,
               "close": 338.65
             },
             {
-              "h": 76,
+              "h": 75,
               "up": false,
               "close": 332.67
             },
             {
-              "h": 65,
+              "h": 64,
               "up": false,
               "close": 327.68
             },
             {
-              "h": 89,
+              "h": 88,
               "up": false,
               "close": 326.57
             },
@@ -183459,7 +183459,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "max_weight": 0.12,
           "price": 279.92,
-          "day_open": 279.92,
+          "day_open": 271.09,
           "day_high": 280.85,
           "day_low": 270.91,
           "day_pct": 5.23,
@@ -183469,7 +183469,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 52.9,
           "sma20": 279.09,
           "sma50": 298.81,
-          "vol_ratio": 0.94,
+          "vol_ratio": 0.97,
           "score": 51.2,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -183533,7 +183533,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 266.0
             },
             {
-              "h": 78,
+              "h": 81,
               "up": true,
               "close": 279.92
             }
@@ -183546,7 +183546,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Core",
           "max_weight": 0.12,
           "price": 259.43,
-          "day_open": 259.43,
+          "day_open": 254.8,
           "day_high": 260.3,
           "day_low": 253.87,
           "day_pct": 3.65,
@@ -183633,9 +183633,9 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Swing",
           "max_weight": 0.14,
           "price": 137.77,
-          "day_open": 137.77,
+          "day_open": 130.41,
           "day_high": 138.46,
-          "day_low": 130.39,
+          "day_low": 130.35,
           "day_pct": 11.75,
           "ret_5d": 9.72,
           "ret_20d": -8.74,
@@ -183643,7 +183643,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 41.2,
           "sma20": 139.63,
           "sma50": 175.92,
-          "vol_ratio": 1.16,
+          "vol_ratio": 1.18,
           "score": 38.3,
           "signal": "TRIM",
           "setup_tag": "Breakout Accumulation",
@@ -183652,7 +183652,7 @@ window.MARKET_INSIGHT_DATA = {
           "stop_price": 129.5,
           "sparkline": [
             {
-              "h": 54,
+              "h": 53,
               "up": false,
               "close": 151.72
             },
@@ -183662,7 +183662,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 150.57
             },
             {
-              "h": 91,
+              "h": 90,
               "up": false,
               "close": 138.81
             },
@@ -183672,12 +183672,12 @@ window.MARKET_INSIGHT_DATA = {
               "close": 130.87
             },
             {
-              "h": 61,
+              "h": 60,
               "up": false,
               "close": 129.86
             },
             {
-              "h": 72,
+              "h": 71,
               "up": true,
               "close": 132.82
             },
@@ -183687,22 +183687,22 @@ window.MARKET_INSIGHT_DATA = {
               "close": 125.57
             },
             {
-              "h": 72,
+              "h": 71,
               "up": true,
               "close": 127.53
             },
             {
-              "h": 56,
+              "h": 55,
               "up": false,
               "close": 123.62
             },
             {
-              "h": 80,
+              "h": 79,
               "up": false,
               "close": 119.22
             },
             {
-              "h": 82,
+              "h": 81,
               "up": true,
               "close": 123.28
             },
@@ -183807,7 +183807,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Swing",
           "max_weight": 0.1,
           "price": 389.05,
-          "day_open": 389.05,
+          "day_open": 369.91,
           "day_high": 389.64,
           "day_low": 368.0,
           "day_pct": 7.87,
@@ -183817,7 +183817,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 75.1,
           "sma20": 330.33,
           "sma50": 334.16,
-          "vol_ratio": 1.23,
+          "vol_ratio": 1.27,
           "score": 64.6,
           "signal": "TRIM",
           "setup_tag": "Breakout Accumulation",
@@ -183881,7 +183881,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 360.68
             },
             {
-              "h": 69,
+              "h": 71,
               "up": true,
               "close": 389.05
             }
@@ -183894,9 +183894,9 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Swing",
           "max_weight": 0.1,
           "price": 357.07,
-          "day_open": 357.07,
+          "day_open": 344.81,
           "day_high": 357.82,
-          "day_low": 343.7,
+          "day_low": 343.6,
           "day_pct": 7.1,
           "ret_5d": 10.12,
           "ret_20d": -1.53,
@@ -183904,7 +183904,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 51.2,
           "sma20": 346.71,
           "sma50": 385.45,
-          "vol_ratio": 0.94,
+          "vol_ratio": 0.95,
           "score": 46.2,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -183981,9 +183981,9 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Swing",
           "max_weight": 0.09,
           "price": 507.18,
-          "day_open": 507.18,
+          "day_open": 473.09,
           "day_high": 509.38,
-          "day_low": 471.96,
+          "day_low": 471.92,
           "day_pct": 11.6,
           "ret_5d": 24.48,
           "ret_20d": -4.33,
@@ -183991,7 +183991,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 62.8,
           "sma20": 440.04,
           "sma50": 496.19,
-          "vol_ratio": 0.9,
+          "vol_ratio": 0.91,
           "score": 51.2,
           "signal": "WATCH",
           "setup_tag": "Steady Momentum",
@@ -184055,7 +184055,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 454.45
             },
             {
-              "h": 89,
+              "h": 90,
               "up": true,
               "close": 507.18
             }
@@ -184068,7 +184068,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Swing",
           "max_weight": 0.09,
           "price": 60.48,
-          "day_open": 60.48,
+          "day_open": 59.95,
           "day_high": 60.69,
           "day_low": 59.23,
           "day_pct": 1.48,
@@ -184078,7 +184078,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 48.3,
           "sma20": 59.57,
           "sma50": 63.1,
-          "vol_ratio": 1.05,
+          "vol_ratio": 1.06,
           "score": 51.5,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -184142,7 +184142,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 59.6
             },
             {
-              "h": 69,
+              "h": 70,
               "up": true,
               "close": 60.48
             }
@@ -184242,7 +184242,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "max_weight": 0.16,
           "price": 33.69,
-          "day_open": 33.69,
+          "day_open": 33.3,
           "day_high": 33.7,
           "day_low": 33.23,
           "day_pct": 1.57,
@@ -184329,7 +184329,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "max_weight": 0.12,
           "price": 566.62,
-          "day_open": 566.62,
+          "day_open": 556.23,
           "day_high": 567.21,
           "day_low": 555.01,
           "day_pct": 1.51,
@@ -184416,9 +184416,9 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "max_weight": 0.1,
           "price": 300.9,
-          "day_open": 300.9,
+          "day_open": 295.06,
           "day_high": 301.56,
-          "day_low": 293.9,
+          "day_low": 293.83,
           "day_pct": 3.04,
           "ret_5d": -0.75,
           "ret_20d": -7.16,
@@ -184426,7 +184426,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 28.3,
           "sma20": 311.85,
           "sma50": 327.02,
-          "vol_ratio": 1.1,
+          "vol_ratio": 1.12,
           "score": 44.0,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
@@ -184490,7 +184490,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 292.01
             },
             {
-              "h": 64,
+              "h": 65,
               "up": true,
               "close": 300.9
             }
@@ -184503,7 +184503,7 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "max_weight": 0.1,
           "price": 1019.7,
-          "day_open": 1019.7,
+          "day_open": 1010.24,
           "day_high": 1020.7,
           "day_low": 1008.34,
           "day_pct": 0.61,
@@ -184513,7 +184513,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 23.9,
           "sma20": 1073.91,
           "sma50": 1043.98,
-          "vol_ratio": 0.77,
+          "vol_ratio": 0.81,
           "score": 44.1,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
@@ -184577,7 +184577,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1013.51
             },
             {
-              "h": 67,
+              "h": 70,
               "up": true,
               "close": 1019.7
             }
@@ -184590,8 +184590,8 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "max_weight": 0.09,
           "price": 1325.0,
-          "day_open": 1325.0,
-          "day_high": 1331.47,
+          "day_open": 1320.0,
+          "day_high": 1331.5,
           "day_low": 1315.25,
           "day_pct": -0.46,
           "ret_5d": -3.28,
@@ -184600,7 +184600,7 @@ window.MARKET_INSIGHT_DATA = {
           "rsi14": 34.9,
           "sma20": 1381.2,
           "sma50": 1347.88,
-          "vol_ratio": 0.93,
+          "vol_ratio": 0.98,
           "score": 57.0,
           "signal": "HOLD",
           "setup_tag": "Tactical Dip Buy",
@@ -184664,7 +184664,7 @@ window.MARKET_INSIGHT_DATA = {
               "close": 1331.11
             },
             {
-              "h": 83,
+              "h": 87,
               "up": false,
               "close": 1325.0
             }
@@ -184677,8 +184677,8 @@ window.MARKET_INSIGHT_DATA = {
           "bucket": "Defensive",
           "max_weight": 0.08,
           "price": 339.19,
-          "day_open": 339.19,
-          "day_high": 340.5,
+          "day_open": 335.74,
+          "day_high": 340.54,
           "day_low": 335.23,
           "day_pct": 1.22,
           "ret_5d": 0.31,
