@@ -2,14 +2,14 @@
   "model_name": "Market Insight Dual Model Simulation (v1 Baseline vs. v2 Enhanced)",
   "starting_capital": 7000.0,
   "created_at": "2026-10-19",
-  "last_updated": "2026-12-18 04:31 PM ET",
+  "last_updated": "2026-12-18 11:46 PM ET",
   "market_ribbon": [
     {
       "label": "GOLD",
       "symbol": "GC=F",
-      "price": 3668.5,
-      "change": -66.1,
-      "pct": -1.77,
+      "price": 3675.1,
+      "change": -59.5,
+      "pct": -1.59,
       "up": false,
       "spark": [
         3627.7,
@@ -25,14 +25,14 @@
         3738.1,
         3638.8,
         3734.6,
-        3668.5
+        3675.1
       ]
     },
     {
       "label": "DOW 30",
       "symbol": "^DJI",
-      "price": 49574.63,
-      "change": 600.84,
+      "price": 49574.6,
+      "change": 600.81,
       "pct": 1.23,
       "up": true,
       "spark": [
@@ -49,7 +49,7 @@
         47713.51,
         47916.42,
         48973.79,
-        49574.63
+        49574.6
       ]
     },
     {
@@ -1460,7 +1460,7 @@
         "rec_dollars": 482.88,
         "shares": 1.826462,
         "score": 73.6,
-        "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume"
+        "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume"
       }
     ]
   },
@@ -2613,7 +2613,7 @@
         "rec_dollars": 482.88,
         "shares": 1.826462,
         "score": 73.6,
-        "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume"
+        "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume"
       }
     ]
   },
@@ -3013,7 +3013,7 @@
       "date": "2026-10-19",
       "tab_label": "Sim Start \u2022 Oct 19",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7000.0,
@@ -6502,7 +6502,7 @@
       "date": "2026-10-20",
       "tab_label": "Day 2 \u2022 Oct 20",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7002.87,
@@ -10025,7 +10025,7 @@
       "date": "2026-10-21",
       "tab_label": "Day 3 \u2022 Oct 21",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 7060.34,
@@ -13750,7 +13750,7 @@
       "date": "2026-10-22",
       "tab_label": "Day 4 \u2022 Oct 22",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6887.36,
@@ -17564,7 +17564,7 @@
       "date": "2026-10-23",
       "tab_label": "Day 5 \u2022 Oct 23",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6869.68,
@@ -21377,7 +21377,7 @@
       "date": "2026-10-26",
       "tab_label": "Day 6 \u2022 Oct 26",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6912.71,
@@ -25218,7 +25218,7 @@
       "date": "2026-10-27",
       "tab_label": "Day 7 \u2022 Oct 27",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6954.4,
@@ -29086,7 +29086,7 @@
       "date": "2026-10-28",
       "tab_label": "Day 8 \u2022 Oct 28",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6965.9,
@@ -33156,7 +33156,7 @@
       "date": "2026-10-29",
       "tab_label": "Day 9 \u2022 Oct 29",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6969.38,
@@ -37366,7 +37366,7 @@
       "date": "2026-10-30",
       "tab_label": "Day 10 \u2022 Oct 30",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6836.96,
@@ -41718,7 +41718,7 @@
       "date": "2026-11-02",
       "tab_label": "Day 11 \u2022 Nov 02",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6769.34,
@@ -46127,7 +46127,7 @@
       "date": "2026-11-03",
       "tab_label": "Day 12 \u2022 Nov 03",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.6,
@@ -50509,7 +50509,7 @@
       "date": "2026-11-04",
       "tab_label": "Day 13 \u2022 Nov 04",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6959.31,
@@ -54916,7 +54916,7 @@
       "date": "2026-11-05",
       "tab_label": "Day 14 \u2022 Nov 05",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6709.0,
@@ -59525,7 +59525,7 @@
       "date": "2026-11-06",
       "tab_label": "Day 15 \u2022 Nov 06",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6723.63,
@@ -63771,7 +63771,7 @@
       "date": "2026-11-09",
       "tab_label": "Day 16 \u2022 Nov 09",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6922.46,
@@ -67780,7 +67780,7 @@
       "date": "2026-11-10",
       "tab_label": "Day 17 \u2022 Nov 10",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6896.51,
@@ -71746,7 +71746,7 @@
       "date": "2026-11-11",
       "tab_label": "Day 18 \u2022 Nov 11",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6950.1,
@@ -75726,7 +75726,7 @@
       "date": "2026-11-12",
       "tab_label": "Day 19 \u2022 Nov 12",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6957.04,
@@ -79719,7 +79719,7 @@
       "date": "2026-11-13",
       "tab_label": "Day 20 \u2022 Nov 13",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6939.5,
@@ -83727,7 +83727,7 @@
       "date": "2026-11-16",
       "tab_label": "Day 21 \u2022 Nov 16",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6819.96,
@@ -87808,7 +87808,7 @@
       "date": "2026-11-17",
       "tab_label": "Day 22 \u2022 Nov 17",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6755.42,
@@ -91931,7 +91931,7 @@
       "date": "2026-11-18",
       "tab_label": "Day 23 \u2022 Nov 18",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6774.77,
@@ -96039,7 +96039,7 @@
       "date": "2026-11-19",
       "tab_label": "Day 24 \u2022 Nov 19",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6634.55,
@@ -100188,7 +100188,7 @@
       "date": "2026-11-20",
       "tab_label": "Day 25 \u2022 Nov 20",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6420.97,
@@ -104407,7 +104407,7 @@
       "date": "2026-11-23",
       "tab_label": "Day 26 \u2022 Nov 23",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6643.88,
@@ -108640,7 +108640,7 @@
       "date": "2026-11-24",
       "tab_label": "Day 27 \u2022 Nov 24",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6637.76,
@@ -112858,7 +112858,7 @@
       "date": "2026-11-25",
       "tab_label": "Day 28 \u2022 Nov 25",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6621.95,
@@ -117174,7 +117174,7 @@
       "date": "2026-11-27",
       "tab_label": "Day 29 \u2022 Nov 27",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6727.26,
@@ -121461,7 +121461,7 @@
       "date": "2026-11-30",
       "tab_label": "Day 30 \u2022 Nov 30",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6718.0,
@@ -125762,7 +125762,7 @@
       "date": "2026-12-01",
       "tab_label": "Day 31 \u2022 Dec 01",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6765.08,
@@ -130192,7 +130192,7 @@
       "date": "2026-12-02",
       "tab_label": "Day 32 \u2022 Dec 02",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6784.93,
@@ -134737,7 +134737,7 @@
       "date": "2026-12-03",
       "tab_label": "Day 33 \u2022 Dec 03",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6767.72,
@@ -139282,7 +139282,7 @@
       "date": "2026-12-04",
       "tab_label": "Day 34 \u2022 Dec 04",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6711.66,
@@ -143783,7 +143783,7 @@
       "date": "2026-12-07",
       "tab_label": "Day 35 \u2022 Dec 07",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6687.18,
@@ -148283,7 +148283,7 @@
       "date": "2026-12-08",
       "tab_label": "Day 36 \u2022 Dec 08",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6736.4,
@@ -152797,7 +152797,7 @@
       "date": "2026-12-09",
       "tab_label": "Day 37 \u2022 Dec 09",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6713.01,
@@ -157325,7 +157325,7 @@
       "date": "2026-12-10",
       "tab_label": "Day 38 \u2022 Dec 10",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6530.01,
@@ -161869,7 +161869,7 @@
       "date": "2026-12-11",
       "tab_label": "Day 39 \u2022 Dec 11",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6544.13,
@@ -166369,7 +166369,7 @@
       "date": "2026-12-14",
       "tab_label": "Day 40 \u2022 Dec 14",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6461.15,
@@ -171010,7 +171010,7 @@
       "date": "2026-12-15",
       "tab_label": "Day 41 \u2022 Dec 15",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6404.13,
@@ -175650,7 +175650,7 @@
       "date": "2026-12-16",
       "tab_label": "Day 42 \u2022 Dec 16",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6473.75,
@@ -180304,7 +180304,7 @@
       "date": "2026-12-17",
       "tab_label": "Day 43 \u2022 Dec 17",
       "is_backtest": true,
-      "updated_at": "2026-12-18 04:30 PM ET",
+      "updated_at": "2026-12-18 11:45 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6657.02,
@@ -184955,15 +184955,15 @@
       "date": "2026-12-18",
       "tab_label": "Today \u2022 Dec 18 (Live)",
       "is_backtest": false,
-      "updated_at": "2026-12-18 04:31 PM ET",
+      "updated_at": "2026-12-18 11:46 PM ET",
       "portfolio": {
         "starting_capital": 7000.0,
         "total_value": 6741.69,
         "invested_value": 6151.5,
         "cash_reserve": 590.19,
-        "day_open": 6651.06,
-        "day_high": 6768.79,
-        "day_low": 6611.21,
+        "day_open": 6651.68,
+        "day_high": 6769.52,
+        "day_low": 6611.08,
         "day_change_dollars": 84.67,
         "day_change_pct": 1.27,
         "total_gain_dollars": -258.31,
@@ -185136,27 +185136,27 @@
         "bullish_count": 2,
         "hold_count": 3,
         "bearish_count": 7,
-        "avg_score": 53.9,
+        "avg_score": 54.3,
         "market_regime": "DEFENSIVE (Cash Shield Active)"
       },
       "gemini_insight": {
         "engine": "Gemini Hybrid Catalyst & Quant Engine",
-        "catalyst_headline": "Latest LLY catalyst: \"Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.\" (Investor's Business Daily).",
+        "catalyst_headline": "Latest LLY catalyst: \"Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is \u2018Just Getting Started\u2019 as Morgan Stanley Sees 35% Upside\" (Benzinga).",
         "veto_note": "Vetoed dip-adds on MSFT, AMD, SCHD, LLY due to negative 5-day momentum and below-50d MA trend risk.",
         "veto_trade": false,
         "vetoed_ticker": "NONE",
         "lesson_learned": "On 2026-12-18, High-Yield Savings (4.50% APY) led the leaderboard (+0.74%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 79.2%.",
         "headlines_scanned": [
-          "[LLY] Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable. (Investor's Business Daily)",
-          "[LLY] Sector Update: Healthcare Stocks Rise Late Afternoon (MT Newswires)",
-          "[META] \u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose (TIKR)",
-          "[META] \u201cWhere Is the Money?\u201d Meta and Microsoft Need More Cash to Fund the AI Buildout (TIKR)",
-          "[AMZN] \u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose (TIKR)",
-          "[AMZN] \u201cWhere Is the Money?\u201d Meta and Microsoft Need More Cash to Fund the AI Buildout (TIKR)"
+          "[LLY] Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is \u2018Just Getting Started\u2019 as Morgan Stanley Sees 35% Upside (Benzinga)",
+          "[LLY] Big Pharma Is Betting on AI. It Still Needs a Dose of Reality. (Barrons.com)",
+          "[META] Court Rejects Meta\u2019s Attempt to Dismiss Consumer Fraud Case (Business Wire)",
+          "[META] Meta's AI ambitions circle back to advertising (Axios Media)",
+          "[AMZN] Will These Glasses Help Amazon Deliver Your Packages Faster? (The Wall Street Journal)",
+          "[AMZN] Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer. (Motley Fool)"
         ],
-        "ai_briefing": "On 2026-12-18, the $7,000 AI Model closed at $6,595.32 (-404.68 / -5.78%), with Trade Win Rate at 79.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,643.00, 60/40 Balanced Fund is at $6,798.46, and 4.5% High-Yield Savings is at $7,051.97. Catalyst Check: Latest LLY catalyst: \"Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.\" (Investor's Business Daily). Vetoed dip-adds on MSFT, AMD, SCHD, LLY due to negative 5-day momentum and below-50d MA trend risk."
+        "ai_briefing": "On 2026-12-18, the $7,000 AI Model closed at $6,595.32 (-404.68 / -5.78%), with Trade Win Rate at 79.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,643.00, 60/40 Balanced Fund is at $6,798.46, and 4.5% High-Yield Savings is at $7,051.97. Catalyst Check: Latest LLY catalyst: \"Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is \u2018Just Getting Started\u2019 as Morgan Stanley Sees 35% Upside\" (Benzinga). Vetoed dip-adds on MSFT, AMD, SCHD, LLY due to negative 5-day momentum and below-50d MA trend risk."
       },
-      "ai_briefing": "On 2026-12-18, the $7,000 AI Model closed at $6,595.32 (-404.68 / -5.78%), with Trade Win Rate at 79.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,643.00, 60/40 Balanced Fund is at $6,798.46, and 4.5% High-Yield Savings is at $7,051.97. Catalyst Check: Latest LLY catalyst: \"Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.\" (Investor's Business Daily). Vetoed dip-adds on MSFT, AMD, SCHD, LLY due to negative 5-day momentum and below-50d MA trend risk.",
+      "ai_briefing": "On 2026-12-18, the $7,000 AI Model closed at $6,595.32 (-404.68 / -5.78%), with Trade Win Rate at 79.2%. Compared to passive alternatives: S&P 500 Mutual Fund is at $6,643.00, 60/40 Balanced Fund is at $6,798.46, and 4.5% High-Yield Savings is at $7,051.97. Catalyst Check: Latest LLY catalyst: \"Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is \u2018Just Getting Started\u2019 as Morgan Stanley Sees 35% Upside\" (Benzinga). Vetoed dip-adds on MSFT, AMD, SCHD, LLY due to negative 5-day momentum and below-50d MA trend risk.",
       "todays_actions": [
         {
           "id": "2026-12-18-TRIM-LLY",
@@ -185184,7 +185184,7 @@
           "rec_dollars": 482.88,
           "shares": 1.826462,
           "score": 73.6,
-          "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume"
+          "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume"
         }
       ],
       "todays_actions_v2": [
@@ -185223,57 +185223,57 @@
           "reason": "Trading below 50d moving average ($742.00) \u2022 Attractive swing entry on cooldown (RSI 47.4)",
           "sparkline": [
             {
-              "h": 40,
+              "h": 36,
               "up": true,
               "close": 739.18
             },
             {
-              "h": 59,
+              "h": 53,
               "up": false,
               "close": 728.08
             },
             {
-              "h": 44,
+              "h": 39,
               "up": false,
               "close": 721.14
             },
             {
-              "h": 37,
+              "h": 33,
               "up": true,
               "close": 724.36
             },
             {
-              "h": 51,
+              "h": 46,
               "up": true,
               "close": 724.75
             },
             {
-              "h": 77,
+              "h": 69,
               "up": false,
               "close": 703.5
             },
             {
-              "h": 67,
+              "h": 60,
               "up": true,
               "close": 705.29
             },
             {
-              "h": 57,
+              "h": 51,
               "up": false,
               "close": 697.43
             },
             {
-              "h": 83,
+              "h": 75,
               "up": false,
               "close": 688.57
             },
             {
-              "h": 71,
+              "h": 64,
               "up": true,
               "close": 696.15
             },
             {
-              "h": 84,
+              "h": 75,
               "up": true,
               "close": 719.14
             },
@@ -185303,57 +185303,57 @@
           "reason": "Trading below 50d moving average ($678.13) \u2022 Healthy momentum zone (RSI 56.4)",
           "sparkline": [
             {
-              "h": 65,
+              "h": 62,
               "up": true,
               "close": 672.16
             },
             {
-              "h": 87,
+              "h": 83,
               "up": false,
               "close": 654.41
             },
             {
-              "h": 64,
+              "h": 62,
               "up": false,
               "close": 644.16
             },
             {
-              "h": 54,
+              "h": 52,
               "up": true,
               "close": 649.73
             },
             {
-              "h": 73,
+              "h": 70,
               "up": true,
               "close": 653.69
             },
             {
-              "h": 96,
+              "h": 92,
               "up": false,
               "close": 632.6
             },
             {
-              "h": 90,
+              "h": 86,
               "up": true,
               "close": 640.57
             },
             {
-              "h": 63,
+              "h": 61,
               "up": false,
               "close": 631.8
             },
             {
-              "h": 70,
+              "h": 67,
               "up": false,
               "close": 626.53
             },
             {
-              "h": 81,
+              "h": 78,
               "up": true,
               "close": 638.94
             },
             {
-              "h": 98,
+              "h": 94,
               "up": true,
               "close": 667.39
             },
@@ -185413,7 +185413,7 @@
               "close": 563.55
             },
             {
-              "h": 20,
+              "h": 19,
               "up": false,
               "close": 560.72
             },
@@ -185423,12 +185423,12 @@
               "close": 561.38
             },
             {
-              "h": 27,
+              "h": 26,
               "up": false,
               "close": 554.25
             },
             {
-              "h": 23,
+              "h": 22,
               "up": true,
               "close": 558.17
             },
@@ -185460,60 +185460,60 @@
           "score": 73.6,
           "signal": "BUY",
           "setup_tag": "Breakout Accumulation",
-          "reason": "Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume",
+          "reason": "Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume",
           "sparkline": [
             {
-              "h": 44,
+              "h": 39,
               "up": true,
               "close": 258.78
             },
             {
-              "h": 48,
+              "h": 42,
               "up": false,
               "close": 254.52
             },
             {
-              "h": 38,
+              "h": 34,
               "up": true,
               "close": 255.26
             },
             {
-              "h": 39,
+              "h": 35,
               "up": true,
               "close": 259.43
             },
             {
-              "h": 36,
+              "h": 32,
               "up": false,
               "close": 257.55
             },
             {
-              "h": 45,
+              "h": 40,
               "up": false,
               "close": 249.89
             },
             {
-              "h": 46,
+              "h": 40,
               "up": true,
               "close": 252.39
             },
             {
-              "h": 49,
+              "h": 43,
               "up": true,
               "close": 253.28
             },
             {
-              "h": 47,
+              "h": 42,
               "up": false,
               "close": 250.87
             },
             {
-              "h": 63,
+              "h": 55,
               "up": false,
               "close": 250.29
             },
             {
-              "h": 60,
+              "h": 53,
               "up": true,
               "close": 259.43
             },
@@ -185548,37 +185548,37 @@
               "close": 344.08
             },
             {
-              "h": 29,
+              "h": 28,
               "up": false,
               "close": 317.18
             },
             {
-              "h": 23,
+              "h": 22,
               "up": false,
               "close": 310.22
             },
             {
-              "h": 25,
+              "h": 24,
               "up": true,
               "close": 312.04
             },
             {
-              "h": 38,
+              "h": 37,
               "up": true,
               "close": 316.37
             },
             {
-              "h": 58,
+              "h": 57,
               "up": true,
               "close": 322.66
             },
             {
-              "h": 61,
+              "h": 59,
               "up": true,
               "close": 350.8
             },
             {
-              "h": 37,
+              "h": 36,
               "up": false,
               "close": 348.12
             },
@@ -185588,7 +185588,7 @@
               "close": 349.95
             },
             {
-              "h": 39,
+              "h": 38,
               "up": true,
               "close": 360.68
             },
@@ -185678,7 +185678,7 @@
               "close": 33.69
             },
             {
-              "h": 71,
+              "h": 72,
               "up": true,
               "close": 34.19
             }
@@ -185703,57 +185703,57 @@
           "reason": "Short-term extended (RSI 74.4 > 73) \u2022 Outperforming S&P 500 by +31.3% over 20d",
           "sparkline": [
             {
-              "h": 38,
+              "h": 37,
               "up": false,
               "close": 181.77
             },
             {
-              "h": 36,
+              "h": 35,
               "up": false,
               "close": 177.92
             },
             {
-              "h": 35,
+              "h": 34,
               "up": false,
               "close": 177.56
             },
             {
-              "h": 41,
+              "h": 40,
               "up": true,
               "close": 184.42
             },
             {
-              "h": 42,
+              "h": 41,
               "up": true,
               "close": 188.41
             },
             {
-              "h": 44,
+              "h": 42,
               "up": false,
               "close": 180.87
             },
             {
-              "h": 45,
+              "h": 44,
               "up": false,
               "close": 179.83
             },
             {
-              "h": 41,
+              "h": 40,
               "up": false,
               "close": 175.89
             },
             {
-              "h": 31,
+              "h": 30,
               "up": true,
               "close": 177.96
             },
             {
-              "h": 43,
+              "h": 42,
               "up": true,
               "close": 182.96
             },
             {
-              "h": 49,
+              "h": 48,
               "up": true,
               "close": 194.8
             },
@@ -185838,7 +185838,7 @@
               "close": 703.8
             },
             {
-              "h": 87,
+              "h": 88,
               "up": true,
               "close": 712.46
             }
@@ -185863,57 +185863,57 @@
           "reason": "Trading below 50d moving average ($1350.79) \u2022 Deeply oversold (RSI 32.9)",
           "sparkline": [
             {
-              "h": 48,
+              "h": 46,
               "up": false,
               "close": 1390.95
             },
             {
-              "h": 54,
+              "h": 52,
               "up": true,
               "close": 1424.07
             },
             {
-              "h": 54,
+              "h": 51,
               "up": true,
               "close": 1428.54
             },
             {
-              "h": 45,
+              "h": 43,
               "up": false,
               "close": 1424.1
             },
             {
-              "h": 40,
+              "h": 38,
               "up": false,
               "close": 1407.69
             },
             {
-              "h": 53,
+              "h": 51,
               "up": false,
               "close": 1369.98
             },
             {
-              "h": 53,
+              "h": 51,
               "up": true,
               "close": 1374.86
             },
             {
-              "h": 59,
+              "h": 56,
               "up": false,
               "close": 1363.35
             },
             {
-              "h": 46,
+              "h": 44,
               "up": false,
               "close": 1347.48
             },
             {
-              "h": 58,
+              "h": 56,
               "up": false,
               "close": 1331.11
             },
             {
-              "h": 55,
+              "h": 52,
               "up": false,
               "close": 1325.0
             },
@@ -185943,57 +185943,57 @@
           "reason": "Trading below 50d moving average ($1045.84) \u2022 Attractive swing entry on cooldown (RSI 37.4)",
           "sparkline": [
             {
-              "h": 40,
+              "h": 38,
               "up": true,
               "close": 1095.26
             },
             {
-              "h": 47,
+              "h": 45,
               "up": true,
               "close": 1105.04
             },
             {
-              "h": 35,
+              "h": 34,
               "up": false,
               "close": 1096.73
             },
             {
-              "h": 31,
+              "h": 30,
               "up": false,
               "close": 1085.86
             },
             {
-              "h": 37,
+              "h": 35,
               "up": false,
               "close": 1081.25
             },
             {
-              "h": 53,
+              "h": 51,
               "up": false,
               "close": 1066.32
             },
             {
-              "h": 48,
+              "h": 47,
               "up": false,
               "close": 1048.88
             },
             {
-              "h": 57,
+              "h": 55,
               "up": false,
               "close": 1036.56
             },
             {
-              "h": 39,
+              "h": 38,
               "up": false,
               "close": 1011.81
             },
             {
-              "h": 48,
+              "h": 46,
               "up": true,
               "close": 1013.51
             },
             {
-              "h": 40,
+              "h": 38,
               "up": true,
               "close": 1019.7
             },
@@ -186023,57 +186023,57 @@
           "reason": "Trading below 50d moving average ($345.49) \u2022 Attractive swing entry on cooldown (RSI 35.2)",
           "sparkline": [
             {
-              "h": 26,
+              "h": 23,
               "up": false,
               "close": 346.85
             },
             {
-              "h": 26,
+              "h": 24,
               "up": false,
               "close": 345.87
             },
             {
-              "h": 23,
+              "h": 21,
               "up": true,
               "close": 349.46
             },
             {
-              "h": 29,
+              "h": 26,
               "up": true,
               "close": 354.05
             },
             {
-              "h": 24,
+              "h": 22,
               "up": false,
               "close": 352.27
             },
             {
-              "h": 31,
+              "h": 28,
               "up": false,
               "close": 341.43
             },
             {
-              "h": 32,
+              "h": 28,
               "up": false,
               "close": 338.65
             },
             {
-              "h": 36,
+              "h": 32,
               "up": false,
               "close": 332.67
             },
             {
-              "h": 31,
+              "h": 27,
               "up": false,
               "close": 327.68
             },
             {
-              "h": 42,
+              "h": 38,
               "up": false,
               "close": 326.57
             },
             {
-              "h": 48,
+              "h": 43,
               "up": true,
               "close": 328.73
             },
@@ -186108,52 +186108,52 @@
               "close": 467.11
             },
             {
-              "h": 46,
+              "h": 45,
               "up": false,
               "close": 450.0
             },
             {
-              "h": 36,
+              "h": 35,
               "up": true,
               "close": 458.57
             },
             {
-              "h": 45,
+              "h": 44,
               "up": true,
               "close": 476.88
             },
             {
-              "h": 44,
+              "h": 43,
               "up": false,
               "close": 457.89
             },
             {
-              "h": 42,
+              "h": 41,
               "up": false,
               "close": 441.6
             },
             {
-              "h": 44,
+              "h": 43,
               "up": false,
               "close": 439.91
             },
             {
-              "h": 44,
+              "h": 43,
               "up": false,
               "close": 428.19
             },
             {
-              "h": 51,
+              "h": 50,
               "up": false,
               "close": 422.28
             },
             {
-              "h": 51,
+              "h": 50,
               "up": true,
               "close": 422.29
             },
             {
-              "h": 58,
+              "h": 57,
               "up": true,
               "close": 439.2
             },
@@ -186188,12 +186188,12 @@
               "close": 490.43
             },
             {
-              "h": 100,
+              "h": 99,
               "up": false,
               "close": 451.14
             },
             {
-              "h": 64,
+              "h": 63,
               "up": false,
               "close": 428.69
             },
@@ -186203,7 +186203,7 @@
               "close": 418.96
             },
             {
-              "h": 70,
+              "h": 69,
               "up": true,
               "close": 437.85
             },
@@ -186213,7 +186213,7 @@
               "close": 407.45
             },
             {
-              "h": 70,
+              "h": 69,
               "up": true,
               "close": 420.28
             },
@@ -186223,12 +186223,12 @@
               "close": 408.5
             },
             {
-              "h": 69,
+              "h": 68,
               "up": true,
               "close": 415.79
             },
             {
-              "h": 87,
+              "h": 86,
               "up": true,
               "close": 454.45
             },
@@ -186238,7 +186238,7 @@
               "close": 507.18
             },
             {
-              "h": 99,
+              "h": 100,
               "up": true,
               "close": 512.84
             }
@@ -186270,37 +186270,37 @@
               "close": 344.08
             },
             {
-              "h": 29,
+              "h": 28,
               "up": false,
               "close": 317.18
             },
             {
-              "h": 23,
+              "h": 22,
               "up": false,
               "close": 310.22
             },
             {
-              "h": 25,
+              "h": 24,
               "up": true,
               "close": 312.04
             },
             {
-              "h": 38,
+              "h": 37,
               "up": true,
               "close": 316.37
             },
             {
-              "h": 58,
+              "h": 57,
               "up": true,
               "close": 322.66
             },
             {
-              "h": 61,
+              "h": 59,
               "up": true,
               "close": 350.8
             },
             {
-              "h": 37,
+              "h": 36,
               "up": false,
               "close": 348.12
             },
@@ -186310,7 +186310,7 @@
               "close": 349.95
             },
             {
-              "h": 39,
+              "h": 38,
               "up": true,
               "close": 360.68
             },
@@ -186375,7 +186375,7 @@
               "close": 563.55
             },
             {
-              "h": 20,
+              "h": 19,
               "up": false,
               "close": 560.72
             },
@@ -186385,12 +186385,12 @@
               "close": 561.38
             },
             {
-              "h": 27,
+              "h": 26,
               "up": false,
               "close": 554.25
             },
             {
-              "h": 23,
+              "h": 22,
               "up": true,
               "close": 558.17
             },
@@ -186422,60 +186422,60 @@
           "score": 73.6,
           "signal": "BUY",
           "setup_tag": "Breakout Accumulation",
-          "reason": "Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume",
+          "reason": "Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume",
           "sparkline": [
             {
-              "h": 44,
+              "h": 39,
               "up": true,
               "close": 258.78
             },
             {
-              "h": 48,
+              "h": 42,
               "up": false,
               "close": 254.52
             },
             {
-              "h": 38,
+              "h": 34,
               "up": true,
               "close": 255.26
             },
             {
-              "h": 39,
+              "h": 35,
               "up": true,
               "close": 259.43
             },
             {
-              "h": 36,
+              "h": 32,
               "up": false,
               "close": 257.55
             },
             {
-              "h": 45,
+              "h": 40,
               "up": false,
               "close": 249.89
             },
             {
-              "h": 46,
+              "h": 40,
               "up": true,
               "close": 252.39
             },
             {
-              "h": 49,
+              "h": 43,
               "up": true,
               "close": 253.28
             },
             {
-              "h": 47,
+              "h": 42,
               "up": false,
               "close": 250.87
             },
             {
-              "h": 63,
+              "h": 55,
               "up": false,
               "close": 250.29
             },
             {
-              "h": 60,
+              "h": 53,
               "up": true,
               "close": 259.43
             },
@@ -187466,7 +187466,7 @@
           "is_win": true,
           "rec_dollars": 482.88,
           "setup_tag": "Breakout Accumulation",
-          "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume"
+          "reason": "Tactical Add ($483 @ $264.38): Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume"
         }
       ],
       "audited_recommendations_v2": [
@@ -187817,7 +187817,7 @@
           "price": 727.39,
           "day_open": 716.97,
           "day_high": 728.45,
-          "day_low": 714.7,
+          "day_low": 714.69,
           "day_pct": 1.15,
           "ret_5d": 3.13,
           "ret_20d": 1.61,
@@ -187825,7 +187825,7 @@
           "rsi14": 47.4,
           "sma20": 718.09,
           "sma50": 742.0,
-          "vol_ratio": 1.47,
+          "vol_ratio": 1.64,
           "score": 55.5,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
@@ -187834,57 +187834,57 @@
           "stop_price": 683.75,
           "sparkline": [
             {
-              "h": 40,
+              "h": 36,
               "up": true,
               "close": 739.18
             },
             {
-              "h": 59,
+              "h": 53,
               "up": false,
               "close": 728.08
             },
             {
-              "h": 44,
+              "h": 39,
               "up": false,
               "close": 721.14
             },
             {
-              "h": 37,
+              "h": 33,
               "up": true,
               "close": 724.36
             },
             {
-              "h": 51,
+              "h": 46,
               "up": true,
               "close": 724.75
             },
             {
-              "h": 77,
+              "h": 69,
               "up": false,
               "close": 703.5
             },
             {
-              "h": 67,
+              "h": 60,
               "up": true,
               "close": 705.29
             },
             {
-              "h": 57,
+              "h": 51,
               "up": false,
               "close": 697.43
             },
             {
-              "h": 83,
+              "h": 75,
               "up": false,
               "close": 688.57
             },
             {
-              "h": 71,
+              "h": 64,
               "up": true,
               "close": 696.15
             },
             {
-              "h": 84,
+              "h": 75,
               "up": true,
               "close": 719.14
             },
@@ -187903,8 +187903,8 @@
           "max_weight": 0.18,
           "price": 677.9,
           "day_open": 664.88,
-          "day_high": 677.9,
-          "day_low": 663.34,
+          "day_high": 678.0,
+          "day_low": 663.33,
           "day_pct": 1.57,
           "ret_5d": 5.83,
           "ret_20d": 5.09,
@@ -187912,7 +187912,7 @@
           "rsi14": 56.4,
           "sma20": 648.34,
           "sma50": 678.13,
-          "vol_ratio": 1.1,
+          "vol_ratio": 1.14,
           "score": 68.6,
           "signal": "HOLD",
           "setup_tag": "Breakout Accumulation",
@@ -187921,57 +187921,57 @@
           "stop_price": 637.23,
           "sparkline": [
             {
-              "h": 65,
+              "h": 62,
               "up": true,
               "close": 672.16
             },
             {
-              "h": 87,
+              "h": 83,
               "up": false,
               "close": 654.41
             },
             {
-              "h": 64,
+              "h": 62,
               "up": false,
               "close": 644.16
             },
             {
-              "h": 54,
+              "h": 52,
               "up": true,
               "close": 649.73
             },
             {
-              "h": 73,
+              "h": 70,
               "up": true,
               "close": 653.69
             },
             {
-              "h": 96,
+              "h": 92,
               "up": false,
               "close": 632.6
             },
             {
-              "h": 90,
+              "h": 86,
               "up": true,
               "close": 640.57
             },
             {
-              "h": 63,
+              "h": 61,
               "up": false,
               "close": 631.8
             },
             {
-              "h": 70,
+              "h": 67,
               "up": false,
               "close": 626.53
             },
             {
-              "h": 81,
+              "h": 78,
               "up": true,
               "close": 638.94
             },
             {
-              "h": 98,
+              "h": 94,
               "up": true,
               "close": 667.39
             },
@@ -187989,8 +187989,8 @@
           "bucket": "Core",
           "max_weight": 0.14,
           "price": 452.15,
-          "day_open": 445.0,
-          "day_high": 453.75,
+          "day_open": 445.22,
+          "day_high": 453.76,
           "day_low": 441.78,
           "day_pct": 2.95,
           "ret_5d": 2.78,
@@ -187999,7 +187999,7 @@
           "rsi14": 38.4,
           "sma20": 462.56,
           "sma50": 501.83,
-          "vol_ratio": 2.14,
+          "vol_ratio": 2.2,
           "score": 26.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -188013,52 +188013,52 @@
               "close": 467.11
             },
             {
-              "h": 46,
+              "h": 45,
               "up": false,
               "close": 450.0
             },
             {
-              "h": 36,
+              "h": 35,
               "up": true,
               "close": 458.57
             },
             {
-              "h": 45,
+              "h": 44,
               "up": true,
               "close": 476.88
             },
             {
-              "h": 44,
+              "h": 43,
               "up": false,
               "close": 457.89
             },
             {
-              "h": 42,
+              "h": 41,
               "up": false,
               "close": 441.6
             },
             {
-              "h": 44,
+              "h": 43,
               "up": false,
               "close": 439.91
             },
             {
-              "h": 44,
+              "h": 43,
               "up": false,
               "close": 428.19
             },
             {
-              "h": 51,
+              "h": 50,
               "up": false,
               "close": 422.28
             },
             {
-              "h": 51,
+              "h": 50,
               "up": true,
               "close": 422.29
             },
             {
-              "h": 58,
+              "h": 57,
               "up": true,
               "close": 439.2
             },
@@ -188076,8 +188076,8 @@
           "bucket": "Core",
           "max_weight": 0.12,
           "price": 337.76,
-          "day_open": 331.94,
-          "day_high": 338.6,
+          "day_open": 331.72,
+          "day_high": 338.8,
           "day_low": 326.33,
           "day_pct": 2.75,
           "ret_5d": -0.26,
@@ -188086,7 +188086,7 @@
           "rsi14": 35.2,
           "sma20": 344.9,
           "sma50": 345.49,
-          "vol_ratio": 2.94,
+          "vol_ratio": 3.31,
           "score": 49.6,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
@@ -188095,57 +188095,57 @@
           "stop_price": 317.49,
           "sparkline": [
             {
-              "h": 26,
+              "h": 23,
               "up": false,
               "close": 346.85
             },
             {
-              "h": 26,
+              "h": 24,
               "up": false,
               "close": 345.87
             },
             {
-              "h": 23,
+              "h": 21,
               "up": true,
               "close": 349.46
             },
             {
-              "h": 29,
+              "h": 26,
               "up": true,
               "close": 354.05
             },
             {
-              "h": 24,
+              "h": 22,
               "up": false,
               "close": 352.27
             },
             {
-              "h": 31,
+              "h": 28,
               "up": false,
               "close": 341.43
             },
             {
-              "h": 32,
+              "h": 28,
               "up": false,
               "close": 338.65
             },
             {
-              "h": 36,
+              "h": 32,
               "up": false,
               "close": 332.67
             },
             {
-              "h": 31,
+              "h": 27,
               "up": false,
               "close": 327.68
             },
             {
-              "h": 42,
+              "h": 38,
               "up": false,
               "close": 326.57
             },
             {
-              "h": 48,
+              "h": 43,
               "up": true,
               "close": 328.73
             },
@@ -188173,66 +188173,66 @@
           "rsi14": 40.5,
           "sma20": 279.58,
           "sma50": 297.49,
-          "vol_ratio": 1.49,
+          "vol_ratio": 1.56,
           "score": 52.0,
           "signal": "WATCH",
           "setup_tag": "Breakout Accumulation",
-          "reason": "Trading below 50d moving average ($297.49) \u2022 Strong 5d breakout (+5.1%) on 1.5x volume",
+          "reason": "Trading below 50d moving average ($297.49) \u2022 Strong 5d breakout (+5.1%) on 1.6x volume",
           "target_price": 305.09,
           "stop_price": 265.54,
           "sparkline": [
             {
-              "h": 49,
+              "h": 47,
               "up": true,
               "close": 291.71
             },
             {
-              "h": 51,
+              "h": 49,
               "up": false,
               "close": 285.39
             },
             {
-              "h": 45,
+              "h": 43,
               "up": true,
               "close": 287.75
             },
             {
-              "h": 58,
+              "h": 55,
               "up": false,
               "close": 284.55
             },
             {
-              "h": 56,
+              "h": 53,
               "up": false,
               "close": 282.54
             },
             {
-              "h": 62,
+              "h": 59,
               "up": false,
               "close": 271.98
             },
             {
-              "h": 80,
+              "h": 76,
               "up": false,
               "close": 268.85
             },
             {
-              "h": 59,
+              "h": 57,
               "up": false,
               "close": 266.59
             },
             {
-              "h": 53,
+              "h": 51,
               "up": false,
               "close": 262.57
             },
             {
-              "h": 61,
+              "h": 58,
               "up": true,
               "close": 266.0
             },
             {
-              "h": 65,
+              "h": 61,
               "up": true,
               "close": 279.92
             },
@@ -188250,8 +188250,8 @@
           "bucket": "Core",
           "max_weight": 0.12,
           "price": 264.38,
-          "day_open": 260.82,
-          "day_high": 266.7,
+          "day_open": 260.9,
+          "day_high": 266.71,
           "day_low": 258.89,
           "day_pct": 1.91,
           "ret_5d": 4.75,
@@ -188260,66 +188260,66 @@
           "rsi14": 56.0,
           "sma20": 255.14,
           "sma50": 256.59,
-          "vol_ratio": 1.82,
+          "vol_ratio": 2.06,
           "score": 73.6,
           "signal": "BUY",
           "setup_tag": "Breakout Accumulation",
-          "reason": "Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 1.8x volume",
+          "reason": "Healthy momentum zone (RSI 56.0) \u2022 Strong 5d breakout (+4.8%) on 2.1x volume",
           "target_price": 285.53,
           "stop_price": 248.52,
           "sparkline": [
             {
-              "h": 44,
+              "h": 39,
               "up": true,
               "close": 258.78
             },
             {
-              "h": 48,
+              "h": 42,
               "up": false,
               "close": 254.52
             },
             {
-              "h": 38,
+              "h": 34,
               "up": true,
               "close": 255.26
             },
             {
-              "h": 39,
+              "h": 35,
               "up": true,
               "close": 259.43
             },
             {
-              "h": 36,
+              "h": 32,
               "up": false,
               "close": 257.55
             },
             {
-              "h": 45,
+              "h": 40,
               "up": false,
               "close": 249.89
             },
             {
-              "h": 46,
+              "h": 40,
               "up": true,
               "close": 252.39
             },
             {
-              "h": 49,
+              "h": 43,
               "up": true,
               "close": 253.28
             },
             {
-              "h": 47,
+              "h": 42,
               "up": false,
               "close": 250.87
             },
             {
-              "h": 63,
+              "h": 55,
               "up": false,
               "close": 250.29
             },
             {
-              "h": 60,
+              "h": 53,
               "up": true,
               "close": 259.43
             },
@@ -188337,8 +188337,8 @@
           "bucket": "Swing",
           "max_weight": 0.14,
           "price": 141.22,
-          "day_open": 137.65,
-          "day_high": 141.71,
+          "day_open": 137.69,
+          "day_high": 141.72,
           "day_low": 134.57,
           "day_pct": 2.5,
           "ret_5d": 10.73,
@@ -188347,10 +188347,10 @@
           "rsi14": 42.3,
           "sma20": 139.39,
           "sma50": 174.14,
-          "vol_ratio": 1.04,
-          "score": 32.2,
+          "vol_ratio": 1.14,
+          "score": 41.1,
           "signal": "TRIM",
-          "setup_tag": "Below 50d Trend",
+          "setup_tag": "Breakout Accumulation",
           "reason": "Trading below 50d moving average ($174.14) \u2022 Lagging S&P 500 (-4.9% over 20d)",
           "target_price": 152.52,
           "stop_price": 132.75,
@@ -188411,7 +188411,7 @@
               "close": 137.77
             },
             {
-              "h": 88,
+              "h": 96,
               "up": true,
               "close": 141.22
             }
@@ -188424,7 +188424,7 @@
           "bucket": "Swing",
           "max_weight": 0.11,
           "price": 712.46,
-          "day_open": 710.09,
+          "day_open": 710.76,
           "day_high": 716.38,
           "day_low": 706.7,
           "day_pct": 1.23,
@@ -188434,7 +188434,7 @@
           "rsi14": 69.2,
           "sma20": 643.91,
           "sma50": 649.7,
-          "vol_ratio": 1.24,
+          "vol_ratio": 1.25,
           "score": 74.6,
           "signal": "HOLD",
           "setup_tag": "Breakout Accumulation",
@@ -188498,7 +188498,7 @@
               "close": 703.8
             },
             {
-              "h": 87,
+              "h": 88,
               "up": true,
               "close": 712.46
             }
@@ -188511,7 +188511,7 @@
           "bucket": "Swing",
           "max_weight": 0.1,
           "price": 391.05,
-          "day_open": 385.4,
+          "day_open": 385.59,
           "day_high": 395.0,
           "day_low": 381.96,
           "day_pct": 0.51,
@@ -188521,7 +188521,7 @@
           "rsi14": 73.4,
           "sma20": 332.55,
           "sma50": 334.77,
-          "vol_ratio": 2.86,
+          "vol_ratio": 2.93,
           "score": 64.6,
           "signal": "TRIM",
           "setup_tag": "Breakout Accumulation",
@@ -188535,37 +188535,37 @@
               "close": 344.08
             },
             {
-              "h": 29,
+              "h": 28,
               "up": false,
               "close": 317.18
             },
             {
-              "h": 23,
+              "h": 22,
               "up": false,
               "close": 310.22
             },
             {
-              "h": 25,
+              "h": 24,
               "up": true,
               "close": 312.04
             },
             {
-              "h": 38,
+              "h": 37,
               "up": true,
               "close": 316.37
             },
             {
-              "h": 58,
+              "h": 57,
               "up": true,
               "close": 322.66
             },
             {
-              "h": 61,
+              "h": 59,
               "up": true,
               "close": 350.8
             },
             {
-              "h": 37,
+              "h": 36,
               "up": false,
               "close": 348.12
             },
@@ -188575,7 +188575,7 @@
               "close": 349.95
             },
             {
-              "h": 39,
+              "h": 38,
               "up": true,
               "close": 360.68
             },
@@ -188599,7 +188599,7 @@
           "max_weight": 0.1,
           "price": 355.06,
           "day_open": 352.74,
-          "day_high": 357.78,
+          "day_high": 357.81,
           "day_low": 348.32,
           "day_pct": -0.56,
           "ret_5d": 7.28,
@@ -188608,7 +188608,7 @@
           "rsi14": 46.5,
           "sma20": 346.86,
           "sma50": 383.4,
-          "vol_ratio": 0.77,
+          "vol_ratio": 0.78,
           "score": 38.0,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -188672,7 +188672,7 @@
               "close": 357.07
             },
             {
-              "h": 59,
+              "h": 60,
               "up": false,
               "close": 355.06
             }
@@ -188685,9 +188685,9 @@
           "bucket": "Swing",
           "max_weight": 0.09,
           "price": 512.84,
-          "day_open": 502.21,
+          "day_open": 502.1,
           "day_high": 515.64,
-          "day_low": 491.24,
+          "day_low": 491.23,
           "day_pct": 1.12,
           "ret_5d": 22.02,
           "ret_20d": 4.83,
@@ -188695,7 +188695,7 @@
           "rsi14": 63.1,
           "sma20": 441.22,
           "sma50": 494.03,
-          "vol_ratio": 1.0,
+          "vol_ratio": 1.02,
           "score": 59.1,
           "signal": "HOLD",
           "setup_tag": "Steady Momentum",
@@ -188709,12 +188709,12 @@
               "close": 490.43
             },
             {
-              "h": 100,
+              "h": 99,
               "up": false,
               "close": 451.14
             },
             {
-              "h": 64,
+              "h": 63,
               "up": false,
               "close": 428.69
             },
@@ -188724,7 +188724,7 @@
               "close": 418.96
             },
             {
-              "h": 70,
+              "h": 69,
               "up": true,
               "close": 437.85
             },
@@ -188734,7 +188734,7 @@
               "close": 407.45
             },
             {
-              "h": 70,
+              "h": 69,
               "up": true,
               "close": 420.28
             },
@@ -188744,12 +188744,12 @@
               "close": 408.5
             },
             {
-              "h": 69,
+              "h": 68,
               "up": true,
               "close": 415.79
             },
             {
-              "h": 87,
+              "h": 86,
               "up": true,
               "close": 454.45
             },
@@ -188759,7 +188759,7 @@
               "close": 507.18
             },
             {
-              "h": 99,
+              "h": 100,
               "up": true,
               "close": 512.84
             }
@@ -188772,8 +188772,8 @@
           "bucket": "Swing",
           "max_weight": 0.09,
           "price": 61.53,
-          "day_open": 60.89,
-          "day_high": 62.26,
+          "day_open": 60.87,
+          "day_high": 62.27,
           "day_low": 60.4,
           "day_pct": 1.74,
           "ret_5d": -0.58,
@@ -188782,7 +188782,7 @@
           "rsi14": 49.8,
           "sma20": 59.72,
           "sma50": 62.9,
-          "vol_ratio": 2.1,
+          "vol_ratio": 2.17,
           "score": 54.9,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -188791,57 +188791,57 @@
           "stop_price": 57.84,
           "sparkline": [
             {
-              "h": 38,
+              "h": 37,
               "up": true,
               "close": 59.78
             },
             {
-              "h": 47,
+              "h": 45,
               "up": false,
               "close": 57.98
             },
             {
-              "h": 42,
+              "h": 41,
               "up": true,
               "close": 58.98
             },
             {
-              "h": 34,
+              "h": 33,
               "up": true,
               "close": 59.46
             },
             {
-              "h": 32,
+              "h": 31,
               "up": true,
               "close": 59.94
             },
             {
-              "h": 41,
+              "h": 40,
               "up": true,
               "close": 59.99
             },
             {
-              "h": 71,
+              "h": 68,
               "up": true,
               "close": 61.89
             },
             {
-              "h": 55,
+              "h": 53,
               "up": false,
               "close": 59.41
             },
             {
-              "h": 48,
+              "h": 46,
               "up": false,
               "close": 58.57
             },
             {
-              "h": 61,
+              "h": 59,
               "up": true,
               "close": 59.6
             },
             {
-              "h": 50,
+              "h": 48,
               "up": true,
               "close": 60.48
             },
@@ -188869,7 +188869,7 @@
           "rsi14": 74.4,
           "sma20": 176.96,
           "sma50": 180.56,
-          "vol_ratio": 2.03,
+          "vol_ratio": 2.08,
           "score": 64.6,
           "signal": "TRIM",
           "setup_tag": "Breakout Accumulation",
@@ -188878,57 +188878,57 @@
           "stop_price": 192.0,
           "sparkline": [
             {
-              "h": 38,
+              "h": 37,
               "up": false,
               "close": 181.77
             },
             {
-              "h": 36,
+              "h": 35,
               "up": false,
               "close": 177.92
             },
             {
-              "h": 35,
+              "h": 34,
               "up": false,
               "close": 177.56
             },
             {
-              "h": 41,
+              "h": 40,
               "up": true,
               "close": 184.42
             },
             {
-              "h": 42,
+              "h": 41,
               "up": true,
               "close": 188.41
             },
             {
-              "h": 44,
+              "h": 42,
               "up": false,
               "close": 180.87
             },
             {
-              "h": 45,
+              "h": 44,
               "up": false,
               "close": 179.83
             },
             {
-              "h": 41,
+              "h": 40,
               "up": false,
               "close": 175.89
             },
             {
-              "h": 31,
+              "h": 30,
               "up": true,
               "close": 177.96
             },
             {
-              "h": 43,
+              "h": 42,
               "up": true,
               "close": 182.96
             },
             {
-              "h": 49,
+              "h": 48,
               "up": true,
               "close": 194.8
             },
@@ -189020,7 +189020,7 @@
               "close": 33.69
             },
             {
-              "h": 71,
+              "h": 72,
               "up": true,
               "close": 34.19
             }
@@ -189034,8 +189034,8 @@
           "max_weight": 0.12,
           "price": 576.17,
           "day_open": 569.49,
-          "day_high": 578.49,
-          "day_low": 567.45,
+          "day_high": 578.69,
+          "day_low": 567.38,
           "day_pct": 1.69,
           "ret_5d": 2.76,
           "ret_20d": 0.72,
@@ -189043,7 +189043,7 @@
           "rsi14": 51.6,
           "sma20": 571.29,
           "sma50": 561.43,
-          "vol_ratio": 5.23,
+          "vol_ratio": 5.33,
           "score": 81.5,
           "signal": "BUY",
           "setup_tag": "Steady Momentum",
@@ -189082,7 +189082,7 @@
               "close": 563.55
             },
             {
-              "h": 20,
+              "h": 19,
               "up": false,
               "close": 560.72
             },
@@ -189092,12 +189092,12 @@
               "close": 561.38
             },
             {
-              "h": 27,
+              "h": 26,
               "up": false,
               "close": 554.25
             },
             {
-              "h": 23,
+              "h": 22,
               "up": true,
               "close": 558.17
             },
@@ -189130,7 +189130,7 @@
           "rsi14": 33.1,
           "sma20": 311.05,
           "sma50": 326.47,
-          "vol_ratio": 1.69,
+          "vol_ratio": 1.71,
           "score": 36.6,
           "signal": "TRIM",
           "setup_tag": "Below 50d Trend",
@@ -189144,22 +189144,22 @@
               "close": 320.91
             },
             {
-              "h": 45,
+              "h": 44,
               "up": false,
               "close": 317.85
             },
             {
-              "h": 38,
+              "h": 37,
               "up": false,
               "close": 314.78
             },
             {
-              "h": 70,
+              "h": 69,
               "up": false,
               "close": 311.53
             },
             {
-              "h": 57,
+              "h": 56,
               "up": true,
               "close": 312.69
             },
@@ -189169,22 +189169,22 @@
               "close": 303.18
             },
             {
-              "h": 56,
+              "h": 55,
               "up": false,
               "close": 302.9
             },
             {
-              "h": 98,
+              "h": 97,
               "up": false,
               "close": 294.09
             },
             {
-              "h": 100,
+              "h": 99,
               "up": false,
               "close": 290.41
             },
             {
-              "h": 77,
+              "h": 76,
               "up": true,
               "close": 292.01
             },
@@ -189208,7 +189208,7 @@
           "max_weight": 0.1,
           "price": 1041.02,
           "day_open": 1025.41,
-          "day_high": 1044.5,
+          "day_high": 1044.6,
           "day_low": 1020.33,
           "day_pct": 2.09,
           "ret_5d": -0.75,
@@ -189217,7 +189217,7 @@
           "rsi14": 37.4,
           "sma20": 1071.27,
           "sma50": 1045.84,
-          "vol_ratio": 2.04,
+          "vol_ratio": 2.12,
           "score": 49.3,
           "signal": "WATCH",
           "setup_tag": "Tactical Dip Buy",
@@ -189226,57 +189226,57 @@
           "stop_price": 978.56,
           "sparkline": [
             {
-              "h": 40,
+              "h": 38,
               "up": true,
               "close": 1095.26
             },
             {
-              "h": 47,
+              "h": 45,
               "up": true,
               "close": 1105.04
             },
             {
-              "h": 35,
+              "h": 34,
               "up": false,
               "close": 1096.73
             },
             {
-              "h": 31,
+              "h": 30,
               "up": false,
               "close": 1085.86
             },
             {
-              "h": 37,
+              "h": 35,
               "up": false,
               "close": 1081.25
             },
             {
-              "h": 53,
+              "h": 51,
               "up": false,
               "close": 1066.32
             },
             {
-              "h": 48,
+              "h": 47,
               "up": false,
               "close": 1048.88
             },
             {
-              "h": 57,
+              "h": 55,
               "up": false,
               "close": 1036.56
             },
             {
-              "h": 39,
+              "h": 38,
               "up": false,
               "close": 1011.81
             },
             {
-              "h": 48,
+              "h": 46,
               "up": true,
               "close": 1013.51
             },
             {
-              "h": 40,
+              "h": 38,
               "up": true,
               "close": 1019.7
             },
@@ -189295,7 +189295,7 @@
           "max_weight": 0.09,
           "price": 1315.0,
           "day_open": 1322.0,
-          "day_high": 1325.58,
+          "day_high": 1326.34,
           "day_low": 1285.35,
           "day_pct": -0.75,
           "ret_5d": -4.35,
@@ -189304,7 +189304,7 @@
           "rsi14": 32.9,
           "sma20": 1379.39,
           "sma50": 1350.79,
-          "vol_ratio": 1.8,
+          "vol_ratio": 1.89,
           "score": 38.6,
           "signal": "TRIM",
           "setup_tag": "Oversold Bounce Watch",
@@ -189313,57 +189313,57 @@
           "stop_price": 1236.1,
           "sparkline": [
             {
-              "h": 48,
+              "h": 46,
               "up": false,
               "close": 1390.95
             },
             {
-              "h": 54,
+              "h": 52,
               "up": true,
               "close": 1424.07
             },
             {
-              "h": 54,
+              "h": 51,
               "up": true,
               "close": 1428.54
             },
             {
-              "h": 45,
+              "h": 43,
               "up": false,
               "close": 1424.1
             },
             {
-              "h": 40,
+              "h": 38,
               "up": false,
               "close": 1407.69
             },
             {
-              "h": 53,
+              "h": 51,
               "up": false,
               "close": 1369.98
             },
             {
-              "h": 53,
+              "h": 51,
               "up": true,
               "close": 1374.86
             },
             {
-              "h": 59,
+              "h": 56,
               "up": false,
               "close": 1363.35
             },
             {
-              "h": 46,
+              "h": 44,
               "up": false,
               "close": 1347.48
             },
             {
-              "h": 58,
+              "h": 56,
               "up": false,
               "close": 1331.11
             },
             {
-              "h": 55,
+              "h": 52,
               "up": false,
               "close": 1325.0
             },
@@ -189382,8 +189382,8 @@
           "max_weight": 0.08,
           "price": 333.99,
           "day_open": 333.3,
-          "day_high": 335.51,
-          "day_low": 332.19,
+          "day_high": 335.53,
+          "day_low": 332.18,
           "day_pct": -1.53,
           "ret_5d": -2.0,
           "ret_20d": -0.36,
@@ -189391,7 +189391,7 @@
           "rsi14": 51.4,
           "sma20": 336.82,
           "sma50": 355.66,
-          "vol_ratio": 0.89,
+          "vol_ratio": 0.91,
           "score": 54.1,
           "signal": "WATCH",
           "setup_tag": "Below 50d Trend",
@@ -189455,7 +189455,7 @@
               "close": 339.19
             },
             {
-              "h": 66,
+              "h": 67,
               "up": false,
               "close": 333.99
             }
