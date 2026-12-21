@@ -156,6 +156,10 @@
     {
       "date": "2026-12-18",
       "lesson": "On 2026-12-18, High-Yield Savings (4.50% APY) led the leaderboard (+0.74%); combining relative strength (1.12x weight) with risk discipline keeps portfolio win rate at 79.2%."
+    },
+    {
+      "date": "2026-12-21",
+      "lesson": "On 2026-12-21, deploying conservative size into diversified index momentum (QQQ) rather than chasing single-name AI volatility preserves a 72.0% win rate while steadily closing the performance gap against standard benchmarks."
     }
   ],
   "veto_history": []
