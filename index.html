@@ -1689,15 +1689,19 @@
       </div>
 
       <div class="controls-row">
-        <div class="model-switcher" id="topModelSwitcher" title="Switch between Active Model v2.0 and Baseline Model v1.0">
-          <button class="model-switch-btn active v2-active" id="topBtnModelV2" onclick="setActiveModel('v2')" title="Enhanced AI Model: -7% Stop Losses, Market Regime Cash Shield, Gemini Vetoes">
-            <span class="model-switch-dot" style="background:#047857;"></span>
-            <strong>Model 2.0 (Active)</strong>
-            <span class="model-badge-v2">Enhanced</span>
+        <div class="model-switcher" id="topModelSwitcher" title="Switch between Model v3.0 (Multi-Agent), Model v2.0 (Enhanced), and Baseline Model v1.0">
+          <button class="model-switch-btn active v3-active" id="topBtnModelV3" onclick="setActiveModel('v3')" title="Multi-Agent AI Model: ATR Stops, 3-Tier Regime, Core Re-Deploy, 3-Agent Committee">
+            <span class="model-switch-dot" style="background:#0f766e;"></span>
+            <strong>Model 3.0 (Active)</strong>
+            <span class="model-badge-v2" style="background:rgba(15,118,110,0.16);color:#0f766e;border-color:rgba(15,118,110,0.35);">Multi-Agent</span>
+          </button>
+          <button class="model-switch-btn" id="topBtnModelV2" onclick="setActiveModel('v2')" title="Control Model v2.0: -7% Stop Losses, Binary 50d Cash Shield">
+            <span class="model-switch-dot" style="background:#003057;"></span>
+            <strong>Model 2.0</strong>
           </button>
           <button class="model-switch-btn" id="topBtnModelV1" onclick="setActiveModel('v1')" title="Legacy Baseline Model: 19 Static Equities, Always ~97% Invested">
             <span class="model-switch-dot" style="background:var(--accent-primary);"></span>
-            <strong>Model 1.0 (Baseline)</strong>
+            <strong>Model 1.0</strong>
           </button>
         </div>
 
@@ -1750,7 +1754,8 @@
        ========================================================================== */
     let appData = window.MARKET_INSIGHT_DATA || null;
     let selectedView = 0;       // integer day index, or 'overview', or 'memory'
-    let activeModel = 'v2';     // 'v2' (Active Enhanced Model - default) | 'v1' (Baseline)
+    let activeModel = 'v3';     // 'v3' (Multi-Agent - default) | 'v2' (Control) | 'v1' (Baseline)
+    let compareHorizon = 'full'; // 'full' | 'since_v3'
     let capitalScale = 1.0;
     let showRawMath = false;
     let tradeFilter = 'all';    // 'all' | 'buy' | 'trim' | 'win' | 'lag'
@@ -1759,36 +1764,90 @@
     let chartWindowStart = null; // start day index for windowed mode (null = snap to latest)
     let chartAllEndIdx = null;   // end day index for 'all' cumulative progression mode (null = latest)
 
+    function getActiveModelLabel(ver = activeModel) {
+      if (ver === 'v3') return 'Model 3.0 (Multi-Agent)';
+      if (ver === 'v2') return 'Model 2.0 (Enhanced)';
+      return 'Model 1.0 (Baseline)';
+    }
+
+    function getActiveModelAltId(ver = activeModel) {
+      if (ver === 'v3') return 'model_v3';
+      if (ver === 'v2') return 'model_v2';
+      return 'model';
+    }
+
     function getActivePortfolio(tab) {
-      if (activeModel === 'v2' && tab && tab.portfolio_v2) {
+      if (activeModel === 'v3' && tab && tab.portfolio_v3) {
+        return tab.portfolio_v3;
+      }
+      if ((activeModel === 'v2' || activeModel === 'v3') && tab && tab.portfolio_v2) {
         return tab.portfolio_v2;
       }
       return (tab && tab.portfolio) || {};
     }
 
     function getActiveHoldings(tab) {
-      if (activeModel === 'v2' && tab && tab.holdings_v2 && tab.holdings_v2.length > 0) {
+      if (activeModel === 'v3' && tab && tab.holdings_v3 && tab.holdings_v3.length > 0) {
+        return tab.holdings_v3;
+      }
+      if ((activeModel === 'v2' || activeModel === 'v3') && tab && tab.holdings_v2 && tab.holdings_v2.length > 0) {
         return tab.holdings_v2;
       }
       return (tab && tab.holdings) || [];
     }
 
     function getActiveActions(tab) {
-      if (activeModel === 'v2' && tab && tab.todays_actions_v2 !== undefined && tab.todays_actions_v2 !== null) {
+      if (activeModel === 'v3' && tab && tab.todays_actions_v3 !== undefined && tab.todays_actions_v3 !== null) {
+        return tab.todays_actions_v3;
+      }
+      if ((activeModel === 'v2' || activeModel === 'v3') && tab && tab.todays_actions_v2 !== undefined && tab.todays_actions_v2 !== null) {
         return tab.todays_actions_v2;
       }
       return (tab && tab.todays_actions) || [];
     }
 
     function getActiveRecommendations(tab) {
-      if (activeModel === 'v2' && tab && tab.audited_recommendations_v2 && tab.audited_recommendations_v2.length > 0) {
-        return tab.audited_recommendations_v2;
+      const tabDate = (tab && tab.date) || '9999-99-99';
+      if (activeModel === 'v3') {
+        if (tab && tab.audited_recommendations_v3 && tab.audited_recommendations_v3.length > 0) {
+          return tab.audited_recommendations_v3;
+        }
+        if (appData && Array.isArray(appData.audited_recommendations_v3)) {
+          return appData.audited_recommendations_v3.filter(r => !r.date || r.date <= tabDate);
+        }
       }
-      return (tab && tab.audited_recommendations) || [];
+      if (activeModel === 'v2' || activeModel === 'v3') {
+        if (tab && tab.audited_recommendations_v2 && tab.audited_recommendations_v2.length > 0) {
+          return tab.audited_recommendations_v2;
+        }
+        if (appData && Array.isArray(appData.audited_recommendations_v2)) {
+          return appData.audited_recommendations_v2.filter(r => !r.date || r.date <= tabDate);
+        }
+      }
+      if (tab && tab.audited_recommendations && tab.audited_recommendations.length > 0) {
+        return tab.audited_recommendations;
+      }
+      if (appData && Array.isArray(appData.audited_recommendations_v1)) {
+        return appData.audited_recommendations_v1.filter(r => !r.date || r.date <= tabDate);
+      }
+      return [];
+    }
+
+    function getActiveWatchlist(tab) {
+      if (tab && Array.isArray(tab.watchlist_scores) && tab.watchlist_scores.length > 0) {
+        return tab.watchlist_scores;
+      }
+      if (appData && Array.isArray(appData.latest_watchlist)) {
+        return appData.latest_watchlist;
+      }
+      return [];
     }
 
     function getActiveAllocations(tab, p, holdings) {
-      if (activeModel === 'v2' && tab && tab.allocations_v2 && tab.allocations_v2.length > 0) {
+      if (activeModel === 'v3' && tab && tab.allocations_v3 && tab.allocations_v3.length > 0) {
+        return tab.allocations_v3;
+      }
+      if ((activeModel === 'v2' || activeModel === 'v3') && tab && tab.allocations_v2 && tab.allocations_v2.length > 0) {
         return tab.allocations_v2;
       }
       if (activeModel === 'v1' && tab && tab.allocations && tab.allocations.length > 0) {
@@ -1804,7 +1863,7 @@
       }));
       if (p && p.cash_reserve > 0) {
         list.push({
-          label: activeModel === 'v2' ? 'CASH — Tactical Defense Shield' : 'CASH — Tactical Dry Powder',
+          label: activeModel === 'v3' ? 'CASH — Dynamic Regime Reserve' : (activeModel === 'v2' ? 'CASH — Tactical Defense Shield' : 'CASH — Tactical Dry Powder'),
           ticker: 'CASH',
           value: p.cash_reserve,
           pct: (p.cash_reserve / tot) * 100,
@@ -1816,23 +1875,25 @@
 
     function setActiveModel(modelVer) {
       activeModel = modelVer;
+      const btnV3 = document.getElementById('topBtnModelV3');
       const btnV2 = document.getElementById('topBtnModelV2');
       const btnV1 = document.getElementById('topBtnModelV1');
-      if (btnV2 && btnV1) {
-        if (activeModel === 'v2') {
-          btnV2.classList.add('active', 'v2-active');
-          btnV1.classList.remove('active');
-        } else {
-          btnV1.classList.add('active');
-          btnV2.classList.remove('active', 'v2-active');
-        }
-      }
+      [btnV3, btnV2, btnV1].forEach(b => { if (b) b.classList.remove('active', 'v2-active', 'v3-active'); });
+      if (activeModel === 'v3' && btnV3) btnV3.classList.add('active', 'v3-active');
+      if (activeModel === 'v2' && btnV2) btnV2.classList.add('active', 'v2-active');
+      if (activeModel === 'v1' && btnV1) btnV1.classList.add('active');
       renderCurrentView();
     }
 
-    // Active series on the head-to-head chart (all 9 toggleable!)
+    function setCompareHorizon(mode) {
+      compareHorizon = mode === 'since_v3' ? 'since_v3' : 'full';
+      renderCurrentView();
+    }
+
+    // Active series on the head-to-head chart (all 10 toggleable!)
     const CHART_SERIES_META = [
-      { id: 'model_v2',        name: 'Model v2.0 (Enhanced)',     color: '#003057', width: 3.2, on: true },
+      { id: 'model_v3',        name: 'Model v3.0 (Multi-Agent)',  color: '#0f766e', width: 3.4, on: true },
+      { id: 'model_v2',        name: 'Model v2.0 (Enhanced)',     color: '#003057', width: 2.4, on: true },
       { id: 'model',           name: 'Model v1.0 (Baseline)',     color: '#64748b', width: 2.0, on: true, dashed: true },
       { id: 'schd_dividend',   name: 'Dividend Value (SCHD)',     color: '#047857', width: 2.2, on: true },
       { id: 'spy_mutual',      name: 'S&P 500 Index (SPY)',       color: '#b45309', width: 2.0, on: true },
@@ -1848,10 +1909,11 @@
       '#f472b6', '#fb923c', '#818cf8', '#2dd4bf', '#94a3b8', '#64748b'
     ];
 
-    // Plain-English dictionary explaining each of the 8 investment options
+    // Plain-English dictionary explaining each investment option
     const OPTION_PLAIN_ENGLISH = {
-      model_v2: "Our enhanced AI Model: incorporates strict stop-losses (-7.0%), a dynamic Market Regime cash shield (holds >=35% cash when S&P 500 breaks below 50d trend), anti-whipsaw cooldowns, and real-time Gemini AI risk vetoes.",
-      model: "Our legacy baseline model: forward-tested since Oct 19, 2026 with 19 static equities, partial trims, and always ~97% invested.",
+      model_v3: "Our newest Multi-Agent AI Model (forked from v2.0 on Dec 24, 2026): uses flexible volatility-based safety nets, a smooth 3-tier market-weather filter, automatic cash re-deployment so money never gets stuck idle, and a 3-agent Gemini committee (Catalyst Scout, Macro Strategist, Risk Chair) that reviews every buy BEFORE it executes.",
+      model_v2: "Control Model v2.0: forked from v1.0 on Nov 6, 2026 with flat -7.0% stop-losses, a binary 50d cash shield, and $300 re-entry caps. Kept running untouched as a live comparison baseline.",
+      model: "Legacy baseline model: forward-tested since Oct 19, 2026 with 19 static equities, partial trims, and always ~97% invested.",
       schd_dividend: "A low-fee fund (like Schwab SCHD) that owns ~100 established, profitable US companies—such as Coca-Cola, Home Depot, and AbbVie—that pay steady cash dividends.",
       qqq_growth: "Tracks the Nasdaq-100 (heavily concentrated in tech giants like Apple, Nvidia, Microsoft, and Amazon). Rises fast in tech rallies, drops harder in tech selloffs.",
       balanced_60_40: "A classic retirement-style mix: 60% in S&P 500 US stocks for growth + 40% in US bonds (AGG) to cushion stock-market drops.",
@@ -2158,10 +2220,11 @@
       const actions = getActiveActions(tab);
       const alts = tab.alternative_options || [];
       const leader = alts[0];
-      const modelAlt = alts.find(a => (activeModel === 'v2' ? (a.id === 'model_v2' || a.is_model_v2) : (a.id === 'model' || (a.is_model && a.id !== 'model_v2')))) || { rank: 5 };
-      const v1Alt = alts.find(a => a.id === 'model' || (a.is_model && a.id !== 'model_v2')) || {};
+      const modelAltId = getActiveModelAltId();
+      const modelAlt = alts.find(a => a.id === modelAltId) || alts.find(a => a.id === 'model_v2' || a.is_model_v2) || { rank: 5 };
+      const v1Alt = alts.find(a => a.id === 'model' || (a.is_model && !a.is_model_v2 && !a.is_model_v3)) || {};
       const v2Alt = alts.find(a => a.id === 'model_v2' || a.is_model_v2) || {};
-      const otherModelAlt = activeModel === 'v2' ? v1Alt : v2Alt;
+      const otherModelAlt = activeModel === 'v3' ? v2Alt : (activeModel === 'v2' ? v1Alt : v2Alt);
       const spyAlt = alts.find(a => a.id === 'spy_mutual');
       const startStr = fmtMoney(scaled(p.starting_capital));
       const totalStr = fmtMoney(scaled(p.total_value));
@@ -2178,7 +2241,9 @@
         const beatSpyToday = p.day_change_dollars >= spyTodayMove;
         const otherVal = otherModelAlt.value || 0;
         const otherDiff = otherVal ? (p.total_value - otherVal) : 0;
-        if (activeModel === 'v2') {
+        if (activeModel === 'v3') {
+          b1 = `<strong>Daily Session Move (Model 3.0 Multi-Agent):</strong> Portfolio closed at <strong>${totalStr}</strong> (${dayMoveStr} / ${fmtPct(p.day_change_pct)} today). By comparison, Control v2.0 closed at <strong>${fmtMoney(scaled(v2Alt.value || 0))}</strong> and Baseline v1.0 closed at <strong>${fmtMoney(scaled(v1Alt.value || 0))}</strong>${p.regime_tier ? ` — active market regime: <strong>${escapeHtml(p.regime_tier)}</strong>.` : '.'}`;
+        } else if (activeModel === 'v2') {
           b1 = `<strong>Daily Session Move (Model 2.0 Enhanced):</strong> The portfolio moved <strong>${dayMoveStr} (${fmtPct(p.day_change_pct)})</strong> today to close at <strong>${totalStr}</strong>. By comparison, the S&amp;P 500 index moved <strong>${fmtMoney(scaled(spyTodayMove), true)}</strong> and Baseline Model 1.0 closed at <strong>${fmtMoney(scaled(otherVal))}</strong>${otherDiff > 0 ? ` (${fmtMoney(scaled(otherDiff), true)} ahead for v2.0)` : ''}${beatSpyToday ? ' — meaning Model 2.0 held up better than the S&amp;P 500 in today\'s session.' : '.'}`;
         } else {
           b1 = `<strong>Daily Session Move (Model 1.0 Baseline):</strong> The portfolio moved <strong>${dayMoveStr} (${fmtPct(p.day_change_pct)})</strong> today to close at <strong>${totalStr}</strong>. By comparison, a standard S&amp;P 500 fund moved <strong>${fmtMoney(scaled(spyTodayMove), true)}</strong> today${beatSpyToday ? ' — meaning the portfolio held up better than the S&amp;P 500 in today\'s session.' : '.'}`;
@@ -2271,11 +2336,17 @@
       const p = getActivePortfolio(tab);
       const holdings = getActiveHoldings(tab);
       const alts = tab.alternative_options || [];
-      const modelAlt = alts.find(a => (activeModel === 'v2' ? (a.id === 'model_v2' || a.is_model_v2) : (a.id === 'model' || (a.is_model && a.id !== 'model_v2')))) || { rank: 5 };
-      const v1Alt = alts.find(a => a.id === 'model' || (a.is_model && a.id !== 'model_v2')) || {};
+      const totalOpts = alts.length || 10;
+      const modelAltId = getActiveModelAltId();
+      const modelAlt = alts.find(a => a.id === modelAltId) || alts.find(a => a.id === 'model_v2' || a.is_model_v2) || { rank: 5 };
+      const v1Alt = alts.find(a => a.id === 'model' || (a.is_model && !a.is_model_v2 && !a.is_model_v3)) || {};
+      const v2Alt = alts.find(a => a.id === 'model_v2' || a.is_model_v2) || {};
+      const v3Alt = alts.find(a => a.id === 'model_v3' || a.is_model_v3) || {};
       const leader = alts[0] || { name: 'Dividend Value', value: p.total_value, gain_pct: 0 };
       const bullets = buildPlainEnglishBullets(tab, dayIdx);
       const cashPct = p.total_value > 0 ? ((p.cash_reserve / p.total_value) * 100).toFixed(1) : '0.0';
+      const activeLabel = getActiveModelLabel();
+      const v3CommitteeHtml = activeModel === 'v3' ? buildV3CommitteePanel(tab) : '';
 
       const overallUp = p.total_gain_dollars >= 0;
       const dayUp = p.day_change_dollars >= 0;
@@ -2288,6 +2359,7 @@
         <!-- Quick Jump Links -->
         <div class="quick-jump">
           <a class="jump-link" href="#sec-summary">1. Executive Summary</a>
+          ${activeModel === 'v3' ? '<a class="jump-link" href="#sec-committee">Committee Trace</a>' : ''}
           <a class="jump-link" href="#sec-compare">2. Benchmark Comparison</a>
           <a class="jump-link" href="#sec-actions">3. Executed Orders &amp; PnL</a>
           <a class="jump-link" href="#sec-holdings">4. Portfolio Allocation (${holdings.length} Equities + Cash)</a>
@@ -2299,20 +2371,22 @@
              ================================================================ -->
         <section class="chapter" id="sec-summary">
           <div class="chapter-eyebrow">
-            <span>Section 1 &bull; Day ${tab.day_index} of ${appData.day_tabs.length} &bull; ${escapeHtml(tab.date)} &bull; ${activeModel === 'v2' ? 'Model 2.0 (Enhanced)' : 'Model 1.0 (Baseline)'}</span>
+            <span>Section 1 &bull; Day ${tab.day_index} of ${appData.day_tabs.length} &bull; ${escapeHtml(tab.date)} &bull; ${activeLabel}</span>
           </div>
           <h1 class="chapter-title">${headlineText}</h1>
           <p class="chapter-desc">
-            ${activeModel === 'v2'
-              ? `Started on ${escapeHtml(appData.created_at || '2026-10-19')} with ${fmtMoney(scaled(p.starting_capital))}. Enhanced autonomous quantitative model featuring strict -7% stop-losses, dynamic market regime cash defense (holding ${cashPct}% cash), and Gemini AI risk vetoes, evaluated daily against 7 standard asset allocation benchmarks.`
-              : `Started on ${escapeHtml(appData.created_at || '2026-10-19')} with ${fmtMoney(scaled(p.starting_capital))}. Autonomous forward-testing quantitative baseline model evaluated daily after US market close against 7 standard asset allocation benchmarks.`}
+            ${activeModel === 'v3'
+              ? `Forked from v2.0 on ${escapeHtml((appData.v3_meta && appData.v3_meta.fork_date) || '2026-12-24')} at ${fmtMoney(scaled((appData.v3_meta && appData.v3_meta.fork_equity) || 6635.38))}. Runs ATR volatility-scaled safety nets, a smooth 3-tier market-weather regime, automatic cash re-deployment, and a 3-agent Gemini committee BEFORE every trade.`
+              : (activeModel === 'v2'
+                ? `Started on ${escapeHtml(appData.created_at || '2026-10-19')} with ${fmtMoney(scaled(p.starting_capital))}. Control Model v2.0 featuring flat -7% stop-losses, binary 50d cash defense (holding ${cashPct}% cash), and $300 re-entry caps.`
+                : `Started on ${escapeHtml(appData.created_at || '2026-10-19')} with ${fmtMoney(scaled(p.starting_capital))}. Autonomous forward-testing quantitative baseline model evaluated daily after US market close against passive benchmarks.`)}
           </p>
 
           <div class="stat-grid">
             <div class="stat-card">
-              <div class="stat-label">Current Portfolio Value</div>
-              <div class="stat-num">${fmtMoney(scaled(p.total_value))}</div>
-              <div class="stat-note">Started with ${fmtMoney(scaled(p.starting_capital))}</div>
+              <div class="stat-label">${compareHorizon === 'since_v3' && p.post_fork_gain_dollars !== undefined ? 'Since v3 Fork (Dec 24)' : 'Current Portfolio Value'}</div>
+              <div class="stat-num">${compareHorizon === 'since_v3' && p.post_fork_gain_dollars !== undefined ? fmtPct(p.post_fork_gain_pct || 0) : fmtMoney(scaled(p.total_value))}</div>
+              <div class="stat-note">${compareHorizon === 'since_v3' && p.post_fork_gain_dollars !== undefined ? `${fmtMoney(scaled(p.post_fork_gain_dollars), true)} from ${fmtMoney(scaled((appData.v3_meta && appData.v3_meta.fork_equity) || 6635.38))} fork` : `Started with ${fmtMoney(scaled(p.starting_capital))}`}</div>
             </div>
 
             <div class="stat-card">
@@ -2325,24 +2399,24 @@
             </div>
 
             <div class="stat-card">
-              <div class="stat-label">Standing vs. 9 Strategies</div>
-              <div class="stat-num">#${modelAlt.rank} <span style="font-size:15px;font-weight:600;color:var(--text-muted)">of 9</span></div>
+              <div class="stat-label">Standing vs. ${totalOpts} Strategies</div>
+              <div class="stat-num">#${modelAlt.rank} <span style="font-size:15px;font-weight:600;color:var(--text-muted)">of ${totalOpts}</span></div>
               <div class="stat-note">
                 ${modelAlt.rank === 1
                   ? '<span class="txt-pos">Currently leading all alternatives!</span>'
-                  : `${activeModel === 'v2' && v1Alt.value ? `Leading v1.0 by <strong>+${fmtMoney(scaled(p.total_value - v1Alt.value))}</strong> • ` : ''}#1 is ${escapeHtml(leader.name.replace(' Mutual Fund', ''))} (${fmtMoney(scaled(leader.value))})`}
+                  : `${activeModel === 'v3' && p.realized_win_rate !== undefined && p.realized_win_rate !== null ? `Realized WR: <strong>${p.realized_win_rate}%</strong> (${p.realized_trades_count || 0}) • Open: <strong>${p.open_win_rate || 0}%</strong>` : `#1 is ${escapeHtml(leader.name.replace(' Mutual Fund', ''))} (${fmtMoney(scaled(leader.value))})`}`}
               </div>
             </div>
 
             <div class="stat-card">
               <div class="stat-label">Portfolio Allocation</div>
               <div class="stat-num">${holdings.length} <span style="font-size:15px;font-weight:600;color:var(--text-muted)">Active Equities + Cash</span></div>
-              <div class="stat-note">${fmtMoney(scaled(p.invested_value))} invested &bull; <strong>${fmtMoney(scaled(p.cash_reserve))}</strong> (${cashPct}%) ${activeModel === 'v2' ? 'cash defense' : 'cash'}</div>
+              <div class="stat-note">${fmtMoney(scaled(p.invested_value))} invested &bull; <strong>${fmtMoney(scaled(p.cash_reserve))}</strong> (${cashPct}%) ${activeModel === 'v3' ? `• Regime: <strong>${escapeHtml(p.regime_tier || 'ARMED')}</strong>` : (activeModel === 'v2' ? 'cash defense' : 'cash')}</div>
             </div>
           </div>
 
           <div class="plain-story-box">
-            <div class="plain-story-heading">Executive Commentary &amp; Daily Market Notes (${activeModel === 'v2' ? 'Model 2.0 Enhanced' : 'Model 1.0 Baseline'})</div>
+            <div class="plain-story-heading">Executive Commentary &amp; Daily Market Notes (${activeLabel})</div>
             <div class="story-bullets">
               ${bullets.map((b, i) => `
                 <div class="story-bullet">
@@ -2354,8 +2428,10 @@
           </div>
         </section>
 
+        ${v3CommitteeHtml}
+
         <!-- ================================================================
-             SECTION 2: HEAD-TO-HEAD COMPARISON ACROSS 8 INVESTMENT OPTIONS
+             SECTION 2: HEAD-TO-HEAD COMPARISON ACROSS ALL STRATEGIES
              ================================================================ -->
         <section class="chapter" id="sec-compare">
           <div class="chapter-header-row">
@@ -2363,8 +2439,12 @@
               <div class="chapter-eyebrow">Section 2 • Head-to-Head Comparison</div>
               <h2 class="chapter-title">Comparative Asset Allocation &amp; Benchmark Tracking</h2>
               <p class="chapter-desc">
-                All 9 options started with the exact same ${fmtMoney(scaled(p.starting_capital))} on Day 1 (${escapeHtml(appData.created_at || '2026-10-19')}). Use the date window buttons or progression slider to pan across sessions and read every date cleanly, hover to inspect daily values, or click the colored pills to toggle lines.
+                Toggle between full history (since ${escapeHtml(appData.created_at || '2026-10-19')}) and <strong>Since v3 Fork (Dec 24)</strong> to judge Model 3.0 cleanly without v2.0's pre-fork drawdown masking live results.
               </p>
+            </div>
+            <div class="view-segmented-btn">
+              <button class="view-segment ${compareHorizon === 'full' ? 'active' : ''}" onclick="setCompareHorizon('full')">Full History</button>
+              <button class="view-segment ${compareHorizon === 'since_v3' ? 'active' : ''}" onclick="setCompareHorizon('since_v3')">Since v3 Fork (Dec 24)</button>
             </div>
           </div>
 
@@ -2505,27 +2585,124 @@
       }
     }
 
+    function buildV3CommitteePanel(tab) {
+      const tr = tab.agent_traces_v3 || {};
+      const macro = tr.macro_strategist || {};
+      const scouts = tr.catalyst_scout || [];
+      const chairs = tr.risk_chair || [];
+      const vetoes = (appData && appData.veto_ledger_v3) || [];
+      const p3 = tab.portfolio_v3 || {};
+      const regimeTier = (macro.regime_assessment || p3.regime_tier || 'ARMED');
+      const regimeColor = regimeTier === 'UPTREND' ? '#047857' : (regimeTier === 'DEFENSIVE' ? '#b91c1c' : '#b45309');
+      const cumVetoAlpha = vetoes.filter(v => v.graded).reduce((acc, v) => acc + Number(v.veto_alpha_dollars || 0), 0);
+
+      const scoutHtml = scouts.length
+        ? scouts.map(s => `<div class="story-bullet" style="padding:10px 12px;"><div class="bullet-num" style="background:#0f766e;color:#fff;font-size:10px;width:auto;padding:0 6px;">${escapeHtml(s.ticker)}</div><div><strong>News Risk ${s.event_risk_0_10}/10</strong>${s.earnings_imminent ? ' • <em>Earnings soon</em>' : ''} • ${escapeHtml(s.summary || '')}</div></div>`).join('')
+        : `<div class="t-sub" style="padding:6px 0;">${tr.mode === 'FORK_LAUNCH_ARMED' ? 'Armed for Monday Dec 28 market close — scouts will review every proposed buy live.' : 'No single-stock buy candidates needed headline review today.'}</div>`;
+
+      const chairHtml = chairs.length
+        ? chairs.map(c => {
+            const col = c.verdict === 'VETO' ? '#b91c1c' : (c.verdict === 'HALF_SIZE' ? '#b45309' : '#047857');
+            return `<div class="story-bullet" style="padding:10px 12px;"><div class="bullet-num" style="background:${col};color:#fff;font-size:10px;width:auto;padding:0 6px;">${escapeHtml(c.verdict)}</div><div><strong>${escapeHtml(c.ticker)}</strong> (${c.confidence}% conf, rule: ${escapeHtml(c.triggered_rule_id || 'NONE')}) — ${escapeHtml(c.reasoning || '')}</div></div>`;
+          }).join('')
+        : `<div class="t-sub" style="padding:6px 0;">No trades required Risk Chair sign-off today.</div>`;
+
+      const vetoRows = vetoes.length
+        ? vetoes.slice(-10).reverse().map(v => `
+            <tr>
+              <td class="mono">${escapeHtml(v.date)}</td>
+              <td><strong>${escapeHtml(v.ticker)}</strong></td>
+              <td class="mono">${fmtMoney(scaled(v.skipped_notional))}</td>
+              <td class="mono">${fmtMoney(v.veto_price)}</td>
+              <td class="mono">${v.graded ? fmtPct(v.veto_return_pct || 0) : 'Pending 5d'}</td>
+              <td class="mono ${v.graded ? (Number(v.veto_alpha_dollars || 0) >= 0 ? 'txt-pos' : 'txt-neg') : ''}">${v.graded ? fmtMoney(scaled(v.veto_alpha_dollars || 0), true) : '—'}</td>
+              <td><span class="action-pill ${v.status === 'SAVED' ? 'pill-buy' : (v.status === 'COST' ? 'pill-trim' : 'pill-hold')}">${escapeHtml(v.status)}</span></td>
+            </tr>`).join('')
+        : `<tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:14px;">No blocked trades yet — every trade the Risk Chair blocks will be tracked here for 5 trading days to prove whether blocking it saved money.</td></tr>`;
+
+      return `
+        <section class="chapter" id="sec-committee">
+          <div class="chapter-eyebrow">Model v3.0 &bull; Pre-Trade Multi-Agent Committee</div>
+          <h2 class="chapter-title">3-Agent Safety Review &amp; Counterfactual Veto Scorecard</h2>
+          <p class="chapter-desc">
+            Before Model 3.0 buys anything, three focused AI reviewers check news risk, overall market weather, and portfolio crowding.
+            <span style="margin-left:8px;font-weight:700;color:${regimeColor};">Regime: ${escapeHtml(regimeTier)}</span>
+            ${tr.summary_model ? ` &bull; Engine: <code>${escapeHtml(tr.summary_model)}</code> (${tr.total_calls || 0} calls, ${tr.total_latency_ms || 0}ms)` : ''}
+          </p>
+          <div class="compare-kpi-bar" style="margin-top:14px;">
+            <div class="compare-kpi-card" style="border-left:3px solid ${regimeColor};">
+              <span class="compare-kpi-label">Market-Weather Watcher (Macro)</span>
+              <span class="compare-kpi-val">${macro.clamped_target_invested_pct !== null && macro.clamped_target_invested_pct !== undefined ? `${(macro.clamped_target_invested_pct * 100).toFixed(0)}% Invested` : 'Armed'}</span>
+              <span class="compare-kpi-sub">Tilt: ${escapeHtml(macro.bucket_tilt || 'BALANCED')}</span>
+            </div>
+            <div class="compare-kpi-card" style="border-left:3px solid #0f766e;">
+              <span class="compare-kpi-label">Realized vs. Open Win Rate</span>
+              <span class="compare-kpi-val">${p3.realized_win_rate !== null && p3.realized_win_rate !== undefined ? `${p3.realized_win_rate}%` : '—'} <span style="font-size:13px;color:var(--text-muted);">realized</span></span>
+              <span class="compare-kpi-sub">Open positions profitable: ${p3.open_win_rate !== undefined ? p3.open_win_rate : 0}%</span>
+            </div>
+            <div class="compare-kpi-card" style="border-left:3px solid #b45309;">
+              <span class="compare-kpi-label">Committee Decisions Today</span>
+              <span class="compare-kpi-val">${tr.candidates_reviewed || 0} Reviewed</span>
+              <span class="compare-kpi-sub">${tr.approved_count || 0} Approved &bull; ${tr.half_sized_count || 0} Half &bull; ${tr.vetoed_count || 0} Vetoed</span>
+            </div>
+            <div class="compare-kpi-card" style="border-left:3px solid ${cumVetoAlpha >= 0 ? '#047857' : '#b91c1c'};">
+              <span class="compare-kpi-label">Counterfactual Veto Alpha</span>
+              <span class="compare-kpi-val ${cumVetoAlpha >= 0 ? 'txt-pos' : 'txt-neg'}">${fmtMoney(scaled(cumVetoAlpha), true)}</span>
+              <span class="compare-kpi-sub">${vetoes.filter(v => v.graded).length} graded veto(s) (positive = saved money)</span>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:14px;">
+            <div class="plain-story-box" style="margin-top:0;">
+              <div class="plain-story-heading">Stage 1A &bull; News Checker (Catalyst Scout)</div>
+              <div class="story-bullets">${scoutHtml}</div>
+            </div>
+            <div class="plain-story-box" style="margin-top:0;">
+              <div class="plain-story-heading">Stage 2 &bull; Skeptical Safety Guard (Risk Chair)</div>
+              <div class="story-bullets">${chairHtml}</div>
+            </div>
+          </div>
+          <div class="table-scroll" style="margin-top:14px;">
+            <table class="clean-table">
+              <thead>
+                <tr><th>Date</th><th>Ticker</th><th>Skipped Size</th><th>Price at Veto</th><th>5d Move</th><th>Saved / Cost</th><th>Status</th></tr>
+              </thead>
+              <tbody>${vetoRows}</tbody>
+            </table>
+          </div>
+        </section>`;
+    }
+
     function buildCompareKpiBar(alts, modelVal, startCap) {
       if (!alts || alts.length === 0) return '';
-      const v2Opt = alts.find(a => a.id === 'model_v2') || {};
-      const v1Opt = alts.find(a => a.id === 'model' || (a.is_model && a.id !== 'model_v2')) || {};
-      const spyOpt = alts.find(a => a.id === 'spy_mutual' || a.name.includes('S&P 500')) || {};
+      const v3Opt = alts.find(a => a.id === 'model_v3' || a.is_model_v3) || {};
+      const v2Opt = alts.find(a => a.id === 'model_v2' || a.is_model_v2) || {};
+      const v1Opt = alts.find(a => a.id === 'model' || (a.is_model && !a.is_model_v2 && !a.is_model_v3)) || {};
       const topOpt = alts.slice().sort((a,b) => a.rank - b.rank)[0] || {};
+      const hasV3 = Boolean(v3Opt.value);
 
+      const v3Up = (v3Opt.gain_dollars || 0) >= 0;
       const v2Up = (v2Opt.gain_dollars || 0) >= 0;
       const v1Up = (v1Opt.gain_dollars || 0) >= 0;
       const topUp = (topOpt.gain_dollars || 0) >= 0;
-
-      const alphaV2vsV1 = (v2Opt.value || modelVal) - (v1Opt.value || modelVal);
-      const alphaPct = (v2Opt.gain_pct || 0) - (v1Opt.gain_pct || 0);
+      const leadOpt = hasV3 ? v3Opt : v2Opt;
+      const alphaVsV2 = (v3Opt.value || modelVal) - (v2Opt.value || modelVal);
 
       return `
         <div class="compare-kpi-bar">
-          <div class="compare-kpi-card" style="border-left: 3px solid #10b981;">
-            <span class="compare-kpi-label">Model v2.0 (Enhanced)</span>
+          ${hasV3 ? `
+          <div class="compare-kpi-card" style="border-left: 3px solid #0f766e;">
+            <span class="compare-kpi-label">Model v3.0 (Multi-Agent)</span>
+            <span class="compare-kpi-val">${fmtMoney(scaled(v3Opt.value))}</span>
+            <span class="compare-kpi-sub ${v3Up ? 'txt-pos' : 'txt-neg'}">
+              ${fmtMoney(scaled(v3Opt.gain_dollars || 0), true)} (${fmtPct(v3Opt.gain_pct || 0)}) • Rank #${v3Opt.rank}
+            </span>
+          </div>` : ''}
+
+          <div class="compare-kpi-card" style="border-left: 3px solid #003057;">
+            <span class="compare-kpi-label">Model v2.0 (Control)</span>
             <span class="compare-kpi-val">${fmtMoney(scaled(v2Opt.value || modelVal))}</span>
             <span class="compare-kpi-sub ${v2Up ? 'txt-pos' : 'txt-neg'}">
-              ${fmtMoney(scaled(v2Opt.gain_dollars || 0), true)} (${fmtPct(v2Opt.gain_pct || 0)}) • Rank #${v2Opt.rank || 4}
+              ${fmtMoney(scaled(v2Opt.gain_dollars || 0), true)} (${fmtPct(v2Opt.gain_pct || 0)}) • Rank #${v2Opt.rank || 7}
             </span>
           </div>
 
@@ -2533,25 +2710,15 @@
             <span class="compare-kpi-label">Model v1.0 (Baseline)</span>
             <span class="compare-kpi-val">${fmtMoney(scaled(v1Opt.value || modelVal))}</span>
             <span class="compare-kpi-sub ${v1Up ? 'txt-pos' : 'txt-neg'}">
-              ${fmtMoney(scaled(v1Opt.gain_dollars || 0), true)} (${fmtPct(v1Opt.gain_pct || 0)}) • Rank #${v1Opt.rank || 7}
+              ${fmtMoney(scaled(v1Opt.gain_dollars || 0), true)} (${fmtPct(v1Opt.gain_pct || 0)}) • Rank #${v1Opt.rank || 5}
             </span>
           </div>
 
           <div class="compare-kpi-card" style="border-left: 3px solid #38bdf8;">
-            <span class="compare-kpi-label">v2.0 Alpha over Baseline v1.0</span>
-            <span class="compare-kpi-val ${alphaV2vsV1 >= 0 ? 'txt-pos' : 'txt-neg'}">
-              ${alphaV2vsV1 >= 0 ? '+' : ''}${fmtMoney(scaled(alphaV2vsV1))}
-            </span>
-            <span class="compare-kpi-sub ${alphaPct >= 0 ? 'txt-pos' : 'txt-neg'}">
-              ${alphaPct >= 0 ? '+' : ''}${alphaPct.toFixed(2)}% outperformance
-            </span>
-          </div>
-
-          <div class="compare-kpi-card">
-            <span class="compare-kpi-label">Top Benchmark (#1)</span>
-            <span class="compare-kpi-val">${fmtMoney(scaled(topOpt.value || 0))}</span>
+            <span class="compare-kpi-label">${hasV3 ? 'v3.0 vs v2.0 Spread' : 'Top Benchmark (#1)'}</span>
+            <span class="compare-kpi-val ${hasV3 ? (alphaVsV2 >= 0 ? 'txt-pos' : 'txt-neg') : ''}">${hasV3 ? fmtMoney(scaled(alphaVsV2), true) : fmtMoney(scaled(topOpt.value || 0))}</span>
             <span class="compare-kpi-sub ${topUp ? 'txt-pos' : 'txt-neg'}">
-              ${escapeHtml(topOpt.name || 'Top Option')}: ${fmtPct(topOpt.gain_pct || 0)}
+              ${hasV3 ? `#1: ${escapeHtml((topOpt.name || '').replace(' Mutual Fund', ''))} (${fmtPct(topOpt.gain_pct || 0)})` : `${escapeHtml(topOpt.name || 'Top Option')}: ${fmtPct(topOpt.gain_pct || 0)}`}
             </span>
           </div>
         </div>
@@ -2563,37 +2730,42 @@
       const values = alts.map(a => a.value);
       const minV = Math.min(...values, startCap * 0.96);
       const maxV = Math.max(...values, startCap * 1.03);
+      const refOpt = alts.find(x => x.id === 'model_v3') || alts.find(x => x.id === 'model_v2') || { value: modelVal };
+      const refLabel = alts.some(x => x.id === 'model_v3') ? 'v3' : 'v2';
 
       const rows = alts.map(a => {
         const up = a.gain_dollars >= 0;
         const barPct = maxV > minV ? Math.max(10, Math.min(100, ((a.value - minV) / (maxV - minV)) * 100)) : 50;
+        const isV3 = a.id === 'model_v3' || a.is_model_v3;
         const isV2 = a.id === 'model_v2' || a.is_model_v2;
-        const isV1 = a.id === 'model' || (a.is_model && !isV2);
-        const barColor = isV2 ? '#10b981' : (isV1 ? 'var(--accent-primary)' : (up ? 'var(--pos)' : 'var(--neg)'));
-        const diff = (alts.find(x => x.id === 'model_v2') || { value: modelVal }).value - a.value;
+        const isV1 = a.id === 'model' || (a.is_model && !isV2 && !isV3);
+        const barColor = isV3 ? '#0f766e' : (isV2 ? '#003057' : (isV1 ? 'var(--accent-primary)' : (up ? 'var(--pos)' : 'var(--neg)')));
+        const diff = refOpt.value - a.value;
 
         let spreadHtml = '';
-        if (isV2) {
-          spreadHtml = `<span class="table-tag-model" style="background:rgba(16,185,129,0.18);color:#047857;border:1px solid rgba(16,185,129,0.35);">Enhanced Active</span>`;
+        if (isV3) {
+          spreadHtml = `<span class="table-tag-model" style="background:rgba(15,118,110,0.16);color:#0f766e;border:1px solid rgba(15,118,110,0.35);">Multi-Agent Active</span>`;
+        } else if (isV2) {
+          spreadHtml = `<span class="table-tag-model" style="background:rgba(0,48,87,0.12);color:#003057;border:1px solid rgba(0,48,87,0.28);">Control v2.0</span>`;
         } else if (isV1) {
           spreadHtml = `<span class="table-tag-model">Baseline v1.0</span>`;
         } else if (Math.abs(diff) < 0.05) {
-          spreadHtml = `<span>Tied vs v2</span>`;
+          spreadHtml = `<span>Tied vs ${refLabel}</span>`;
         } else if (diff > 0) {
-          spreadHtml = `<span class="txt-pos">+${fmtMoney(scaled(diff))} Behind v2</span>`;
+          spreadHtml = `<span class="txt-pos">+${fmtMoney(scaled(diff))} Behind ${refLabel}</span>`;
         } else {
-          spreadHtml = `<span class="txt-neg">-${fmtMoney(scaled(Math.abs(diff)))} Ahead of v2</span>`;
+          spreadHtml = `<span class="txt-neg">-${fmtMoney(scaled(Math.abs(diff)))} Ahead of ${refLabel}</span>`;
         }
 
         return `
-          <tr class="${isV2 ? 'row-model-v2' : (isV1 ? 'row-model' : '')}">
+          <tr class="${isV3 ? 'row-model-v2' : (isV2 ? 'row-model' : (isV1 ? 'row-model' : ''))}">
             <td style="width: 44px; text-align: center;">
-              <span class="table-rank-badge ${a.rank === 1 ? 'rank-1' : (isV2 ? 'rank-v2' : '')}">#${a.rank}</span>
+              <span class="table-rank-badge ${a.rank === 1 ? 'rank-1' : (isV3 || isV2 ? 'rank-v2' : '')}">#${a.rank}</span>
             </td>
             <td>
               <div class="table-asset-name">
                 ${escapeHtml(a.name)}
-                ${isV2 ? '<span class="table-tag-model" style="background:rgba(16,185,129,0.18);color:#047857;border:1px solid rgba(16,185,129,0.35);">v2.0 Enhanced</span>' : (isV1 ? '<span class="table-tag-model">v1.0 Baseline</span>' : '')}
+                ${isV3 ? '<span class="table-tag-model" style="background:rgba(15,118,110,0.16);color:#0f766e;border:1px solid rgba(15,118,110,0.35);">v3.0 Multi-Agent</span>' : (isV2 ? '<span class="table-tag-model" style="background:rgba(0,48,87,0.12);color:#003057;border:1px solid rgba(0,48,87,0.28);">v2.0 Control</span>' : (isV1 ? '<span class="table-tag-model">v1.0 Baseline</span>' : ''))}
               </div>
               <div class="table-asset-sub">${escapeHtml(a.subtitle || '')}</div>
             </td>
@@ -2654,23 +2826,28 @@
       const minV = Math.min(...values, startCap * 0.96);
       const maxV = Math.max(...values, startCap * 1.03);
 
+      const v3Opt = alts.find(x => x.id === 'model_v3' || x.is_model_v3);
       const v2Opt = alts.find(x => x.id === 'model_v2' || x.is_model_v2);
-      const v1Opt = alts.find(x => x.id === 'model' || (x.is_model && !x.is_model_v2));
-      const refVal = (activeModel === 'v2' && v2Opt ? v2Opt.value : (v1Opt ? v1Opt.value : modelVal));
+      const v1Opt = alts.find(x => x.id === 'model' || (x.is_model && !x.is_model_v2 && !x.is_model_v3));
+      const refVal = (activeModel === 'v3' && v3Opt ? v3Opt.value : (activeModel === 'v2' && v2Opt ? v2Opt.value : (v1Opt ? v1Opt.value : modelVal)));
+      const totalN = alts.length;
 
       return alts.map(a => {
         const up = a.gain_dollars >= 0;
         const barPct = maxV > minV ? Math.max(10, Math.min(100, ((a.value - minV) / (maxV - minV)) * 100)) : 50;
+        const isV3 = a.id === 'model_v3' || a.is_model_v3;
         const isV2 = a.id === 'model_v2' || a.is_model_v2;
-        const isV1 = a.id === 'model' || (a.is_model && !isV2);
-        const barColor = isV2 ? '#10b981' : (isV1 ? 'var(--accent-primary)' : (up ? 'var(--pos)' : 'var(--neg)'));
+        const isV1 = a.id === 'model' || (a.is_model && !isV2 && !isV3);
+        const barColor = isV3 ? '#0f766e' : (isV2 ? '#003057' : (isV1 ? 'var(--accent-primary)' : (up ? 'var(--pos)' : 'var(--neg)')));
         const desc = OPTION_PLAIN_ENGLISH[a.id] || a.subtitle || '';
 
         let vsLine = '';
-        if (isV2) {
-          vsLine = `<span style="color:#047857">● Active Enhanced AI Strategy</span><span>Rank #${a.rank} of 9</span>`;
+        if (isV3) {
+          vsLine = `<span style="color:#0f766e">● Active Multi-Agent Strategy</span><span>Rank #${a.rank} of ${totalN}</span>`;
+        } else if (isV2) {
+          vsLine = `<span style="color:#003057">● Control Strategy v2.0</span><span>Rank #${a.rank} of ${totalN}</span>`;
         } else if (isV1) {
-          vsLine = `<span style="color:var(--accent-primary)">● Legacy Baseline Strategy</span><span>Rank #${a.rank} of 9</span>`;
+          vsLine = `<span style="color:var(--accent-primary)">● Legacy Baseline Strategy</span><span>Rank #${a.rank} of ${totalN}</span>`;
         } else {
           const diff = refVal - a.value; // positive means our active model is ahead
           if (Math.abs(diff) < 0.05) {
@@ -2691,7 +2868,7 @@
                   <div>
                     <div class="option-name">
                       ${escapeHtml(a.name)}
-                      ${(a.id === 'model_v2' || a.is_model_v2) ? '<span class="option-tag" style="background:rgba(16,185,129,0.18);color:#047857;border:1px solid rgba(16,185,129,0.35);">Model v2.0</span>' : (a.is_model ? '<span class="option-tag">Model v1.0</span>' : '')}
+                      ${isV3 ? '<span class="option-tag" style="background:rgba(15,118,110,0.16);color:#0f766e;border:1px solid rgba(15,118,110,0.35);">Model v3.0</span>' : (isV2 ? '<span class="option-tag" style="background:rgba(0,48,87,0.12);color:#003057;border:1px solid rgba(0,48,87,0.28);">Model v2.0</span>' : (a.is_model ? '<span class="option-tag">Model v1.0</span>' : ''))}
                     </div>
                   </div>
                 </div>
@@ -2903,15 +3080,27 @@
       if (maxLbl) maxLbl.textContent = `${formatChartDateShort(days[total - 1].date)} (Day ${total})`;
 
       const activeSeries = CHART_SERIES_META.filter(s => s.on);
+      const v3ForkDate = (appData.v3_meta && appData.v3_meta.fork_date) || '2026-12-24';
+      const rebaseIdx = Math.max(0, days.findIndex(d => d.date >= v3ForkDate));
+      const baseRefVal = (appData.v3_meta && appData.v3_meta.fork_equity) || 6635.38;
 
-      // Extract scaled values per visible day for each series
+      // Extract scaled values per visible day for each series (rebasing in Since v3 Fork mode)
       const seriesPoints = activeSeries.map(s => {
+        const anchorTab = days[rebaseIdx] || days[0];
+        const anchorOpt = (anchorTab.alternative_options || []).find(a => a.id === s.id);
+        const anchorRaw = anchorOpt ? anchorOpt.value : (s.id === 'model_v3' ? baseRefVal : (s.id === 'model' ? anchorTab.portfolio.total_value : anchorTab.portfolio.starting_capital));
         const pts = visibleDays.map(d => {
           const opt = (d.alternative_options || []).find(a => a.id === s.id);
-          if (s.id === 'model_v2') {
-            return opt ? scaled(opt.value) : null;
+          let rawVal = null;
+          if (s.id === 'model_v3' || s.id === 'model_v2') {
+            rawVal = opt ? opt.value : null;
+          } else {
+            rawVal = opt ? opt.value : (s.id === 'model' ? d.portfolio.total_value : d.portfolio.starting_capital);
           }
-          const rawVal = opt ? opt.value : (s.id === 'model' ? d.portfolio.total_value : d.portfolio.starting_capital);
+          if (rawVal === null || rawVal === undefined) return null;
+          if (compareHorizon === 'since_v3' && anchorRaw > 0) {
+            return scaled(baseRefVal * (rawVal / anchorRaw));
+          }
           return scaled(rawVal);
         });
         return { ...s, pts };
@@ -2997,7 +3186,7 @@
               <animate attributeName="r" values="6;14;6" dur="2.4s" repeatCount="indefinite" />
               <animate attributeName="opacity" values="0.8;0.0;0.8" dur="2.4s" repeatCount="indefinite" />
             </circle>
-            <text x="${cx}" y="${(getY(p.v) - 13).toFixed(1)}" fill="${s.color}" font-size="11" font-weight="700" font-family="var(--font-mono)" text-anchor="middle">v2.0 Fork Launch</text>
+            <text x="${cx}" y="${(getY(p.v) - 13).toFixed(1)}" fill="${s.color}" font-size="11" font-weight="700" font-family="var(--font-mono)" text-anchor="middle">${s.id === 'model_v3' ? 'v3.0 Fork Launch' : 'v2.0 Fork Launch'}</text>
           `;
           return;
         }
@@ -3006,7 +3195,7 @@
         const dashAttr = s.dashed ? 'stroke-dasharray="5,4"' : '';
         out += `<path d="${dPath}" fill="none" stroke="${s.color}" stroke-width="${s.width}" ${dashAttr} stroke-linecap="round" stroke-linejoin="round" />`;
         validPts.forEach(p => {
-          const r = (s.id === 'model_v2' || s.id === 'model') ? 4.2 : 2.8;
+          const r = (s.id === 'model_v3' || s.id === 'model_v2' || s.id === 'model') ? 4.2 : 2.8;
           out += `<circle cx="${getX(p.i).toFixed(1)}" cy="${getY(p.v).toFixed(1)}" r="${r}" fill="${s.color}" />`;
         });
       });
@@ -3174,7 +3363,9 @@
       const p = getActivePortfolio(tab);
 
       if (actions.length === 0) {
-        if (activeModel === 'v2') {
+        if (activeModel === 'v3') {
+          b1 = `<strong>Daily Session Move (Model 3.0 Multi-Agent):</strong> Portfolio closed at <strong>${totalStr}</strong> (${dayMoveStr} / ${fmtPct(p.day_change_pct)} today). By comparison, Control v2.0 closed at <strong>${fmtMoney(scaled(v2Alt.value || 0))}</strong> and Baseline v1.0 closed at <strong>${fmtMoney(scaled(v1Alt.value || 0))}</strong>${p.regime_tier ? ` — active market regime: <strong>${escapeHtml(p.regime_tier)}</strong>.` : '.'}`;
+        } else if (activeModel === 'v2') {
           return `
             <div style="margin-bottom:22px;">
               <div style="font-size:13px;font-weight:700;color:var(--text-muted);margin-bottom:8px;">What Model 2.0 Did on ${escapeHtml(tab.date)}:</div>
@@ -3576,12 +3767,12 @@
     }
 
     function buildWatchlistSection(tab) {
-      const list = tab.watchlist_scores || [];
+      const list = getActiveWatchlist(tab);
       const heldList = getActiveHoldings(tab);
       const heldSet = new Set(heldList.map(h => h.ticker));
       const exitedSet = new Set(
         activeModel === 'v2'
-          ? (tab.audited_recommendations_v2 || []).filter(r => r.action === 'STOP_LOSS' || r.action === 'EXIT').map(r => r.ticker).filter(t => !heldSet.has(t))
+          ? getActiveRecommendations(tab).filter(r => r.action === 'STOP_LOSS' || r.action === 'EXIT').map(r => r.ticker).filter(t => !heldSet.has(t))
           : []
       );
 
@@ -3657,7 +3848,7 @@
           <div class="chapter-eyebrow">All-Days Chronological Summary</div>
           <h1 class="chapter-title">Day-by-Day Progress Across All ${days.length} Trading Sessions</h1>
           <p class="chapter-desc">
-            Comparing Active Model v2.0 vs. Baseline Model v1.0 and asset benchmarks across every trading session. Click any row to open that day's full plain-English briefing.
+            Comparing Active Model v3.0 (Multi-Agent) vs. Control Model v2.0 vs. Baseline Model v1.0 and passive benchmarks across every trading session.
           </p>
 
           <div class="table-scroll" style="margin-top:20px;">
@@ -3665,42 +3856,39 @@
               <thead>
                 <tr>
                   <th>Session</th>
-                  <th>Model v2.0 (Active)</th>
+                  <th>Model v3.0 (Active)</th>
+                  <th>Model v2.0 (Control)</th>
                   <th>Model v1.0 (Baseline)</th>
-                  <th>v2 Day Change</th>
                   <th>S&amp;P 500</th>
                   <th>60/40 Balanced</th>
                   <th>Dividend Value</th>
-                  <th>v2 Cash Defense</th>
-                  <th>What Model 2.0 Did That Day</th>
+                  <th>Active Cash</th>
+                  <th>Activity</th>
                 </tr>
               </thead>
               <tbody>
                 ${days.map((d, idx) => {
+                  const p3 = d.portfolio_v3 || null;
                   const p2 = d.portfolio_v2 || d.portfolio;
                   const p1 = d.portfolio;
+                  const pActive = p3 || p2;
                   const schd = (d.alternative_options || []).find(a => a.id === 'schd_dividend');
-                  const acts = (d.todays_actions_v2 !== undefined && d.todays_actions_v2 !== null) ? d.todays_actions_v2 : (d.todays_actions || []);
+                  const acts = (d.todays_actions_v3 !== undefined && d.todays_actions_v3 !== null) ? d.todays_actions_v3 : ((d.todays_actions_v2 !== undefined && d.todays_actions_v2 !== null) ? d.todays_actions_v2 : (d.todays_actions || []));
                   const moveSummary = idx === 0
                     ? `Built initial starter portfolio`
                     : acts.length === 0
-                    ? `Held steady (${fmtMoney(scaled(p2.cash_reserve))} cash shield)`
-                    : acts.map(a => `${normalizeActionType(a.action) === 'STOP_LOSS' ? 'Stopped out' : normalizeActionType(a.action) === 'EXIT' ? 'Exited' : normalizeActionType(a.action) === 'TRIM' ? 'Sold' : normalizeActionType(a.action) === 'BUY' ? 'Bought' : 'Forked'} ${a.ticker} (${fmtMoney(scaled(a.rec_dollars))})`).join(', ');
+                    ? `Held steady (${fmtMoney(scaled(pActive.cash_reserve))} cash)`
+                    : acts.map(a => `${a.action} ${a.ticker} (${fmtMoney(scaled(a.rec_dollars))})`).join(', ');
                   return `
                     <tr onclick="selectView(${idx})">
-                      <td>
-                        <strong>Day ${d.day_index}</strong>
-                        <div class="t-sub mono">${escapeHtml(d.date)}</div>
-                      </td>
-                      <td class="mono" style="font-weight:700;color:#047857;">${fmtMoney(scaled(p2.total_value))}</td>
+                      <td><strong>Day ${d.day_index}</strong><div class="t-sub mono">${escapeHtml(d.date)}</div></td>
+                      <td class="mono" style="font-weight:700;color:#0f766e;">${p3 ? fmtMoney(scaled(p3.total_value)) : '—'}</td>
+                      <td class="mono" style="color:#003057;">${fmtMoney(scaled(p2.total_value))}</td>
                       <td class="mono" style="color:var(--text-secondary);">${fmtMoney(scaled(p1.total_value))}</td>
-                      <td class="mono ${p2.day_change_dollars >= 0 ? 'txt-pos' : 'txt-neg'}">
-                        ${fmtMoney(scaled(p2.day_change_dollars), true)} (${fmtPct(p2.day_change_pct)})
-                      </td>
                       <td class="mono">${fmtMoney(scaled(p2.spy_benchmark_value))}</td>
                       <td class="mono">${fmtMoney(scaled(p2.balanced_60_40_value))}</td>
                       <td class="mono">${schd ? fmtMoney(scaled(schd.value)) : '—'}</td>
-                      <td class="mono">${fmtMoney(scaled(p2.cash_reserve))}</td>
+                      <td class="mono">${fmtMoney(scaled(pActive.cash_reserve))}</td>
                       <td style="font-size:13px;color:var(--text-secondary);">${escapeHtml(moveSummary)}</td>
                     </tr>
                   `;
@@ -3787,12 +3975,12 @@
         ? appData.day_tabs[selectedView]
         : appData.day_tabs[appData.day_tabs.length - 1];
 
-      const scored = (tab.watchlist_scores || []).find(s => s.ticker === ticker);
+      const scored = getActiveWatchlist(tab).find(s => s.ticker === ticker);
       const holdings = getActiveHoldings(tab);
       const held = holdings.find(h => h.ticker === ticker);
       if (!scored && !held) return;
 
-      const recsV2 = tab.audited_recommendations_v2 || [];
+      const recsV2 = getActiveRecommendations(tab);
       const isExitedInV2 = (activeModel === 'v2' && !held && recsV2.some(r => r.ticker === ticker && (r.action === 'STOP_LOSS' || r.action === 'EXIT')));
 
       const name = scored ? scored.name : held.name;

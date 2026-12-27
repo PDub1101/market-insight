@@ -22,8 +22,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Google GenAI SDK
-        run: pip install -U google-genai
+      - name: Install Google GenAI SDK & dotenv
+        run: pip install -U google-genai python-dotenv
 
       - name: Run $7,000 Stock Model Daily Update
         env:
@@ -47,7 +47,7 @@ jobs:
                           sys.exit(0)
               except Exception as e:
                   print("Idempotency check note:", e)
-          subprocess.check_call([sys.executable, "update_model.py"])
+          subprocess.check_call([sys.executable, "update_model.py", "--no-github-sync"])
           EOF
 
       - name: Commit & Push Updated Day Tab to Live Webpage
@@ -55,5 +55,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git pull --rebase origin main || true
-          git add portfolio_state.json portfolio_data.js model_memory.json
+          git add portfolio_state.json portfolio_data.js model_memory.json model_memory_v3.json
           git diff --staged --quiet || (git commit -m "Automated Daily $7K Stock Model Update ($(date -u +'%Y-%m-%d'))" && git push)
