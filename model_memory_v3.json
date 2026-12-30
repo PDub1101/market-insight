@@ -3,6 +3,23 @@
   "fork_date": "2026-12-24",
   "live_start_date": "2026-12-28",
   "learned_rules": [],
-  "veto_ledger": [],
+  "veto_ledger": [
+    {
+      "id": "2026-12-30-VETO-NFLX",
+      "date": "2026-12-30",
+      "day_index": 50,
+      "ticker": "NFLX",
+      "name": "Netflix Inc.",
+      "veto_price": 62.28,
+      "skipped_notional": 249.17,
+      "rule_id": "FUNDAMENTAL_RED_FLAG_MOMENTUM_TRAP",
+      "reasoning": "The Catalyst Scout report highlights significant structural red flags, specifically that Netflix is down over 30 percent this year and has cut its 2026 ad revenue forecast. Scaling into a declining fundamental trend under the guise of steady momentum creates a classic momentum trap in a transitional market regime.",
+      "status": "PENDING_5D",
+      "graded": false,
+      "price_5d": null,
+      "veto_return_pct": null,
+      "veto_alpha_dollars": null
+    }
+  ],
   "weekly_postmortems": []
 }
